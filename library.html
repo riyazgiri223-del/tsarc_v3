@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resource Library — tsarc</title>
+<meta name="description" content="Browse curated resources for every TSA High School competitive event.">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="mesh-gradient"></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a href="index.html" class="brand">tsarc</a>
+    <nav class="site-nav">
+      <div class="nav-links">
+        <a href="library.html" aria-current="page">Library</a>
+        <a href="submit.html" class="cta-link">Contribute</a>
+      </div>
+      <div class="icon-row">
+        <a class="icon-btn discord" href="https://discord.gg/xja4fxS7R" target="_blank" rel="noopener" title="Join our Discord" aria-label="Join our Discord">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.369A19.79 19.79 0 0 0 15.885 3c-.211.375-.444.879-.608 1.278a18.27 18.27 0 0 0-5.487 0A12.6 12.6 0 0 0 9.182 3a19.74 19.74 0 0 0-4.435 1.372C1.578 8.79.865 13.09 1.221 17.33a19.9 19.9 0 0 0 5.993 3.03c.483-.657.913-1.355 1.284-2.09a12.9 12.9 0 0 1-2.023-.97c.17-.124.336-.253.497-.386 3.902 1.804 8.13 1.804 11.987 0 .163.133.329.262.497.386-.643.383-1.322.71-2.025.971.371.735.8 1.433 1.284 2.09a19.86 19.86 0 0 0 6-3.031c.417-4.92-.708-9.18-2.965-12.961ZM8.673 14.735c-1.17 0-2.13-1.075-2.13-2.395 0-1.32.94-2.396 2.13-2.396 1.196 0 2.153 1.084 2.13 2.396 0 1.32-.934 2.395-2.13 2.395Zm6.654 0c-1.17 0-2.13-1.075-2.13-2.395 0-1.32.94-2.396 2.13-2.396 1.196 0 2.152 1.084 2.13 2.396 0 1.32-.928 2.395-2.13 2.395Z"/>
+          </svg>
+        </a>
+        </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="page-title">Resource Library</h1>
+    <p class="page-lede">The definitive collection of TSA competition guides, project examples, and technical documentation — curated by hand, for every High School event.</p>
+
+    <div class="search-bar">
+      <span class="material-symbols-outlined">search</span>
+      <input type="text" id="search-input" placeholder="Search events…" autocomplete="off">
+      <span class="search-kbd">⌘K</span>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="wrap">
+
+    <div class="chip-row" role="tablist" aria-label="Filter by category">
+      <button class="chip active" data-filter="all">All Events</button>
+      <button class="chip" data-filter="eng">Engineering &amp; Tech</button>
+      <button class="chip" data-filter="media">Media &amp; Comms</button>
+      <button class="chip" data-filter="design">Design &amp; Arts</button>
+      <button class="chip" data-filter="lead">Leadership</button>
+    </div>
+
+    <div class="event-grid" id="event-grid">
+      <a href="events/animatronics.html" class="event-card cat-bio" data-category="design">
+        <div class="event-icon"><span class="material-symbols-outlined">smart_toy</span></div>
+        <h3>Animatronics</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/architectural-design.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">architecture</span></div>
+        <h3>Architectural Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/audio-podcasting.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">mic</span></div>
+        <h3>Audio Podcasting</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/biotechnology-design.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">biotech</span></div>
+        <h3>Biotechnology Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/childrens-stories.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">auto_stories</span></div>
+        <h3>Children&#x27;s Stories</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/coding.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">terminal</span></div>
+        <h3>Coding</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/cad-architecture.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">design_services</span></div>
+        <h3>CAD, Architecture</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/cad-engineering.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">precision_manufacturing</span></div>
+        <h3>CAD, Engineering</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/data-science-and-analytics.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">monitoring</span></div>
+        <h3>Data Science and Analytics</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/debating-technological-issues.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">forum</span></div>
+        <h3>Debating Technological Issues</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/digital-video-production.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">videocam</span></div>
+        <h3>Digital Video Production</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/dragster.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">speed</span></div>
+        <h3>Dragster</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/drone-challenge-uav.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">flight</span></div>
+        <h3>Drone Challenge (UAV)</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/engineering-design.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">engineering</span></div>
+        <h3>Engineering Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/extemporaneous-speech.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">campaign</span></div>
+        <h3>Extemporaneous Speech</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/fashion-design-and-technology.html" class="event-card cat-bio" data-category="design">
+        <div class="event-icon"><span class="material-symbols-outlined">checkroom</span></div>
+        <h3>Fashion Design and Technology</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/flight-endurance.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">flight_takeoff</span></div>
+        <h3>Flight Endurance</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/forensic-science.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">fingerprint</span></div>
+        <h3>Forensic Science</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/future-technology-teacher.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">school</span></div>
+        <h3>Future Technology Teacher</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/geospatial-technology.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">map</span></div>
+        <h3>Geospatial Technology</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/manufacturing-prototype.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">precision_manufacturing</span></div>
+        <h3>Manufacturing Prototype</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/music-production.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">music_note</span></div>
+        <h3>Music Production</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/on-demand-video.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">movie</span></div>
+        <h3>On Demand Video</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/photographic-technology.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">photo_camera</span></div>
+        <h3>Photographic Technology</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/prepared-presentation.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">podium</span></div>
+        <h3>Prepared Presentation</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/promotional-design.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">campaign</span></div>
+        <h3>Promotional Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/robotics.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">smart_toy</span></div>
+        <h3>Robotics</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/software-development.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">code</span></div>
+        <h3>Software Development</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/senior-solar-sprint.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">solar_power</span></div>
+        <h3>Senior Solar Sprint</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/stem-mass-media.html" class="event-card cat-media" data-category="media">
+        <div class="event-icon"><span class="material-symbols-outlined">dynamic_feed</span></div>
+        <h3>STEM Mass Media</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/structural-design-and-engineering.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">foundation</span></div>
+        <h3>Structural Design and Engineering</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/system-control-technology.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">tune</span></div>
+        <h3>System Control Technology</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/technology-bowl.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">quiz</span></div>
+        <h3>Technology Bowl</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/technology-problem-solving.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">construction</span></div>
+        <h3>Technology Problem Solving</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/transportation-modeling.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">directions_car</span></div>
+        <h3>Transportation Modeling</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/video-game-design.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">sports_esports</span></div>
+        <h3>Video Game Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/virtual-reality-simulation-vr.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">view_in_ar</span></div>
+        <h3>Virtual Reality Simulation (VR)</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/webmaster.html" class="event-card cat-eng" data-category="eng">
+        <div class="event-icon"><span class="material-symbols-outlined">language</span></div>
+        <h3>Webmaster</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/board-game-design.html" class="event-card cat-bio" data-category="design">
+        <div class="event-icon"><span class="material-symbols-outlined">casino</span></div>
+        <h3>Board Game Design</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+
+      <a href="events/chapter-team.html" class="event-card cat-lead" data-category="lead">
+        <div class="event-icon"><span class="material-symbols-outlined">groups</span></div>
+        <h3>Chapter Team</h3>
+        <span class="event-arrow material-symbols-outlined">arrow_forward</span>
+      </a>
+    </div>
+
+    <p id="no-results" class="empty-state" style="display:none; margin-top:24px;">
+      No events match that search or filter.
+    </p>
+
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-left">
+      <span class="foot-mark">tsarc</span>
+      <div class="foot-divider"></div>
+      <span class="foot-note">Not affiliated with national TSA</span>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="submit.html">Contribute</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
