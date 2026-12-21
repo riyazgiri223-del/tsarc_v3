@@ -1,0 +1,1151 @@
+{
+  "source": "tsarc v1 (github.com/riyazgiri223-del/tsarc_v3, forked from bypassius/tsarc2)",
+  "extractedAt": "2026-12-21T21:36:38.835Z",
+  "eventCount": 40,
+  "exampleCount": 138,
+  "events": [
+    {
+      "slug": "animatronics",
+      "name": "Animatronics",
+      "tsaCategory": "STEM & THE ARTS",
+      "icon": "smart_toy",
+      "examples": [
+        {
+          "title": "Nationals 2014 First Place",
+          "type": "video",
+          "url": "https://youtu.be/45tHJvuz4dg?si=KmnshputrP95S8Tz",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/14iw_3wAz2EHv--kuuaTXiA7QJ9TYGTgL/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2017 Second Place",
+          "type": "video",
+          "url": "https://youtu.be/bwleKRY7ofY?si=vt7ZEsYH-2SZqidn",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2021 Submission",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=roPNX1yxZ48",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "architectural-design",
+      "name": "Architectural Design",
+      "tsaCategory": "ARCHITECTURE & CONSTRUCTION",
+      "icon": "architecture",
+      "examples": [
+        {
+          "title": "Nationals 2024 Portfolio Submission First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1EumDzZ-roqLuQSlNOUpNHSfWDup1PeaV/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2025 First Place",
+          "type": "pdf",
+          "url": "https://resources.finalsite.net/images/v1751904745/fcpsnet/t8aoklxscjvm9cmbxzag/TSA25_Lafayette.pdf",
+          "description": "Download the file to see the complete write-up."
+        },
+        {
+          "title": "News Article Nationals 2013 First Place",
+          "type": "link",
+          "url": "https://www.timesnews.net/news/local-news/central-graduate-wins-national-design-competition/article_831e9cf8-b59a-58b4-9b91-d3be7e734db2.html",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Nationals 2024 First Place (Instagram Reel with thorough description)",
+          "type": "link",
+          "url": "https://www.instagram.com/reel/C-vUJIwvC9v/?igsh=MWQ2cWxyemdsOWtpdw==",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "audio-podcasting",
+      "name": "Audio Podcasting",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "mic",
+      "examples": [
+        {
+          "title": "WATSA 2024 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=zNDdw3EsoJw&t=30s",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals Submission 2023",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=rkVrO-CLC_I&feature=youtu.be",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "2024 Nationals Submission(made semifinals)",
+          "type": "doc",
+          "url": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/67d0ead03f04005ad7e9ce29/audiopodcastingportfolio.pdf?Expires%3D2214789402%26Signature%3DhWSwRZxCah0sO9X56j8VVHj9v8pKKTkFdRAhO7BBOqvw6NZRc9AoasQu2EZmcYbgDq--aDPQNtQz7~Hq8USBx5XrU7fV2theH0Ql05IQeRlTcew3PRvIEpgwxxAuEBMBX93c4RfJ4h-dwf-xNdAb1H3j9YhIf9qJ-hUwuz68AeI_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2025 Submission",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=fokB47f-mWs",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "biotechnology-design",
+      "name": "Biotechnology Design",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "biotech",
+      "examples": [
+        {
+          "title": "Nationals 2024 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/14R_8NwgUz12_KVH6P69pTgBgVLrozLbr/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "CATSA 2025 First Place",
+          "type": "link",
+          "url": "https://centennialtsa.wordpress.com/2016/03/19/biotechnology-design-first-place-finalists/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2024 First Place",
+          "type": "doc",
+          "url": "https://docs.google.com/presentation/d/1u1BvCvxcizLv3FNJ_ljtWG4wrfyKZNDy/edit?rtpof=true&sd=true",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2021",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1upB9YXVbgQ1Po3_8djTm6t2Xml6xJXVO/view",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "board-game-design",
+      "name": "Board Game Design",
+      "tsaCategory": "STEM & THE ARTS",
+      "icon": "casino",
+      "examples": [
+        {
+          "title": "Nationals 2025 First Place Demo",
+          "type": "link",
+          "url": "https://www.fox13now.com/news/local-news/northern-utah/tooele-students-buzz-to-national-victory-with-award-winning-board-game",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1pnonneJU31svWf-CY6PutYwF8dyc5psR/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2024 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1ISs8ITb5pnyo2dPhLmiIDRTHVo-f-U-l/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "VATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1NDNlLr700-N4xKnqcwuCH_MROX4-Y3hb",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "cad-architecture",
+      "name": "CAD, Architecture",
+      "tsaCategory": "ARCHITECTURE & CONSTRUCTION",
+      "icon": "design_services",
+      "examples": [
+        {
+          "title": "Nationals 2018 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1bFmUMPx7bWk-fANtHAhPId5lPSpNgOgm?usp=sharing",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1iFwo5gRTNtalje4SMV5nprReFL63gaiX/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Unknown State 2025 First Place",
+          "type": "link",
+          "url": "https://www.bulbapp.com/u/tsa-competition-cad-architecture",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "pdf",
+          "url": "https://pctsa.weebly.com/uploads/1/1/8/0/118032340/2094004.pdf",
+          "description": "Download the file to see the complete write-up."
+        }
+      ]
+    },
+    {
+      "slug": "cad-engineering",
+      "name": "CAD, Engineering",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "precision_manufacturing",
+      "examples": [
+        {
+          "title": "Nationals 2015 First Place",
+          "type": "doc",
+          "url": "https://grabcad.com/library/fixture-for-centering-connecting-rod-1",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2025 States First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1TVDBq-W079J6ZRgnoi_osSBM8CgFC6r5",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Informational Video",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=ar0kbf5yNPI",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "GATSA 2016 Submission",
+          "type": "doc",
+          "url": "https://grabcad.com/library/children-s-flashlight-concept-1",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "chapter-team",
+      "name": "Chapter Team",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "groups",
+      "examples": []
+    },
+    {
+      "slug": "childrens-stories",
+      "name": "Children's Stories",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "auto_stories",
+      "examples": [
+        {
+          "title": "WATSA 2024 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1HrpQdW-G1FzHqBatwUhtJMsnQtE_3ZCy/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1PLPeL1Trtt86yFT7doC1TAewZgxjZWFQ/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 First Place Book",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/16m2CnJ1a84-WdQrXNdU1YTy8O8GqcCPA/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 First Place Live Reading",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=hl2MYh5W9uM",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "coding",
+      "name": "Coding",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "terminal",
+      "examples": []
+    },
+    {
+      "slug": "data-science-and-analytics",
+      "name": "Data Science and Analytics",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "monitoring",
+      "examples": [
+        {
+          "title": "Nationals 2023 Second Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/19W3nA3mKGJeHR4XYySSXMUyXKe-luIOV",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2023 6th Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1bHuCUX8FLis_FjaQlRNxvitswjWhr6MN",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "PATSA 2023 Semifinalist",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1l5jEKgix7LtmadtGEirDt9yZUjadtG2q",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "NCTSA 2025 Submission",
+          "type": "doc",
+          "url": "https://docs.google.com/document/d/1XOayAFix-2y6_354rmWwX1tNXvis5Q62x5R2T2tAOmA/edit?usp=sharing",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "debating-technological-issues",
+      "name": "Debating Technological Issues",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "forum",
+      "examples": [
+        {
+          "title": "WATSA 2021 Argument First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1H2dIjtjrxgvCp142si-jieim0rauHpvI/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 First Place Rebuttal",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1-EJN3ECLq_yucGqtcXFY0YA8bZocchM6/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 Argument Second Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/14CL5m_rWUIYJsfyQMWDUfRQVLHvCsBiW/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 Rebuttal Second Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1-9uvioRRb3KUPpfLhkr0JiRy-Ken78LW/view",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "digital-video-production",
+      "name": "Digital Video Production",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "videocam",
+      "examples": [
+        {
+          "title": "Nationals 2025 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=5_Vq1vlA4ds",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "video",
+          "url": "https://youtu.be/r7IwekqVM-c?si=PAO_Tw6VEaHDb3kD",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2024 First Place",
+          "type": "video",
+          "url": "https://youtu.be/GNR0EZrVvYk?si=X97XKlkmrB06d-HX",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2015 First Place",
+          "type": "video",
+          "url": "https://youtu.be/Euf4urEHABg?si=x8AA82C9-ndLVESP",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "dragster",
+      "name": "Dragster",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "speed",
+      "examples": [
+        {
+          "title": "ExamplesFLTSA 2023 Third Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1AfdEzpH4EuRoyvApAzfdgyGSS2pva2f6",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "PATSA 2021 Regionals Race LiveStream",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=IfahLU6EBtM",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "2016 Build Guide",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=744ZZxOc1GQ",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "2019 Build Guide",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=oi9wjsHTtiw",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "drone-challenge-uav",
+      "name": "Drone Challenge (UAV)",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "flight",
+      "examples": [
+        {
+          "title": "2023 Reddit Discussion",
+          "type": "link",
+          "url": "https://www.reddit.com/r/diydrones/comments/1bz07uz/help_building_a_drone_for_a_student_competition/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "2018 Idaho Article with Drone Course",
+          "type": "link",
+          "url": "https://edventures.com/blogs/edu-drones-101/the-idaho-tsa-drone-competition",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "2019 Idaho Informational Article",
+          "type": "link",
+          "url": "https://edventures.com/blogs/edu-drones-101/2019-idaho-tsa-drone-challenge",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "2020 Idaho Informational Article",
+          "type": "link",
+          "url": "https://edventures.com/blogs/edu-drones-101/2020-idaho-tsa-drone-challenge?srsltid=AfmBOopd659AoL_NBvtNLcmmBQofRMf9e2lPxtS1nV-Di85kBrHAP1wy",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "engineering-design",
+      "name": "Engineering Design",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "engineering",
+      "examples": [
+        {
+          "title": "WATSA 2024 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1KYgjNwJXc6MbREjBqQm0VcvV54UX0Aj0/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1_o8cnI0n91oM9tgaBheeeJjyz7kXUojd",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2025 Finalist Display (Courtesy:WATSA)",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1QGfGI92vyrKsJprg_eKBCmMfUsZLxiys/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 Second Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1FbHI-8CqYSGF1JGhW6SPMMNxyB9UP0X9",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "extemporaneous-speech",
+      "name": "Extemporaneous Speech",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "campaign",
+      "examples": []
+    },
+    {
+      "slug": "fashion-design-and-technology",
+      "name": "Fashion Design and Technology",
+      "tsaCategory": "STEM & THE ARTS",
+      "icon": "checkroom",
+      "examples": [
+        {
+          "title": "Nationals 2022 First Place Article",
+          "type": "link",
+          "url": "https://www.yourobserver.com/news/2022/jul/11/braden-river-high-claims-national-tsa-title/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1jw8nRqNzgjX1ob1HXSa_oWYnsWcDc4Eo/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "PATSA 2024 First Place (above)",
+          "type": "link",
+          "url": "https://www.lewistownsentinel.com/news/local-news/2024/06/mchs-fashion-design-team-bound-for-nationals/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "COTSA 2023 First Place Article",
+          "type": "link",
+          "url": "https://www.journal-advocate.com/2023/03/08/sterling-high-school-students-fashion-takes-first-place-at-colorado-tsa-conference/",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "flight-endurance",
+      "name": "Flight Endurance",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "flight_takeoff",
+      "examples": [
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1Xq6aNOR9JDJHQrX7JVOM1qiAwUSd5P2Z/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Video of Nationals 2025 Fourth Place",
+          "type": "link",
+          "url": "https://www.facebook.com/share/v/16bu7jBFni/?mibextid=wwXIfr",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Nationals 2018 Submission in Flight",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=wnFTfEycWFU&list=PLZ55HMITIuUyh9OqtII0WqG2nKeAeiH3K&index=41",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Channel:https://www.youtube.com/@joshuawfinn",
+          "type": "video",
+          "url": "https://www.youtube.com/@joshuawfinn",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "forensic-science",
+      "name": "Forensic Science",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "fingerprint",
+      "examples": [
+        {
+          "title": "Unknown First Place Crime Scene Analysis",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/140Y_H-aUPh326TsQcm3XAoowZKqoAh0X/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "The Write-Up for the analysis above(Pine",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1BrfXsuldErZWzAYef1MHrArjmQq3hEsp/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "1.Quizlet Flash Cards Test Prep",
+          "type": "link",
+          "url": "https://quizlet.com/269752821/all-forensics-tsa-flash-cards/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "2.Quizlet Flash Cards Test Prep",
+          "type": "link",
+          "url": "https://quizlet.com/475064211/forensic-technology-tsa-quiz-flash-cards/",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "future-technology-teacher",
+      "name": "Future Technology Teacher",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "school",
+      "examples": [
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1ulGmcLtzaTVuhRITQGzSwSirw7-WTauR/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Scroll All the way down for presentation and slides examples.",
+          "type": "link",
+          "url": "https://www.bulbapp.com/u/technology-student-association-tsa~24",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "FLTSA 2023 Third Place",
+          "type": "doc",
+          "url": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/646b5d8f48c36a5da448a8f9/tsafuturetechteacherlessonplanpdf.pdf?Expires%3D2157798565%26Signature%3DHTdA40wzie9cWm3C1nq8hhpEHjxUv9Rcx4M-CriVtSsiRat481DJFaYv3fYo4csx3ogjPwZ9iZr05OWEFy8bV~XW7zvFjFnwWySO4lVmPajuamfdQOPu~J7NAa3B1DqkE5iuNZBvTH2jZm1i9QFK0eBEupbLSBDWMnMjrpM6WBs_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "NJTSA 2014 Submission",
+          "type": "doc",
+          "url": "https://prezi.com/scyqqod8kv45/tsa-future-technology-teacher/",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "geospatial-technology",
+      "name": "Geospatial Technology",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "map",
+      "examples": [
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1qPNmVuqYXGq4Soet4aLFzPf_g5_913WU/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2023 Eighth Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1QTbVKJF5Lw28nC4m-R7ByldyC0WfpiAZ",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "2025 NCTSA Submission Portfolio",
+          "type": "doc",
+          "url": "https://docs.google.com/document/d/1nbHvIdYZRKzl0vNAg_6W1c2bRjJuT5lw11V28j8ncuw/edit?usp=sharing",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing-prototype",
+      "name": "Manufacturing Prototype",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "precision_manufacturing",
+      "examples": [
+        {
+          "title": "Nationals 2025 Third Place Portfolio",
+          "type": "doc",
+          "url": "https://docs.google.com/document/d/169205F86EYj0l8qH3lM7mHaGUjEd2yanW48_-RCPK-0/edit?usp=sharing",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Informational Video",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=HbZyPLYzsk0",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "https://cad.onshape.com/documents/c6980a2f01c2040af02bd7c0/w/b06359...",
+          "type": "doc",
+          "url": "https://cad.onshape.com/documents/c6980a2f01c2040af02bd7c0/w/b063592827fd2b13fbf2af66/e/e3698f4eb76ba5e454bf0259",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Unknown Submission (FLTSA 2025?)",
+          "type": "link",
+          "url": "https://www.bulbapp.com/u/technology-student-association-manufacturing-prototype",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "music-production",
+      "name": "Music Production",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "music_note",
+      "examples": [
+        {
+          "title": "Nationals 2015 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=PPMDsEJXwBs",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2019 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=ty9JrpSK0g8&list=PLZ55HMITIuUyh9OqtII0WqG2nKeAeiH3K&index=58",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1QSzCgR9z6RJMmVuABZXQW3SeVRA1MLPm/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "TXTSA 2022 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=DdhmVbu1uKg",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "on-demand-video",
+      "name": "On Demand Video",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "movie",
+      "examples": [
+        {
+          "title": "Nationals 2025 First Place",
+          "type": "video",
+          "url": "https://youtu.be/4NX20Qbzdg8?si=nxC85e0wUjtfzaMU",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "video",
+          "url": "https://youtu.be/r7IwekqVM-c?si=T5yCl6_NsuaWLno7",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2022 First Place",
+          "type": "video",
+          "url": "https://youtu.be/Y13nWoNe9uc?si=CWxbxwg4MH1UAHrI",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2023 Second Place",
+          "type": "video",
+          "url": "https://youtu.be/lK2Ws1JXoR0?si=EdvaViOqoEe1lwoR",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "photographic-technology",
+      "name": "Photographic Technology",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "photo_camera",
+      "examples": [
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/142FBXlWqshuVs7yFJjTzsFq9U7oMB8Il",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1UgJSUPj4T-fnl0qVfzZB7jagdxsuK82m",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2022 First Place Instagram Post of All Pictures",
+          "type": "link",
+          "url": "https://www.instagram.com/p/CfcGXA-AfQd/?img_index=9",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Nationals Unknown First Place All Pictures",
+          "type": "link",
+          "url": "https://bscott01.wixsite.com/portfolio/tsa-competition",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "prepared-presentation",
+      "name": "Prepared Presentation",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "podium",
+      "examples": [
+        {
+          "title": "Nationals 2024 Submission",
+          "type": "doc",
+          "url": "https://prezi.com/p/d2lypus3q6uf/tsa-prepared-presentation-evolution-of-excellence/",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "2021 Nationals Submission",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s8LEjACIs1w",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "TXTSA 2012 Submission",
+          "type": "doc",
+          "url": "https://prezi.com/_rbumhm_xg6_/tsa-prepared-presentation/",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Unknown 2025 Submission",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=t8zVOsMLR28&t=16s",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "promotional-design",
+      "name": "Promotional Design",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "campaign",
+      "examples": [
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1AHo3IHqD-b8RF5TuURhKhm49II6D3jzD/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2023 Semifinalist",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1DD24rIKoQkGRnIYw8q4k30Q8U8b60Ojn",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2019 Fourth Place",
+          "type": "link",
+          "url": "https://www.behance.net/gallery/82789975/TSA-Promotional-Design-2019?locale=en_US",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Unknown Submission (good though)",
+          "type": "link",
+          "url": "https://lexi07musiclife9467.myportfolio.com/promotional-design",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "robotics",
+      "name": "Robotics",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "smart_toy",
+      "examples": []
+    },
+    {
+      "slug": "senior-solar-sprint",
+      "name": "Senior Solar Sprint",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "solar_power",
+      "examples": [
+        {
+          "title": "KSTSA 2024 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/drive/folders/1fUbjpYPYfLkk8De4XcJbjqCCMQixaOOT",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals Top 16 Run",
+          "type": "link",
+          "url": "https://www.facebook.com/100083225625560/videos/solar-sprint/460535710025053/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "2025 Senior Solar Sprint 3D Model Guide",
+          "type": "video",
+          "url": "https://youtube.com/playlist?list=PLjkco2eJ50e3SncapEMP4To2GOS2h1wjt&si=baNby07NYH2d0G11",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "software-development",
+      "name": "Software Development",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "code",
+      "examples": [
+        {
+          "title": "Nationals 2021 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=srHOsZTCI5Y",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1pUytOVAVeelYmFPbAk7MuM4-Q5j4Khn-/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1EYlExDAsHmnG5nYhbGoQOZ9c8VT3hy8o/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2021 Ninth Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=VN_Foxo-LKc",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "stem-mass-media",
+      "name": "STEM Mass Media",
+      "tsaCategory": "COMMUNICATIONS",
+      "icon": "dynamic_feed",
+      "examples": [
+        {
+          "title": "Nationals 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1JdW0S-_Qyqj_Na8bJeTNobUvNyi03I2Y/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=JDzWwm1ZfFQ",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2025 Second Place",
+          "type": "video",
+          "url": "https://youtu.be/Ca6Adx4nmgI?si=SIS-wJwOAvf5mcdc",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2025 Submission",
+          "type": "video",
+          "url": "https://youtu.be/6cHsF4rDzN4?si=Zy5FE-qz8KXTeG4q",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "structural-design-and-engineering",
+      "name": "Structural Design and Engineering",
+      "tsaCategory": "ARCHITECTURE & CONSTRUCTION",
+      "icon": "foundation",
+      "examples": [
+        {
+          "title": "Nationals 2024 Finalist Portfolio",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/11QnXeHmU-Mjojl4RbN9-q2CjRCcbhpFM/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Unknown 2020 Bridge Testing (but he edges it into 4 videos)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N4WY_jDBvow",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "The Actual Test for above",
+          "type": "video",
+          "url": "https://youtu.be/N4WY_jDBvow",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Unknown 2020 Teacher Lists our Requirements Met by Bridge",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=MdxsSoncDGU",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "system-control-technology",
+      "name": "System Control Technology",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "tune",
+      "examples": [
+        {
+          "title": "Nationals 2010 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=WI-JMgbNH_c",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2008 First Place",
+          "type": "video",
+          "url": "https://youtu.be/UB09fT5sC5w?si=FXc0A2nQASjruF0M",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "MOTSA 2017 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=gPtLuwWOjU0",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2018 Third Place",
+          "type": "link",
+          "url": "https://www.facebook.com/grizzlytsa/videos/the-3rd-place-solution-to-the-2018-national-tsa-system-control-technology-proble/1799128950177656/",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "technology-bowl",
+      "name": "Technology Bowl",
+      "tsaCategory": "LEADERSHIP",
+      "icon": "quiz",
+      "examples": []
+    },
+    {
+      "slug": "technology-problem-solving",
+      "name": "Technology Problem Solving",
+      "tsaCategory": "TECHNOLOGY & RESEARCH",
+      "icon": "construction",
+      "examples": [
+        {
+          "title": "KSTSA Unknown First Place Article with Bridge Specs",
+          "type": "link",
+          "url": "https://www.bishopcarroll.com/apps/news/article/1626671",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Unknown Second Place(pine",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1LeG0pJW50yMx9Q4LLK1WIMD6Yi_tlMd0/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "GATSA 2023 Submission",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Jz-ydooxDzE",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "TXTSA 2023 Submission",
+          "type": "video",
+          "url": "https://youtu.be/Vyn02BGpsN8?si=YmpgbkF-Y-OU5kOz",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "transportation-modeling",
+      "name": "Transportation Modeling",
+      "tsaCategory": "MANUFACTURING & TRANSPORTATION",
+      "icon": "directions_car",
+      "examples": [
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "link",
+          "url": "https://www.barrow.k12.ga.us/news/1772066/wbhs-students-place-at-tsa-nationals",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "Nationals 2021 First Place CAD Model",
+          "type": "doc",
+          "url": "https://grabcad.com/library/1952-cadillac-eldorado-tsa-transportation-modeling-challenge-1",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "Nationals 2024 First Place",
+          "type": "video",
+          "url": "https://youtube.com/shorts/KZMkcpK_xf4?si=56fcJrp5sHBw0CBx",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2023 Fourth",
+          "type": "video",
+          "url": "https://www.youtube.com/shorts/AMdSoLdPoVY",
+          "description": "Watch this submission to see the format in action."
+        }
+      ]
+    },
+    {
+      "slug": "video-game-design",
+      "name": "Video Game Design",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "sports_esports",
+      "examples": [
+        {
+          "title": "Nationals 2025 First Place",
+          "type": "link",
+          "url": "https://nobenx.itch.io/two-factor",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/18ivrPLSvjfgagUp16hWKfKmOWISL-7iQ/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "ALTSA 2022 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=g82dnYlwLxs",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "WATSA 2021 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1a4he0MplZd2osIWp2oGIWgSgsIsGVog8/view",
+          "description": "Open this document to review the full submission."
+        }
+      ]
+    },
+    {
+      "slug": "virtual-reality-simulation-vr",
+      "name": "Virtual Reality Simulation (VR)",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "view_in_ar",
+      "examples": [
+        {
+          "title": "Nationals 2023 First Place",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=owsYK06uaKs",
+          "description": "Watch this submission to see the format in action."
+        },
+        {
+          "title": "Nationals 2019 First Place Reddit Trhead (needs inspection)",
+          "type": "link",
+          "url": "https://www.reddit.com/r/oculus/comments/cfrfck/wormwood_chernobyllike_vr_game_won_first_place/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "WATSA 2025 First Place",
+          "type": "doc",
+          "url": "https://drive.google.com/file/d/1Eek2RMeiDOOkKfVklaRHOdEedQ09ZO9-/view",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "OKTSA 2023 First Place",
+          "type": "link",
+          "url": "https://www.oktsa.org/competitions/virtual-reality-simulation-(vr)-hs?pgid=llk5dn0b-httpsvideo.wixstatic.comvideo3706af_83fa7b3bb42d476fadf89e9219290e06480pmp4file.mp4",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    },
+    {
+      "slug": "webmaster",
+      "name": "Webmaster",
+      "tsaCategory": "COMPUTER SCIENCE",
+      "icon": "language",
+      "examples": [
+        {
+          "title": "GitHub Page for Nationals 2019 First Place, idk how to navigate ts",
+          "type": "doc",
+          "url": "https://github.com/akshitdewan/TSA-Webmaster",
+          "description": "Open this document to review the full submission."
+        },
+        {
+          "title": "PATSA Regionals First Place",
+          "type": "link",
+          "url": "https://telenometryhealth.bradykondek.com/",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "FLTSA 2023 Fifth Place",
+          "type": "link",
+          "url": "http://www.exosyzygy.com",
+          "description": "Open this resource for more detail on the approach."
+        },
+        {
+          "title": "https://lunarleisure.com/",
+          "type": "link",
+          "url": "https://lunarleisure.com/",
+          "description": "Open this resource for more detail on the approach."
+        }
+      ]
+    }
+  ]
+}

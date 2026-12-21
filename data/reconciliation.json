@@ -1,0 +1,397 @@
+{
+  "pdf": {
+    "file": "All HS Events .pdf",
+    "pages": 48,
+    "events": 39,
+    "linkAnnotations": 360,
+    "uniqueRawUrls": 341,
+    "notes": [
+      "9 wrapped multi-line link annotations merged into 5 entries (Architectural theme URL, 2 Google Docs viewer portfolio links, 2 Onshape models).",
+      "1 split entry repaired: Transportation Modeling line \"Nationals 2023 Fourth Pl[link]ace\" -> one entry \"Nationals 2023 Fourth Place\" plus one \"TSA Transportation Modeling (Third Place at Nationals 2023) - Kyle Purser\".",
+      "Event sections with zero links in the PDF: Coding, Extemporaneous Speech, Robotics, Technology Bowl. Chapter Team has no section in the PDF."
+    ]
+  },
+  "legacySite": {
+    "events": 40,
+    "examples": 138,
+    "allPresentInPdf": true,
+    "missingFromPdf": 0
+  },
+  "merge": {
+    "finalEntries": 348,
+    "kinds": {
+      "resource": 64,
+      "example": 284
+    },
+    "types": {
+      "video": 170,
+      "website": 47,
+      "document": 97,
+      "social": 5,
+      "pdf": 9,
+      "article": 19,
+      "audio": 1
+    },
+    "dropped": [
+      {
+        "event": "CAD, Engineering",
+        "title": "https://grabcad.com/library/fixture-for-centering-connecting-rod-1",
+        "url": "https://grabcad.com/library/fixture-for-centering-connecting-rod-1",
+        "reason": "duplicate raw URL already listed under (16,215) in the same event"
+      }
+    ],
+    "duplicateUrlEntries": 7
+  },
+  "duplicateUrlEntries": [
+    {
+      "url": "youtu.be/jqh1YeSzpdA?si=KY6jUmcK0Rok2P_7",
+      "entries": [
+        {
+          "event": "Digital Video Production",
+          "title": "COTSA 2015 First Place"
+        },
+        {
+          "event": "Digital Video Production",
+          "title": "Nationals 2022 First Place"
+        }
+      ]
+    },
+    {
+      "url": "yourobserver.com/news/2022/jul/11/braden-river-high-claims-national-tsa-title",
+      "entries": [
+        {
+          "event": "Fashion Design and Technology",
+          "title": "Nationals 2022 First Place Article"
+        },
+        {
+          "event": "Transportation Modeling",
+          "title": "Nationals 2022 submission(Source for above)"
+        }
+      ]
+    },
+    {
+      "url": "drive.google.com/file/d/140Y_H-aUPh326TsQcm3XAoowZKqoAh0X/view",
+      "entries": [
+        {
+          "event": "Forensic Science",
+          "title": "Unknown First Place Crime Scene Analysis (Pinecrest)"
+        },
+        {
+          "event": "Forensic Science",
+          "title": "WATSA 2021 First Place Write-Up"
+        }
+      ]
+    },
+    {
+      "url": "drive.google.com/file/d/1BrfXsuldErZWzAYef1MHrArjmQq3hEsp/view",
+      "entries": [
+        {
+          "event": "Forensic Science",
+          "title": "The Write-Up for the analysis above (Pine Crest)"
+        },
+        {
+          "event": "Forensic Science",
+          "title": "WATSA 2021 Second Place"
+        }
+      ]
+    },
+    {
+      "url": "youtube.com/watch?v=DdhmVbu1uKg",
+      "entries": [
+        {
+          "event": "Music Production",
+          "title": "TXTSA 2022 First Place"
+        },
+        {
+          "event": "Music Production",
+          "title": "Nationals 2021 First Place"
+        }
+      ]
+    },
+    {
+      "url": "drive.google.com/file/d/1LeG0pJW50yMx9Q4LLK1WIMD6Yi_tlMd0/view",
+      "entries": [
+        {
+          "event": "Technology Problem Solving",
+          "title": "Unknown Second Place (Pine Crest)"
+        },
+        {
+          "event": "Technology Problem Solving",
+          "title": "WATSA 2021 Second Place"
+        }
+      ]
+    },
+    {
+      "url": "youtube.com/watch?v=JAOgagMkowo",
+      "entries": [
+        {
+          "event": "Virtual Reality Simulation (VR)",
+          "title": "Unknown 2025 (low quality)"
+        },
+        {
+          "event": "Virtual Reality Simulation (VR)",
+          "title": "Unknown 2025 Submission"
+        }
+      ]
+    }
+  ],
+  "dataNotes": [
+    "4 entries are Google Docs viewer links with expiring signed URLs (Audio Podcasting x2, Data Science, Future Technology Teacher); they may stop working after the signature expires.",
+    "19 URL values are listed more than once (same link labelled with two different placements, or shared between two events, e.g. the yourobserver article in Fashion Design and Transportation Modeling). All are kept; see duplicateUrlEntries.",
+    "Titles come from the PDF link text; obvious typos were corrected (Unknown, Quality, Write-Up, Thread, Submission) and long parenthetical notes were moved to the note field. Informal author wording is otherwise preserved.",
+    "News articles labelled with a placement (e.g. \"Nationals 2023 First Place\" linking to a newspaper story) are kept and tagged kind=resource, tags=[news]; they point to coverage rather than the project file.",
+    "The user expected 247+ or 400+ examples: the PDF contains 360 link annotations (349 entries after merging/repair, 348 after removing one duplicate), not 400. No larger source was found in the repo or its history."
+  ],
+  "ideasFromSourcePdf": [
+    {
+      "event": "Extemporaneous Speech",
+      "note": "Instead of examples on the website, give students a random topic to talk about, and have the AI record and grade their speaking."
+    },
+    {
+      "event": "Robotics",
+      "note": "Only a plain-text design-problem URL was given in the PDF; no example links."
+    }
+  ],
+  "perEvent": [
+    {
+      "event": "Animatronics",
+      "legacy": 4,
+      "merged": 15,
+      "added": 11
+    },
+    {
+      "event": "Architectural Design",
+      "legacy": 4,
+      "merged": 16,
+      "added": 12
+    },
+    {
+      "event": "Audio Podcasting",
+      "legacy": 4,
+      "merged": 11,
+      "added": 7
+    },
+    {
+      "event": "Biotechnology Design",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Board Game Design",
+      "legacy": 4,
+      "merged": 14,
+      "added": 10
+    },
+    {
+      "event": "CAD, Architecture",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "CAD, Engineering",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Chapter Team",
+      "legacy": 0,
+      "merged": 0,
+      "added": 0
+    },
+    {
+      "event": "Children's Stories",
+      "legacy": 4,
+      "merged": 14,
+      "added": 10
+    },
+    {
+      "event": "Coding",
+      "legacy": 0,
+      "merged": 0,
+      "added": 0
+    },
+    {
+      "event": "Data Science and Analytics",
+      "legacy": 4,
+      "merged": 11,
+      "added": 7
+    },
+    {
+      "event": "Debating Technological Issues",
+      "legacy": 4,
+      "merged": 10,
+      "added": 6
+    },
+    {
+      "event": "Digital Video Production",
+      "legacy": 4,
+      "merged": 16,
+      "added": 12
+    },
+    {
+      "event": "Dragster",
+      "legacy": 4,
+      "merged": 16,
+      "added": 12
+    },
+    {
+      "event": "Drone Challenge (UAV)",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "Engineering Design",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "Extemporaneous Speech",
+      "legacy": 0,
+      "merged": 0,
+      "added": 0
+    },
+    {
+      "event": "Fashion Design and Technology",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Flight Endurance",
+      "legacy": 4,
+      "merged": 15,
+      "added": 11
+    },
+    {
+      "event": "Forensic Science",
+      "legacy": 4,
+      "merged": 10,
+      "added": 6
+    },
+    {
+      "event": "Future Technology Teacher",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "Geospatial Technology",
+      "legacy": 3,
+      "merged": 3,
+      "added": 0
+    },
+    {
+      "event": "Manufacturing Prototype",
+      "legacy": 4,
+      "merged": 6,
+      "added": 2
+    },
+    {
+      "event": "Music Production",
+      "legacy": 4,
+      "merged": 14,
+      "added": 10
+    },
+    {
+      "event": "On Demand Video",
+      "legacy": 4,
+      "merged": 14,
+      "added": 10
+    },
+    {
+      "event": "Photographic Technology",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Prepared Presentation",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Promotional Design",
+      "legacy": 4,
+      "merged": 5,
+      "added": 1
+    },
+    {
+      "event": "Robotics",
+      "legacy": 0,
+      "merged": 0,
+      "added": 0
+    },
+    {
+      "event": "Senior Solar Sprint",
+      "legacy": 3,
+      "merged": 3,
+      "added": 0
+    },
+    {
+      "event": "Software Development",
+      "legacy": 4,
+      "merged": 11,
+      "added": 7
+    },
+    {
+      "event": "STEM Mass Media",
+      "legacy": 4,
+      "merged": 9,
+      "added": 5
+    },
+    {
+      "event": "Structural Design and Engineering",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "System Control Technology",
+      "legacy": 4,
+      "merged": 7,
+      "added": 3
+    },
+    {
+      "event": "Technology Bowl",
+      "legacy": 0,
+      "merged": 0,
+      "added": 0
+    },
+    {
+      "event": "Technology Problem Solving",
+      "legacy": 4,
+      "merged": 6,
+      "added": 2
+    },
+    {
+      "event": "Transportation Modeling",
+      "legacy": 4,
+      "merged": 10,
+      "added": 6
+    },
+    {
+      "event": "Video Game Design",
+      "legacy": 4,
+      "merged": 10,
+      "added": 6
+    },
+    {
+      "event": "Virtual Reality Simulation (VR)",
+      "legacy": 4,
+      "merged": 14,
+      "added": 10
+    },
+    {
+      "event": "Webmaster",
+      "legacy": 4,
+      "merged": 8,
+      "added": 4
+    }
+  ]
+}

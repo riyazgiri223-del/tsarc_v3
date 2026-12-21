@@ -1,0 +1,292 @@
+"""Build the condensed TSA event-example dataset from the parsed PDF entries.
+
+Inputs (produced by scripts/extract_pdf_links.py):
+  scripts/_work/entries_v5.json   - entries with page, yline, label, url, event
+  legacy data/examples.json copied to scripts/_work/legacy_examples.json
+
+Outputs:
+  data/examples.json          - merged master list grouped by event
+  EXAMPLES.md                 - human-readable list grouped by event
+  data/reconciliation.json    - PDF vs legacy site reconciliation details
+"""
+import json, re, os
+from collections import defaultdict, OrderedDict
+from urllib.parse import urlparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+WORK = os.path.join(HERE, '_work')
+
+entries = json.load(open(os.path.join(WORK, 'entries_v5.json'), encoding='utf-8'))
+repo = json.load(open(os.path.join(WORK, 'legacy_examples.json'), encoding='utf-8'))
+repo_events = OrderedDict((e['name'], e) for e in repo['events'])
+
+DROP = {(17, 322)}   # raw duplicate of (16,215) in CAD Engineering
+
+OV = {
+ (1, 564):  {'title': 'TSA Animatronics Presentation', 'kind': 'resource', 'tags': ['overview']},
+ (2, 437):  {'title': '2026 Architectural Design Theme & Problem Statement', 'type': 'pdf', 'kind': 'resource'},
+ (10, 147): {'type': 'article', 'note': 'Source URL is a 2016 WordPress post while the label says CATSA 2025 First Place (possible mismatch in source PDF)'},
+ (10, 592): {'title': '2024 Nationals Submission (Made Semifinals)', 'note': 'Courtesy https://www.bulbapp.com/u/audio-podcasting'},
+ (10, 461): {'title': 'Portfolio for Nationals 2023 Seventh Place (Jasmine Gannaoui)', 'type': 'document', 'note': 'Google Docs viewer link (expiring signed URL)'},
+ (17, 664): {'title': '2021 Submission', 'note': 'Author notes: this project is inaccurate'},
+ (18, 203): {'title': 'Portfolio (Fifth Place at Nationals 2023)', 'type': 'document', 'note': 'Source text: "Portfolio for above (Fifth Place at Nationals 2023)" - Google Docs viewer link (expiring signed URL)'},
+ (28, 477): {'title': 'YouTube Channel: @joshuawfinn', 'type': 'website'},
+ (28, 155): {'title': 'Full Plane Example - Onshape Sketch', 'type': 'website', 'note': 'Author: "Full plane example? this link is just a sketch?"'},
+ (31, 474): {'title': 'Onshape CAD Model', 'type': 'website', 'note': 'Link label in source is the raw Onshape URL'},
+ (33, 434): {'title': 'Nationals 2023 First Place (Drive File)', 'type': 'document'},
+ (39, 406): {'title': 'Unknown Second Place (Pine Crest)'},
+ (40, 688): {'title': 'Nationals 2023 Fourth Place'},
+ (40, 664): {'title': 'TSA Transportation Modeling (Third Place at Nationals 2023) - Kyle Purser', 'note': 'Repaired from a split source line ("Nationals 2023 Fourth Pl[link]ace")'},
+ (43, 395): {'title': 'Nationals 2019 First Place (Reddit Thread)', 'type': 'social', 'note': 'Author: needs inspection'},
+ (44, 448): {'title': 'lunarleisure.com', 'type': 'website'},
+ (44, 424): {'title': 'maitso.vercel.app', 'type': 'website'},
+ (44, 400): {'title': 'rocketspace.vercel.app (Pine Crest)', 'type': 'website'},
+ (44, 376): {'title': 'spacetraining.netlify.app (Pine Crest)', 'type': 'website'},
+ (44, 352): {'title': 'Nationals 2019 First Place (GitHub)', 'type': 'website', 'note': 'Author: idk how to navigate ts'},
+ (44, 472): {'title': 'FLTSA 2023 Fifth Place', 'type': 'website'},
+ (38, 103): {'title': '2025-26 System Control Problem Statement (Regionals/States)', 'type': 'pdf', 'note': 'Author: "Regionals or States (idk) problem statement for this year"'},
+ (38, 712): {'title': 'Unknown 2020 Bridge Testing', 'note': 'Author: "but he edges it into 4 videos"'},
+}
+
+RES_REF = [
+ (1, 564, 'overview'), (1, 540, 'link'), (2, 437, 'prompt'), (2, 220, 'news'), (3, 113, 'news'),
+ (4, 433, 'news'), (7, 346, 'news'), (9, 499, 'news'), (9, 475, 'informational video'),
+ (9, 451, 'informational video'), (10, 664, 'informational video'), (13, 712, 'informational video'),
+ (47, 366, 'news'), (48, 514, 'news'),
+ (15, 688, 'informational video'), (15, 302, 'informational video'), (17, 712, 'prompt'),
+ (17, 688, 'prompt'), (14, 664, 'informational video'), (14, 496, 'informational video'),
+ (17, 175, 'template'), (18, 616, 'informational video'),
+ (21, 664, 'guide'), (21, 640, 'guide'), (21, 520, 'guide'), (21, 472, 'guide'),
+ (21, 449, 'guide'), (21, 401, 'guide'),
+ (23, 346, 'discussion'), (23, 322, 'article'), (23, 298, 'article'), (23, 274, 'article'),
+ (23, 202, 'talk'),
+ (24, 122, 'informational video'),
+ (25, 301, 'news'), (27, 287, 'news'), (27, 263, 'article'), (27, 239, 'news'),
+ (28, 477, 'channel'), (28, 454, 'guide'), (28, 430, 'guide'), (28, 406, 'guide'),
+ (28, 382, 'guide'), (28, 334, 'guide'), (28, 310, 'kit'), (28, 286, 'kit'), (28, 214, 'kit'),
+ (29, 604, 'study'), (29, 580, 'study'), (29, 556, 'study'), (29, 461, 'discussion'),
+ (29, 437, 'study'), (29, 413, 'study'), (29, 254, 'examples collection'),
+ (30, 239, 'informational video'),
+ (34, 473, 'informational video'), (34, 401, 'workshop'),
+ (36, 103, 'guide'),
+ (37, 517, 'article'),
+ (38, 151, 'informational video'), (38, 103, 'prompt'),
+ (39, 311, 'news'),
+ (40, 568, 'news'), (42, 712, 'news'),
+]
+RES = {(p, y): t for p, y, t in RES_REF}
+
+TITLE_FIX = [
+ ('Unknowkn', 'Unknown'), ('Unkonwn', 'Unknown'), ('Unkown', 'Unknown'), ('Uknown', 'Unknown'),
+ ('Qulaity', 'Quality'), ('Qaulity', 'Quality'), ('lowquality', 'low quality'),
+ ('Write=Up', 'Write-Up'), ('Trhead', 'Thread'), ('SUbmission', 'Submission'),
+ ('2025States', '2025 States'), ('3d Model', '3D Model'), ('YoutubePlaylist', 'YouTube Playlist'),
+ ('Pine crest', 'Pine Crest'), ('Courtesy:WATSA', 'Courtesy: WATSA'),
+]
+
+def clean_title(t):
+    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s*-+>\s*$', '', t)
+    for a, b in TITLE_FIX:
+        t = t.replace(a, b)
+    return t
+
+DOC_HOSTS = ('drive.google.com', 'docs.google.com', 'canva.com', 'prezi.com',
+             'scribd.com', 'coursehero.com', 'bulbapp.com')
+ARTICLE_HOSTS = ('timesnews.net', 'gettysburgtimes.com', 'bedfordgazette.com', 'fl-ate.org',
+ 'newjerseyhills.com', 'fox13now.com', 'thenorthernlight.com', 'yourobserver.com',
+ 'lewistownsentinel.com', 'journal-advocate.com', 'barrow.k12.ga.us', 'bishopcarroll.com',
+ 'eurekalert.org', 'edventures.com', 'characterfashiondesign.blogspot.com',
+ 'centennialtsa.wordpress.com')
+
+def classify_type(url):
+    u = url.lower()
+    p = urlparse(u)
+    host = p.netloc.replace('www.', '')
+    path = p.path
+    if 'youtube.com' in host or host == 'youtu.be':
+        return 'video'
+    if host.endswith('facebook.com') and ('/videos/' in path or '/share/v/' in path or '/reel/' in path):
+        return 'video'
+    if host.endswith('instagram.com') and '/reel/' in path:
+        return 'video'
+    if (host.endswith('facebook.com') or host.endswith('instagram.com')
+            or host.endswith('linkedin.com') or host.endswith('reddit.com')):
+        return 'social'
+    if host in DOC_HOSTS:
+        return 'document'
+    if path.endswith('.pdf'):
+        return 'pdf'
+    if path.endswith(('.pptx', '.ppt', '.docx', '.xlsx')):
+        return 'document'
+    if path.endswith('.mp3'):
+        return 'audio'
+    if host in ARTICLE_HOSTS:
+        return 'article'
+    return 'website'
+
+final_events = OrderedDict()
+for name, ev in repo_events.items():
+    final_events[name] = {'slug': ev['slug'], 'name': name, 'tsaCategory': ev['tsaCategory'],
+                          'icon': ev.get('icon', ''), 'examples': []}
+
+by = defaultdict(list)
+for e in entries:
+    by[e['event']].append(e)
+
+dropped = []
+for name in repo_events:
+    idx = 0
+    for e in by.get(name, []):
+        key = (e['page'], e['yline'])
+        if key in DROP:
+            dropped.append({'event': name, 'title': e['label'], 'url': e['url'],
+                            'reason': 'duplicate raw URL already listed under (16,215) in the same event'})
+            continue
+        ov = OV.get(key, {})
+        title = ov.get('title') or clean_title(e['label'])
+        note = ov.get('note', '')
+        if not ov.get('title'):
+            m = re.search(r'\s+\(', title)
+            if m:
+                tail = title[m.start():].strip()
+                if len(tail) > 28:
+                    title = title[:m.start()].strip()
+                    tail = re.sub(r'\)\s*\(', '; ', tail).strip('()').strip()
+                    note = (note + ' ' if note else '') + tail
+        url = e['url'].strip()
+        typ = ov.get('type') or classify_type(url)
+        kind = ov.get('kind') or ('resource' if key in RES else 'example')
+        tags = []
+        if key in RES and 'tags' not in ov:
+            tags = [RES[key]]
+        if ov.get('tags'):
+            tags = ov['tags']
+        idx += 1
+        ex = OrderedDict()
+        ex['id'] = f"{repo_events[name]['slug']}-{idx:02d}"
+        ex['title'] = title
+        ex['url'] = url
+        ex['type'] = typ
+        ex['kind'] = kind
+        if tags:
+            ex['tags'] = tags
+        if note:
+            ex['note'] = note
+        ex['event'] = name
+        ex['tsaCategory'] = repo_events[name]['tsaCategory']
+        final_events[name]['examples'].append(ex)
+
+events_list = list(final_events.values())
+for ev in events_list:
+    ev['exampleCount'] = len(ev['examples'])
+
+total = sum(ev['exampleCount'] for ev in events_list)
+kinds = defaultdict(int)
+types = defaultdict(int)
+for ev in events_list:
+    for ex in ev['examples']:
+        kinds[ex['kind']] += 1
+        types[ex['type']] += 1
+
+out = OrderedDict()
+out['meta'] = OrderedDict([
+ ('name', 'TSA Resource Center - Event Examples'),
+ ('version', '2.0'),
+ ('generatedAt', '2026-12-21'),
+ ('description', 'Merged master list of TSA high school competitive event examples. Supersedes the 40 legacy HTML pages in tsarc v1.'),
+ ('sources', [
+   {'name': 'All HS Events.pdf', 'detail': '48-page Google Docs export with 360 embedded link annotations across 39 events (Chapter Team absent)', 'pages': 48, 'linkAnnotations': 360},
+   {'name': 'tsarc v1 site (legacy)', 'detail': '40 event pages, 138 example links; all 138 URLs are present in the PDF', 'events': 40, 'examples': 138},
+ ]),
+ ('reconciliation', {
+   'pdfLinkAnnotations': 360,
+   'mergedWrappedLinkAnnotations': 9,
+   'repairedSplitEntries': 1,
+   'droppedDuplicates': len(dropped),
+   'finalExamples': total,
+   'eventsInPdf': 39,
+   'eventsTotal': 40,
+   'eventsWithExamples': sum(1 for ev in events_list if ev['exampleCount'] > 0),
+   'eventsWithoutExamples': [ev['name'] for ev in events_list if ev['exampleCount'] == 0],
+   'legacyExamplesMissingFromPdf': 0,
+   'examplesAddedOverLegacy': total - 138,
+ }),
+ ('fieldGuide', {
+   'type': ['video', 'document', 'pdf', 'article', 'website', 'social', 'audio'],
+   'kind': ['example (a student submission/project)', 'resource (guides, prompts, news, study material, informational videos, etc.)'],
+ }),
+])
+out['events'] = events_list
+
+json.dump(out, open(os.path.join(ROOT, 'data', 'examples.json'), 'w', encoding='utf-8'),
+          indent=2, ensure_ascii=False)
+
+md = []
+md.append('# TSA Event Examples (Master List)\n')
+md.append(f'Generated: {out["meta"]["generatedAt"]}  ')
+nz = sum(1 for ev in events_list if ev['exampleCount'] > 0)
+md.append(f'**{total} entries across {nz} of 40 events** (no examples yet: {", ".join(out["meta"]["reconciliation"]["eventsWithoutExamples"])}).\n')
+md.append('Each entry has a `type` (`video`, `document`, `pdf`, `article`, `website`, `social`, `audio`) and a `kind` (`example` = a student submission, `resource` = guides, prompts, news, study material, informational videos, etc.).\n')
+for ev in events_list:
+    md.append(f'## {ev["name"]} ({ev["exampleCount"]})\n')
+    md.append(f'*{ev["tsaCategory"]}*\n')
+    if not ev['examples']:
+        md.append('_No examples yet._\n')
+        continue
+    for i, ex in enumerate(ev['examples'], 1):
+        tg = [ex['kind']] + ex.get('tags', [])
+        extra = ' _(' + ', '.join(tg) + ')_'
+        note = f' - {ex["note"]}' if ex.get('note') else ''
+        md.append(f'{i}. [{ex["title"]}]({ex["url"]}) `{ex["type"]}`{extra}{note}')
+    md.append('')
+open(os.path.join(ROOT, 'EXAMPLES.md'), 'w', encoding='utf-8').write('\n'.join(md))
+
+def norm(u):
+    return u.strip().rstrip('/').replace('https://', '').replace('http://', '').replace('www.', '')
+
+url_counter = defaultdict(list)
+for ev in events_list:
+    for ex in ev['examples']:
+        url_counter[norm(ex['url'])].append({'event': ev['name'], 'title': ex['title']})
+dups = {u: v for u, v in url_counter.items() if len(v) > 1}
+
+recon = OrderedDict()
+recon['pdf'] = {
+ 'file': 'All HS Events .pdf',
+ 'pages': 48, 'events': 39, 'linkAnnotations': 360, 'uniqueRawUrls': 341,
+ 'notes': [
+   '9 wrapped multi-line link annotations merged into 5 entries (Architectural theme URL, 2 Google Docs viewer portfolio links, 2 Onshape models).',
+   '1 split entry repaired: Transportation Modeling line "Nationals 2023 Fourth Pl[link]ace" -> one entry "Nationals 2023 Fourth Place" plus one "TSA Transportation Modeling (Third Place at Nationals 2023) - Kyle Purser".',
+   'Event sections with zero links in the PDF: Coding, Extemporaneous Speech, Robotics, Technology Bowl. Chapter Team has no section in the PDF.',
+ ],
+}
+recon['legacySite'] = {'events': 40, 'examples': 138, 'allPresentInPdf': True, 'missingFromPdf': 0}
+recon['merge'] = {'finalEntries': total, 'kinds': dict(kinds), 'types': dict(types),
+                  'dropped': dropped, 'duplicateUrlEntries': len(dups)}
+recon['duplicateUrlEntries'] = [{'url': u, 'entries': v} for u, v in dups.items()]
+recon['dataNotes'] = [
+ '4 entries are Google Docs viewer links with expiring signed URLs (Audio Podcasting x2, Data Science, Future Technology Teacher); they may stop working after the signature expires.',
+ '19 URL values are listed more than once (same link labelled with two different placements, or shared between two events, e.g. the yourobserver article in Fashion Design and Transportation Modeling). All are kept; see duplicateUrlEntries.',
+ 'Titles come from the PDF link text; obvious typos were corrected (Unknown, Quality, Write-Up, Thread, Submission) and long parenthetical notes were moved to the note field. Informal author wording is otherwise preserved.',
+ 'News articles labelled with a placement (e.g. "Nationals 2023 First Place" linking to a newspaper story) are kept and tagged kind=resource, tags=[news]; they point to coverage rather than the project file.',
+ 'The user expected 247+ or 400+ examples: the PDF contains 360 link annotations (349 entries after merging/repair, 348 after removing one duplicate), not 400. No larger source was found in the repo or its history.',
+]
+recon['ideasFromSourcePdf'] = [
+ {'event': 'Extemporaneous Speech', 'note': 'Instead of examples on the website, give students a random topic to talk about, and have the AI record and grade their speaking.'},
+ {'event': 'Robotics', 'note': 'Only a plain-text design-problem URL was given in the PDF; no example links.'},
+]
+recon['perEvent'] = [{'event': ev['name'], 'legacy': len(repo_events[ev['name']]['examples']),
+                      'merged': ev['exampleCount'],
+                      'added': ev['exampleCount'] - len(repo_events[ev['name']]['examples'])}
+                     for ev in events_list]
+json.dump(recon, open(os.path.join(ROOT, 'data', 'reconciliation.json'), 'w', encoding='utf-8'),
+          indent=2, ensure_ascii=False)
+
+print('events', len(events_list), 'entries', total)
+print('kinds', dict(kinds))
+print('types', dict(types))
+print('dropped', dropped)
+for r in recon['perEvent']:
+    print(f"  {r['event'][:32]:32} legacy={r['legacy']:2d} merged={r['merged']:2d} (+{r['added']})")
