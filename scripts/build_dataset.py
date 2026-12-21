@@ -9,13 +9,15 @@ Outputs:
   EXAMPLES.md                 - human-readable list grouped by event
   data/reconciliation.json    - PDF vs legacy site reconciliation details
 """
-import json, re, os
+import json, re, os, sys
 from collections import defaultdict, OrderedDict
 from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 WORK = os.path.join(HERE, '_work')
+sys.path.insert(0, HERE)
+from event_info import EVENT_INFO
 
 entries = json.load(open(os.path.join(WORK, 'entries_v5.json'), encoding='utf-8'))
 repo = json.load(open(os.path.join(WORK, 'legacy_examples.json'), encoding='utf-8'))
@@ -128,8 +130,12 @@ def classify_type(url):
 
 final_events = OrderedDict()
 for name, ev in repo_events.items():
+    info = EVENT_INFO.get(name, {})
     final_events[name] = {'slug': ev['slug'], 'name': name, 'tsaCategory': ev['tsaCategory'],
-                          'icon': ev.get('icon', ''), 'examples': []}
+                          'icon': ev.get('icon', ''),
+                          'description': info.get('description', ''),
+                          'theme': info.get('theme', ''),
+                          'examples': []}
 
 by = defaultdict(list)
 for e in entries:
@@ -232,6 +238,10 @@ md.append('Each entry has a `type` (`video`, `document`, `pdf`, `article`, `webs
 for ev in events_list:
     md.append(f'## {ev["name"]} ({ev["exampleCount"]})\n')
     md.append(f'*{ev["tsaCategory"]}*\n')
+    if ev.get('description'):
+        md.append(f'{ev["description"]}\n')
+    if ev.get('theme'):
+        md.append(f'**2025-26 Theme / Problem:** {ev["theme"]}\n')
     if not ev['examples']:
         md.append('_No examples yet._\n')
         continue

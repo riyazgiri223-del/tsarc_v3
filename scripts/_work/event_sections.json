@@ -1,0 +1,479 @@
+[
+ {
+  "name": "Animatronics",
+  "page": 1,
+  "lines": [
+   "To address the annual design challenge, participants exhibit and demonstrate their knowledge of mechanical and",
+   "control systems by creating an animatronic device with a specific purpose (i.e., communicate an idea, entertain,",
+   "demonstrate a concept, etc.) that includes sound, lights, and an appropriate surrounding environment (a display).",
+   "Theme: “Time Travelers’ Museum”",
+   "Design Problem: Create an animatronic figure or scene from a key moment in American history. The character",
+   "should \"come to life\" to explain their world to a young audience. Designed for a children's museum or educational",
+   "tour."
+  ]
+ },
+ {
+  "name": "Architectural Design",
+  "page": 2,
+  "lines": [
+   "The theme in this event is A Barndominium for the Biscelliot Family Please",
+   "see this link for more information on the",
+   "theme: https://tsaweb.org/docs/default-source/competitions/themes-and-problems-2025-2",
+   "026/2026-architectural-design-problem.pdf?sfvrsn=4af21af4_1",
+   "The description of this event is: In response to the annual design challenge,",
+   "participants develop a set of architectural plans and related materials, and construct both",
+   "a physical and computer-generated model to accurately depict their design. Semifinalists",
+   "deliver a presentation and participate in an interview."
+  ]
+ },
+ {
+  "name": "Audio Podcasting",
+  "page": 9,
+  "lines": [
+   "Participants use digital audio technology to create original content for a podcast piece that addresses the annual",
+   "theme. The podcast must feature high level storytelling techniques, voice acting, and folly sound effects; the full entry",
+   "must include documentation of the podcast development process and elements. Semifinalists participate in an",
+   "interview.",
+   "Theme: “History or Mystery”",
+   "Students create an audio podcast that focuses on a real-life or fictitious historical event from the past."
+  ]
+ },
+ {
+  "name": "Biotechnology Design",
+  "page": 10,
+  "lines": [
+   "Participants select a contemporary biotechnology problem that addresses the annual theme and demonstrates",
+   "understanding of the topic through documented research, the development of a solution, a display (including an",
+   "optional model or prototype), and an effective multimedia presentation. Semifinalists deliver a presentation and",
+   "participate in an interview.",
+   "Topic: Bioconjugation",
+   "Bioconjugation is a biochemical technique that has been applied in various fields, such as medicine, diagnostics,",
+   "biocatalysis, and materials. From chemical warfare to corrective eye surgery, the applications of bioconjugation are",
+   "vast. Highlight the science behind bioconjugation and demonstrate one of its many uses."
+  ]
+ },
+ {
+  "name": "Children's Stories",
+  "page": 13,
+  "lines": [
+   "In response to the annual theme, participants create an illustrated children’s story of artistic, instructional, and social",
+   "value, and submit documentation related to the development of the physical storybook. Semifinalists read their story",
+   "aloud and participate in an interview.",
+   "Theme: Students develop and produce a non-fiction, die-cut board book"
+  ]
+ },
+ {
+  "name": "Coding",
+  "page": 14,
+  "lines": [
+   "Participants take a test, which concentrates on aspects of coding, to qualify for the semifinal round of competition.",
+   "Semifinalists develop a software program – in a designated amount of time – that accurately addresses an onsite",
+   "problem.",
+   "Languages:",
+   "C version C17",
+   "C++ version C++20",
+   "C# version 8",
+   "Java version 21.0",
+   "Javascript/Node version 18.19",
+   "Python version 3.9",
+   "Ruby version 3.2",
+   "Rust version 1.75",
+   "Swift version 5.10"
+  ]
+ },
+ {
+  "name": "CAD, Architecture",
+  "page": 14,
+  "lines": [
+   "Participants use complex computer graphic skills, tools, and processes to respond to a design challenge in which",
+   "they develop representations of architectural subjects, such as foundation and/or floor plans, and/or elevation",
+   "drawings, and/or details of architectural ornamentation or cabinetry. The solution to the design challenge and",
+   "participant answers in an interview are evaluated."
+  ]
+ },
+ {
+  "name": "CAD, Engineering",
+  "page": 15,
+  "lines": [
+   "Participants use complex computer graphic skills, tools, and processes to respond to a design challenge in which",
+   "they develop three-dimensional representations of engineering subjects, such as a machine part, tool, device, or",
+   "manufactured product. The solution to the design challenge and participant answers in an interview are evaluated."
+  ]
+ },
+ {
+  "name": "Data Science and Analytics",
+  "page": 17,
+  "lines": [
+   "Participants identify a societal issue, collect or compile data from various sources about the issue, and then produce",
+   "documentation and a digital scientific poster about their findings. Semifinalists create a synopsis and digital visual",
+   "representation of a data set provided in an onsite challenge.",
+   "Theme: Identify and use a \"Tourism\"- related open-source data set for analysis and research.",
+   "In the scientific poster, cite the source of the data, including the URL/domain and file format.",
+   "Scientific Poster Template"
+  ]
+ },
+ {
+  "name": "Debating Technological Issues",
+  "page": 18,
+  "lines": [
+   "Participants research the annual topic and subtopics and prepare for a debate against a team from another chapter.",
+   "Teams are instructed to take either the pro or con side of a selected subtopic, submit a summary of references, and",
+   "use their research to support their assigned position. The quality of a team’s debate determines semifinalists and",
+   "finalists.",
+   "Theme: Artificial Intelligence and Ethics",
+   "● Subtopic 1: AI decision-making in judicial systems introduces bias and undermines human moral judgment.",
+   "● Subtopic 2: The development of artificial general intelligence (AGI) poses a greater existential threat than",
+   "nuclear weapons.",
+   "● Subtopic 3: AI-generated art and literature diminish the value of human creativity and cultural authenticity."
+  ]
+ },
+ {
+  "name": "Digital Video Production",
+  "page": 19,
+  "lines": [
+   "Participants develop and submit a digital video and a documentation portfolio (including such items as a storyboard,",
+   "script, summary of references and sources, and equipment list) that reflects the annual theme. Semifinalists",
+   "participate in an interview.",
+   "Theme: “A Twist in Time”",
+   "Create a story that alters a key historical moment—or imagines a character from the past suddenly appearing in the",
+   "modern day."
+  ]
+ },
+ {
+  "name": "Dragster",
+  "page": 20,
+  "lines": [
+   "Participants design, draw, and construct a CO2-powered dragster that adheres to specifications, design and",
+   "documentation requirements, and the annual theme. Semifinalists compete in a double-elimination race and",
+   "participate in an interview.",
+   "Theme: No theme for 2026, see official rules for specifications"
+  ]
+ },
+ {
+  "name": "Drone Challenge (UAV)",
+  "page": 22,
+  "lines": [
+   "Participants design, build, assemble, document, and test fly an open-source Unmanned Arial Vehicle (UAV)",
+   "according to the stated annual theme/problem specifications. The required documentation portfolio must include",
+   "elements such as a photographic log, wiring schematics, and a description of the programming software used.",
+   "Semifinalists participate in an interview.",
+   "Design Problem: Description provided via Design Problem on National TSA website"
+  ]
+ },
+ {
+  "name": "Engineering Design",
+  "page": 23,
+  "lines": [
+   "Participants develop a solution to an annual theme that is based on a specific challenge noted by the National",
+   "Academy of Engineering (NAE) in its compilation of the grand challenges for engineering in the 21st century. The",
+   "solution will include a documentation portfolio, a display, and a model/prototype. Semifinalists deliver a presentation",
+   "and participate in an interview.",
+   "Theme: Engineering the tools of scientific discovery"
+  ]
+ },
+ {
+  "name": "Extemporaneous Speech",
+  "page": 25,
+  "lines": [
+   "Participants select a technology-related or TSA topic from among three topic cards and prepare and give a",
+   "three-to-five-minute speech that communicates their knowledge of the chosen topic. The quality of the speech",
+   "determines advancement to the semifinalist level of competition, for which an identical competition procedure is",
+   "followed to determine finalists."
+  ]
+ },
+ {
+  "name": "Fashion Design and Technology",
+  "page": 25,
+  "lines": [
+   "To address the annual theme, participants demonstrate expertise in fashion design principles by creating a wearable",
+   "garment, garment patterns, and a documentation portfolio. Semifinalist teams present their garment designs (worn by",
+   "team models), discuss the design process with evaluators, and respond to interview questions.",
+   "Theme: Villain Era with one element of the main garment being 3-D printed."
+  ]
+ },
+ {
+  "name": "Flight Endurance",
+  "page": 28,
+  "lines": [
+   "Participants design, build, fly, and adjust (trim) a rubber-band powered model aircraft to make long endurance flights",
+   "inside a contained airspace. Documentation (including elements such as attributes of the model design, drawings,",
+   "and an analysis of the trim modifications), an inspection of the model and the required model flight box, and official",
+   "times for two flights are aspects of the evaluation."
+  ]
+ },
+ {
+  "name": "Forensic Science",
+  "page": 28,
+  "lines": [
+   "Participants take a test of basic forensic science to qualify for the semifinal round of competition. Semifinalists",
+   "examine a mock crime scene and demonstrate their knowledge of forensic science through crime scene analysis,",
+   "with the findings synthesized in a written report/analysis."
+  ]
+ },
+ {
+  "name": "Future Technology Teacher",
+  "page": 29,
+  "lines": [
+   "Participants research a developing technology, prepare a video showing an application of the technology in the",
+   "classroom, and create a lesson plan/activity that features the application and connects to the Standards for",
+   "Technological and Engineering Literacy (STEL), as well as STEM initiatives and integration. Semifinalists",
+   "demonstrate the lesson plan and answer questions about their presentation.",
+   "Scroll All the way down for presentation and slides examples.",
+   "FLTSA 2023 Third Place (Jasmine Gannaoui)",
+   "WATSA 2025 First Place",
+   "NJTSA 2014 Submission",
+   "TXTSA 2024 Regionals Submission",
+   "DETSA 2024 Submission",
+   "Unknown Semifinal 2022",
+   "Search \"Future Technology Teacher\" on youtube for more results"
+  ]
+ },
+ {
+  "name": "Geospatial Technology",
+  "page": 30,
+  "lines": [
+   "To address the issue presented in an annual theme, participants interpret geospatial data and develop a digital",
+   "portfolio containing maps, data, and pertinent documentation. Semifinalists defend their projections and visual",
+   "infographic during a presentation/interview.",
+   "Theme: Urban Heat Islands and Cooling Solutions – Identify urban heat island (UHI) hotspots in your area using",
+   "temperature, vegetation, and land use data. Map areas most affected by heat and propose equitable solutions—such",
+   "as tree planting zones, reflective surfaces, or community cooling centers—especially in vulnerable neighborhoods."
+  ]
+ },
+ {
+  "name": "Manufacturing Prototype",
+  "page": 30,
+  "lines": [
+   "Participants design, fabricate, and use Computer Integrated Manufacturing (CIM) to create a product that addresses",
+   "the annual theme. A documentation portfolio and the completed product prototype are submitted for evaluation.",
+   "Semifinalists give a product “sales pitch” and demonstration.",
+   "Theme: Marble Maze or Puzzle Box."
+  ]
+ },
+ {
+  "name": "Music Production",
+  "page": 31,
+  "lines": [
+   "Participants produce an original musical piece that reflects the annual theme on the TSA website under Themes &",
+   "Problems. The quality of the musical piece and required documentation (including elements such as a plan of work,",
+   "self-evaluation, and a list of hardware, software, and instruments used) determines advancement to the semifinal",
+   "level of competition, during which semifinalist participants are interviewed.",
+   "Theme: The year 2026 marks the 250th birthday of the United States. Create a musical piece that can be played as",
+   "the opening number at a July 4th fireworks show."
+  ]
+ },
+ {
+  "name": "On Demand Video",
+  "page": 32,
+  "lines": [
+   "Once participants receive the challenge details (required criteria, such as props and a line of dialogue) at the national",
+   "TSA conference, they have 36 hours to produce a 60-second film that showcases video skills, tools, and",
+   "communication processes. The quality of the completed video production determines the finalists."
+  ]
+ },
+ {
+  "name": "Photographic Technology",
+  "page": 33,
+  "lines": [
+   "Participants produce a photographic portfolio—demonstrating expertise in photo and imaging technology",
+   "processes—to convey a message based on the annual theme. Semifinalists have 24 hours to complete a portfolio of",
+   "photos (with required documentation) taken onsite at the national TSA conference. Finalists are determined based on",
+   "the quality of the semifinal portfolio, the portfolio presentation, and interview responses.",
+   "Theme: Photo Essay Series – Create a series of photos that tell a story."
+  ]
+ },
+ {
+  "name": "Prepared Presentation",
+  "page": 33,
+  "lines": [
+   "Participants deliver a three-to-five-minute oral presentation related to the current national TSA conference theme.",
+   "Both semifinalists and finalists are determined based on the quality of the presentation and the appropriate use and",
+   "content of the accompanying required slide deck.",
+   "Topic: Everyone knows the classic game of rock, paper, scissors: rock beats scissors, scissors beat paper, and",
+   "paper beats rock. At the end of the day, which is the most revolutionary tool? Develop a presentation in which you",
+   "select one of these three technologies/tools and describe its impact on human civilization."
+  ]
+ },
+ {
+  "name": "Promotional Design",
+  "page": 34,
+  "lines": [
+   "Participants use computerized graphic communications layout and design skills to produce a promotional resource",
+   "packet. The resource must address the annual theme/problem and include at least four printed publication items and",
+   "required documentation. Semifinalists demonstrate publishing competency in an onsite technical design challenge.",
+   "Theme: Create promotional materials for a chapter-hosted event in which TSA alumni return to the chapter to share",
+   "career stories, run workshops, and mentor students.",
+   "Required items include:",
+   "● Event information flyer",
+   "● Social media promotional graphic",
+   "● Name badge template",
+   "● A promotional item of the participant’s choice",
+   "Details for design:",
+   "● Event title: “Back to Impact: TSA Alumni Day Celebration”",
+   "● Date: June 2–4, 2026",
+   "● Chapter name: Bluewater Heights School of Innovation TSA",
+   "● School mascot: Jets",
+   "● Address: 870 Trail Bend Road, Bluewater Heights, MD 21903"
+  ]
+ },
+ {
+  "name": "Robotics",
+  "page": 35,
+  "lines": [
+   "Participants design, build, document, and test a robot assembled using open-sourced parts according to stated",
+   "specifications and to meet the challenge of the yearly theme/problem.",
+   "Design",
+   "Problem: https://tsaweb.org/docs/default-source/competitions/themes-and-problems-2025-2026/2026-hs-robotics.pdf",
+   "?sfvrsn=2849ac4c_1"
+  ]
+ },
+ {
+  "name": "Software Development",
+  "page": 35,
+  "lines": [
+   "Participants use their knowledge of cutting-edge technologies, algorithm design, problem-solving principles, effective",
+   "communication, and collaboration to design, implement, test, document, and present a software development project",
+   "of educational or social value. Both semifinalists and finalists are determined based on the quality of the presentation",
+   "and project.",
+   "Design Problem: Develop a software program that removes barriers and increases accessibility for people with",
+   "vision or hearing disabilities."
+  ]
+ },
+ {
+  "name": "Senior Solar Sprint",
+  "page": 36,
+  "lines": [
+   "Students apply scientific understanding, creativity, experimentation, and teamwork to design, build, and race a model",
+   "solar vehicle that carries a payload. Documentation of the process is required."
+  ]
+ },
+ {
+  "name": "STEM Mass Media",
+  "page": 37,
+  "lines": [
+   "In response to an annual theme, participants use written and verbal communication skills to convey a news story in",
+   "both a video broadcast (preliminary round) and a digital written format (semifinal round). Participants must",
+   "demonstrate a strong understanding of journalism etiquette and the common practices of the field of mass media.",
+   "Headline: The green past of the Saharo-Arabian Desert: Cave deposits reveal recurring humid periods over eight",
+   "million years",
+   "Prompt: Based on the following headline, develop a news broadcast that includes an introduction of the headline, a",
+   "summary of the information in the news story, and an explanation of potential future implications of the highlighted",
+   "work.",
+   "Source: Eurekalert article",
+   "A simple search of \"TSA STEM Mass Media\" on youtube will yield hundreds of results.",
+   "WATSA 2025 First Place",
+   "Nationals 2025 First Place",
+   "Nationals 2025 Second Place",
+   "Nationals 2025 Submission",
+   "GATSA 2025 Second Place",
+   "KYTSA 2025 Submission",
+   "SCTSA 2025 Submission",
+   "Unknown 2025States Submission"
+  ]
+ },
+ {
+  "name": "Structural Design and Engineering",
+  "page": 37,
+  "lines": [
+   "Participants apply the principles of structural engineering to design and construct a structure that complies with the",
+   "annual challenge. An assessment of the required documentation and the destructive testing of the structure (to",
+   "determine its design efficiency) determine both semifinalists and finalists.",
+   "Design Problem: Provided via National TSA website."
+  ]
+ },
+ {
+  "name": "System Control Technology",
+  "page": 38,
+  "lines": [
+   "Participants develop a solution to a problem (typically one from an industrial setting) presented onsite at the",
+   "conference. They analyze the problem, build a computer-controlled mechanical model, program the model,",
+   "demonstrate the programming and mechanical features of the model-solution in an interview, and provide instructions",
+   "for evaluators to operate the model."
+  ]
+ },
+ {
+  "name": "Technology Bowl",
+  "page": 39,
+  "lines": [
+   "Participants demonstrate their knowledge of TSA and concepts addressed in technology content standards by",
+   "completing an objective test. Semifinalist teams participate in a question/response, head-to-head, team competition."
+  ]
+ },
+ {
+  "name": "Technology Problem Solving",
+  "page": 39,
+  "lines": [
+   "Participants use problem-solving skills to design and construct a finite solution to a challenge provided onsite at the",
+   "conference. Solutions are evaluated at the end of 90 minutes using measures appropriate to the challenge, such as",
+   "elapsed time, horizontal or vertical distance, and/or strength."
+  ]
+ },
+ {
+  "name": "Transportation Modeling",
+  "page": 39,
+  "lines": [
+   "Participants research, design, and produce a scale model of a vehicle that complies with the annual design problem.",
+   "A display for the model and a documentation portfolio—including elements such as a description of the vehicle,",
+   "photographs and commentary detailing the vehicle production, and technical illustrations—are required. Semifinalists",
+   "participate in an interview.",
+   "Design Problem: The Sky is Not the Limit – Next-gen space travel.",
+   "Nationals 2023 Fourth",
+   "Pl TSA Transportation Modeling (Third Place at Nationals (2023)) - Kyle Purser ace",
+   "Rough Model of Above",
+   "Portfolio of Above",
+   "Nationals 2021 Submission (High Qaulity)",
+   "Nationals 2023 First Place",
+   "GATSA 2021 First Place (above)",
+   "GATSA 2021 First Place (above)",
+   "Nationals 2021 First Place CAD Model",
+   "Nationals 2022 submission(Source for above)",
+   "Nationals 2024 First Place",
+   "Portfolio For Above",
+   "Nationals 2024 Third Place (above)"
+  ]
+ },
+ {
+  "name": "Video Game Design",
+  "page": 42,
+  "lines": [
+   "Participants design, build, and launch an E-rated online video game—with accompanying required",
+   "documentation—that addresses the annual theme. Semifinalists participate in an interview to demonstrate the",
+   "knowledge and expertise they gained during the development of the game.",
+   "Theme: Retro Revival – Reimagine an 8-bit or 16-bit era type of game with a modern twist."
+  ]
+ },
+ {
+  "name": "Virtual Reality Simulation (VR)",
+  "page": 43,
+  "lines": [
+   "Participants use video and 3D computer graphics tools and design processes to create a two-to-three-minute VR",
+   "visualization (accompanied by supporting documentation) that addresses the annual theme. Semifinalists deliver a",
+   "presentation about their visualization and participate in an interview.",
+   "Design Topic: Design an interactive, walk-through VR museum based on a topic in art, history, or technology."
+  ]
+ },
+ {
+  "name": "Webmaster",
+  "page": 44,
+  "lines": [
+   "Participants design, build, and launch a website that addresses the annual challenge. Semifinalists participate in an",
+   "interview to demonstrate the knowledge and expertise gained during the development of the website.",
+   "Topic: Community Resource Hub – Create a website that will serve as a community resource hub to highlight",
+   "resources available to residents within the community.",
+   "Required elements:",
+   "● An interactive directory of community resources (search/filter)",
+   "● A highlight section spotlighting at least three resources",
+   "● A form for submitting new resources",
+   "● Additional content to enhance the hub"
+  ]
+ },
+ {
+  "name": "Board Game Design",
+  "page": 44,
+  "lines": [
+   "● Theme / Topic / Design Problem: Participants develop, create, and package a board game that focuses on",
+   "educational or social issues, strategic thinking, or entertainment. The game must include instructions,",
+   "original design components, and be playable within a set time limit."
+  ]
+ }
+]
