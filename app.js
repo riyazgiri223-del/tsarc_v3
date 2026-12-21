@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const CONTRIBUTE_URL = 'https://forms.gle/Nr3HUnL9G2oaVdBa7';
+  const CONTRIBUTE_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeo3azl4Ht-G_y7IurV1lBYVgdV3ClL3cF6GusyKPrJ3Ty54Q/viewform';
 
   const CATS = [
     { key: 'ARCHITECTURE & CONSTRUCTION', label: 'Architecture & Construction', c: '#A8641F' },

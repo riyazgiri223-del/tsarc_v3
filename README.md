@@ -109,4 +109,4 @@ python scripts/build_dataset.py
 
 ## Known follow-ups
 
-- The old contribution Google Form (`https://forms.gle/Nr3HUnL9G2oaVdBa7`) is still linked. A replacement form under riyazgiri223@gmail.com (with an open-ended Event field instead of a dropdown) needs to be created from that account and its link swapped into `index.html` (2 places) and `CONTRIBUTE_URL` in `app.js`.
+- Contribution form: `https://docs.google.com/forms/d/e/1FAIpQLSeo3azl4Ht-G_y7IurV1lBYVgdV3ClL3cF6GusyKPrJ3Ty54Q/viewform` (updated from the old forms.gle link).
