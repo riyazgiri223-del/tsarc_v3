@@ -10,6 +10,7 @@ Outputs:
   data/reconciliation.json    - PDF vs legacy site reconciliation details
 """
 import json, re, os, sys
+import html as html_mod
 from collections import defaultdict, OrderedDict
 from urllib.parse import urlparse
 
@@ -41,14 +42,45 @@ OV = {
  (40, 688): {'title': 'Nationals 2023 Fourth Place'},
  (40, 664): {'title': 'TSA Transportation Modeling (Third Place at Nationals 2023) - Kyle Purser', 'note': 'Repaired from a split source line ("Nationals 2023 Fourth Pl[link]ace")'},
  (43, 395): {'title': 'Nationals 2019 First Place (Reddit Thread)', 'type': 'social', 'note': 'Author: needs inspection'},
- (44, 448): {'title': 'lunarleisure.com', 'type': 'website'},
- (44, 424): {'title': 'maitso.vercel.app', 'type': 'website'},
- (44, 400): {'title': 'rocketspace.vercel.app (Pine Crest)', 'type': 'website'},
- (44, 376): {'title': 'spacetraining.netlify.app (Pine Crest)', 'type': 'website'},
- (44, 352): {'title': 'Nationals 2019 First Place (GitHub)', 'type': 'website', 'note': 'Author: idk how to navigate ts'},
- (44, 472): {'title': 'FLTSA 2023 Fifth Place', 'type': 'website'},
+ (44, 448): {'type': 'website'},
+ (44, 424): {'type': 'website'},
+ (44, 400): {'type': 'website', 'note': 'Pine Crest TSA'},
+ (44, 376): {'type': 'website', 'note': 'Pine Crest TSA'},
+ (44, 352): {'type': 'website', 'note': 'Author: idk how to navigate ts'},
+ (44, 472): {'type': 'website'},
  (38, 103): {'title': '2025-26 System Control Problem Statement (Regionals/States)', 'type': 'pdf', 'note': 'Author: "Regionals or States (idk) problem statement for this year"'},
- (38, 712): {'title': 'Unknown 2020 Bridge Testing', 'note': 'Author: "but he edges it into 4 videos"'},
+ (38, 712): {'title': 'Unknown 2020 Bridge Testing (video 1)', 'note': 'Author: "but he edges it into 4 videos"'},
+ (38, 688): {'title': 'The Actual Test for above (video 1)'},
+ (38, 664): {'title': 'Unknown 2020 Teacher Lists our Requirements Met by Bridge'},
+ (38, 640): {'title': 'Part two of above'},
+ (9, 403): {'title': 'Ryan Woodhead - TSA 2021 Architecture Design Portfolio', 'note': 'Possible Repeat; source PCTSA'},
+ (10, 75): {'title': 'Biotech Design project website (Nationals 2021)'},
+ (20, 353): {'title': 'Nationals 2022 First Place', 'note': 'Source PDF labels this Nationals 2022 First Place, but the link is the COTSA 2015 First Place video (same URL as the entry above).'},
+ (21, 377): {'title': '2019 Drawings and Air Sim (Pranamya P.)'},
+ (27, 263): {'title': 'Independent Research Article on Pre-2013 TSA Fashion Design'},
+ (28, 286): {'title': 'Flying Kits - Freedom Flight Models (alternate buy link)'},
+ (29, 254): {'title': 'Future Technology Teacher examples (Bulb collection)'},
+ (29, 604): {'title': 'Forensic Science Quizlet Flashcards (Set 1)'},
+ (29, 580): {'title': 'Forensic Science Quizlet Flashcards (Set 2)'},
+ (29, 556): {'title': 'Forensic Science Flashcards (Cram)'},
+ (31, 110): {'title': 'TSA Blacksmith Song 2025 - Team #22537-2', 'note': 'Host domain is parked/expired (audio link appears dead)'},
+ (2, 220): {'note': 'Link appears broken (404 when checked); kept from source list'},
+ (28, 502): {'note': 'Facebook video'},
+ (17, 712): {'title': '2023 CAD Engineering Prompt (all states)', 'note': 'All States get the same prompt'},
+ (17, 688): {'title': '2025 CAD Engineering Regional Prompt', 'note': 'All Regions get the same prompt'},
+ (14, 616): {'title': 'TXTSA 2023 Live Reading'},
+ (1, 348): {'title': 'Nationals Prelims 2015'},
+ (10, 520): {'title': 'NCTSA 2023 Portfolio (Pine Crest)'},
+ (47, 449): {'title': 'Unknown 2023 Submission Demo'},
+ (20, 568): {'title': 'WATSA 2025 First Place Portfolio'},
+ (20, 544): {'title': 'WATSA 2025 First Place - Video'},
+ (29, 207): {'title': 'WATSA 2025 First Place Portfolio'},
+ (31, 134): {'title': 'WATSA 2025 First Place Portfolio'},
+ (32, 568): {'title': 'Nationals 2021 First Place', 'note': 'Source PDF labels this Nationals 2021 First Place, but the link is the TXTSA 2022 First Place video (same URL as the entry above).'},
+ (36, 544): {'note': 'Source PDF labels this WATSA 2021 First Place, but the uploaded file is titled "HS Software Dev 2nd Place".'},
+ (43, 491): {'title': 'WATSA 2025 First Place VR Portfolio'},
+ (40, 616): {'title': 'Nationals Report - Kyle Purser Portfolio'},
+ (39, 335): {'title': 'HS Tech Problem Solving 2nd Place'},
 }
 
 RES_REF = [
@@ -128,6 +160,131 @@ def classify_type(url):
         return 'article'
     return 'website'
 
+# ---------- real link titles (fetched by scripts/fetch_link_titles.py) ----------
+TITLE_CACHE = {}
+_tc_file = os.path.join(WORK, 'link_titles.json')
+if os.path.exists(_tc_file):
+    TITLE_CACHE = json.load(open(_tc_file, encoding='utf-8'))
+
+SMALL_WORDS = {'a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'the', 'to', 'vs', 'with', 'x'}
+ACRONYMS = {'tsa': 'TSA', 'cad': 'CAD', 'uav': 'UAV', 'vr': 'VR', '3d': '3D', 'co2': 'CO2', '2d': '2D',
+            'hs': 'HS', 'ms': 'MS', 'ai': 'AI', 'ui': 'UI', 'id': 'ID', 'pdf': 'PDF', 'usb': 'USB', 'diy': 'DIY',
+            'watsa': 'WATSA', 'fltsa': 'FLTSA', 'gatsa': 'GATSA', 'nctsa': 'NCTSA', 'patsa': 'PATSA',
+            'txtsa': 'TXTSA', 'vatsa': 'VATSA', 'njtsa': 'NJTSA', 'motsa': 'MOTSA', 'kstsa': 'KSTSA',
+            'intsa': 'INTSA', 'oktsa': 'OKTSA', 'cotsa': 'COTSA', 'tsace': 'TSACE', 'detsa': 'DETSA', 'ttsa': 'TTSA'}
+
+def slug_pretty(slug, strip_id=True):
+    s = slug.replace('_', '-')
+    if strip_id:
+        s = re.sub(r'-\d{1,3}$', '', s)
+    out = []
+    for part in [x for x in s.split('-') if x]:
+        low = part.lower()
+        if low in ACRONYMS:
+            out.append(ACRONYMS[low])
+        elif low == 's' and out:
+            out[-1] = out[-1] + "'s"
+        elif low in SMALL_WORDS and out:
+            out.append(low)
+        else:
+            out.append(part[:1].upper() + part[1:])
+    t = ' '.join(out)
+    t = re.sub(r'(\d{4}) (\d{4})', '\\1\u2013\\2', t)
+    return t.strip()
+
+def slug_title_for(url):
+    """Derive a readable title from the URL for hosts that block bots or return generic titles."""
+    p = urlparse(url); host = p.netloc.replace('www.', '').lower(); path = p.path
+    try:
+        if host == 'grabcad.com':
+            m = re.search(r'/library/([^/]+?)/?$', path)
+            if m:
+                return slug_pretty(m.group(1))
+        if host == 'stlfinder.com':
+            m = re.search(r'/model/([^/]+)/', path)
+            if m:
+                slug = m.group(1)
+                parts = slug.rsplit('-', 1)
+                if len(parts) == 2 and len(parts[1]) >= 5 and (not parts[1].islower() or any(ch.isdigit() for ch in parts[1])):
+                    slug = parts[0]
+                return slug_pretty(slug, strip_id=False)
+        if host in ('behance.net', 'coroflot.com'):
+            seg = path.strip('/').split('/')[-1]
+            if seg:
+                return slug_pretty(seg, strip_id=False)
+        if host == 'coursehero.com':
+            seg = path.strip('/').split('/')[-1]
+            if seg.endswith('pdf') and not seg.endswith('-pdf'):
+                seg = seg[:-3]
+            return slug_pretty(seg, strip_id=False)
+        if host == 'cram.com':
+            seg = path.strip('/').split('/')[-1]
+            return slug_pretty(re.sub(r'-\d+$', '', seg), strip_id=False)
+        if host == 'docsity.com':
+            m = re.search(r'/docs/([^/]+)/', path)
+            if m:
+                return slug_pretty(m.group(1), strip_id=False)
+        if host == 'studypool.com':
+            seg = path.strip('/').split('/')[-1]
+            return slug_pretty(seg, strip_id=False)
+    except Exception:
+        pass
+    return ''
+
+JUNK_EXACT = {'video', 'error', 'onshape', 'adobe portfolio', 'client challenge', 'powerpoint presentation',
+              'captcha challenge\u2026', 'captcha challenge...', 'instagram', 'reddit', 'facebook', 'home',
+              'technology student association (tsa)'}
+JUNK_SUBSTR = ['free cad designs', 'build software better', 'just a moment', 'attention required',
+               'sign up | linkedin', '404 - file', 'client challenge', 'adobe portfolio', 'captcha challenge',
+               'google drive', 'sign in', 'login', 'home |', 'barrow county school system']
+
+def clean_fetched(t):
+    if not t:
+        return ''
+    t = html_mod.unescape(t)
+    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'^\d+(?:\.\d+)?[KkMm]?\s+views?\s*(?:\u00b7\s*\d+\s+reactions?)?\s*\|\s*', '', t)
+    t = re.sub(r'^\d+\s+reactions?\s*\|\s*', '', t)
+    if '+' in t and ' ' not in t:
+        t = t.replace('+', ' ')
+    t = re.sub(r'_{2,}', ' ', t)
+    t = re.sub(r'(\w)_(\w)', r'\1 \2', t)
+    t = re.sub(r'\.(pdf|mp4|mov|jpe?g|png|docx?|pptx?|xlsx?|mp3)$', '', t, flags=re.I).strip()
+    t = re.sub(r'\s+', ' ', t)
+    if len(t) > 150:
+        cut = t[:150].rsplit(' ', 1)[0].rstrip(' ,;:')
+        t = cut + '\u2026'
+    return t
+
+def is_junk(t):
+    if not t or len(t) < 3:
+        return True
+    low = t.lower()
+    if low in JUNK_EXACT:
+        return True
+    if any(s in low for s in JUNK_SUBSTR):
+        return True
+    if re.fullmatch(r'[\d\W_]+', t):
+        return True
+    if re.fullmatch(r'\d+(?:st|nd|rd|th)\s+place', low):
+        return True
+    if re.match(r'^\d{3,4}-\d+[\s,]*', t):
+        return True
+    if re.fullmatch(r'[a-z0-9]{1,3}', low):
+        return True
+    return False
+
+def link_title_for(url):
+    st = slug_title_for(url)
+    if st:
+        return st
+    c = TITLE_CACHE.get(url)
+    if c and c.get('ok'):
+        t = clean_fetched(c.get('title', ''))
+        if t and not is_junk(t):
+            return t
+    return ''
+
 final_events = OrderedDict()
 for name, ev in repo_events.items():
     info = EVENT_INFO.get(name, {})
@@ -151,17 +308,18 @@ for name in repo_events:
                             'reason': 'duplicate raw URL already listed under (16,215) in the same event'})
             continue
         ov = OV.get(key, {})
-        title = ov.get('title') or clean_title(e['label'])
+        source_title = clean_title(e['label'])
         note = ov.get('note', '')
         if not ov.get('title'):
-            m = re.search(r'\s+\(', title)
+            m = re.search(r'\s+\(', source_title)
             if m:
-                tail = title[m.start():].strip()
+                tail = source_title[m.start():].strip()
                 if len(tail) > 28:
-                    title = title[:m.start()].strip()
+                    source_title = source_title[:m.start()].strip()
                     tail = re.sub(r'\)\s*\(', '; ', tail).strip('()').strip()
                     note = (note + ' ' if note else '') + tail
         url = e['url'].strip()
+        title = ov.get('title') or link_title_for(url) or source_title
         typ = ov.get('type') or classify_type(url)
         kind = ov.get('kind') or ('resource' if key in RES else 'example')
         tags = []
@@ -173,6 +331,8 @@ for name in repo_events:
         ex = OrderedDict()
         ex['id'] = f"{repo_events[name]['slug']}-{idx:02d}"
         ex['title'] = title
+        if title != source_title:
+            ex['sourceTitle'] = source_title
         ex['url'] = url
         ex['type'] = typ
         ex['kind'] = kind
@@ -234,7 +394,7 @@ md.append('# TSA Event Examples (Master List)\n')
 md.append(f'Generated: {out["meta"]["generatedAt"]}  ')
 nz = sum(1 for ev in events_list if ev['exampleCount'] > 0)
 md.append(f'**{total} entries across {nz} of 40 events** (no examples yet: {", ".join(out["meta"]["reconciliation"]["eventsWithoutExamples"])}).\n')
-md.append('Each entry has a `type` (`video`, `document`, `pdf`, `article`, `website`, `social`, `audio`) and a `kind` (`example` = a student submission, `resource` = guides, prompts, news, study material, informational videos, etc.).\n')
+md.append('Each entry has a `type` (`video`, `document`, `pdf`, `article`, `website`, `social`, `audio`) and a `kind` (`example` = a student submission, `resource` = other resources: guides, prompts, news, study material, informational videos, etc.).\n')
 for ev in events_list:
     md.append(f'## {ev["name"]} ({ev["exampleCount"]})\n')
     md.append(f'*{ev["tsaCategory"]}*\n')

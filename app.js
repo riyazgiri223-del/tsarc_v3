@@ -169,15 +169,12 @@
     const descHTML = ev.description
       ? `<p class="ev-desc">${esc(ev.description)}</p>`
       : '';
-    const themeHTML = ev.theme
-      ? `<div class="ev-theme"><span class="lab">2025–26 Theme / Problem</span><p>${esc(ev.theme)}</p></div>`
-      : '';
 
     const body = `
       ${examples.length
         ? section('Examples', 'Student submissions', examples)
         : `<section class="section"><div class="empty"><h3>No examples yet</h3><p>Nothing has been added for ${esc(ev.name)} yet. Found a good submission? <a href="${CONTRIBUTE_URL}" target="_blank" rel="noopener noreferrer">Send it in</a>.</p></div></section>`}
-      ${resources.length ? section('Resources', 'Guides, prompts, news & study material', resources) : ''}`;
+      ${resources.length ? section('Other Resources', 'Guides, prompts, news & study material', resources) : ''}`;
 
     el.view.innerHTML = `
       <a class="back" href="#/">${ICON.back}<span>All events</span></a>
@@ -185,8 +182,7 @@
         <span class="cat-pill" style="--c:${catColor}"><span class="dot" aria-hidden="true"></span>${esc(catLabel)}</span>
         <h1>${esc(ev.name)}</h1>
         ${descHTML}
-        ${themeHTML}
-        <p class="ev-stats"><b>${totalAll}</b> entries · <b>${examples.length}</b> examples · <b>${resources.length}</b> resources</p>
+        <p class="ev-stats"><b>${totalAll}</b> entries · <b>${examples.length}</b> examples · <b>${resources.length}</b> other resources</p>
       </header>
       ${body}`;
 

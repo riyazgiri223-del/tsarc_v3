@@ -88,7 +88,8 @@
         },
         {
           "id": "animatronics-03",
-          "title": "Nationals 2021 Submission",
+          "title": "TSA Animatronics Competition 2021",
+          "sourceTitle": "Nationals 2021 Submission",
           "url": "https://www.youtube.com/watch?v=roPNX1yxZ48",
           "type": "video",
           "kind": "example",
@@ -97,7 +98,8 @@
         },
         {
           "id": "animatronics-04",
-          "title": "GATSA 2018 Second Place",
+          "title": "2018 Ga tsa state animatronics",
+          "sourceTitle": "GATSA 2018 Second Place",
           "url": "https://www.youtube.com/watch?v=slwxmyr9PHQ",
           "type": "video",
           "kind": "example",
@@ -125,7 +127,8 @@
         },
         {
           "id": "animatronics-07",
-          "title": "Unknown State Conference (low quality)",
+          "title": "Animatronics Cat!? TSA state conference 2025",
+          "sourceTitle": "Unknown State Conference (low quality)",
           "url": "https://youtube.com/shorts/FhdoXaLkhLM?si=Lvnub4t1QQUe_7gB",
           "type": "video",
           "kind": "example",
@@ -134,7 +137,8 @@
         },
         {
           "id": "animatronics-08",
-          "title": "Nationals 2017 Second Place",
+          "title": "Billy the Bear - TSA Animatronics - 2nd Place 2017 National Conference",
+          "sourceTitle": "Nationals 2017 Second Place",
           "url": "https://youtu.be/bwleKRY7ofY?si=vt7ZEsYH-2SZqidn",
           "type": "video",
           "kind": "example",
@@ -143,7 +147,8 @@
         },
         {
           "id": "animatronics-09",
-          "title": "Nationals Prelims 2021",
+          "title": "TSA Animatronics Project - National Competition Preliminary Round",
+          "sourceTitle": "Nationals Prelims 2021",
           "url": "https://youtu.be/1ISKThuZd-o?si=tyA2TAl2xsREPqCi",
           "type": "video",
           "kind": "example",
@@ -161,7 +166,8 @@
         },
         {
           "id": "animatronics-11",
-          "title": "Nationals 2014 First Place",
+          "title": "2014 National TSA Animatronics First Place- Vinny",
+          "sourceTitle": "Nationals 2014 First Place",
           "url": "https://youtu.be/45tHJvuz4dg?si=KmnshputrP95S8Tz",
           "type": "video",
           "kind": "example",
@@ -170,7 +176,8 @@
         },
         {
           "id": "animatronics-12",
-          "title": "Unknown State Submission (low Quality)",
+          "title": "TSA State 2024 Animatronics Demonstration - Stennis Space Center kiosk",
+          "sourceTitle": "Unknown State Submission (low Quality)",
           "url": "https://youtu.be/5huP8FUEGIY?si=MHB_QCQmQRwuEDq1",
           "type": "video",
           "kind": "example",
@@ -179,7 +186,8 @@
         },
         {
           "id": "animatronics-13",
-          "title": "Winder Barrow High, GATSA States 2024 Submission",
+          "title": "WBHS TSA Animatronic Submission for GA State Conference 2024",
+          "sourceTitle": "Winder Barrow High, GATSA States 2024 Submission",
           "url": "https://youtu.be/HG4Wrm2KImQ?si=Bx8pj5ekt6e8OLSa",
           "type": "video",
           "kind": "example",
@@ -197,7 +205,8 @@
         },
         {
           "id": "animatronics-15",
-          "title": "NCTSA 2021 Prelim",
+          "title": "TSA Animatronics Project - State Competition Preliminary Round",
+          "sourceTitle": "NCTSA 2021 Prelim",
           "url": "https://www.youtube.com/watch?v=Ld4K86XOTVw",
           "type": "video",
           "kind": "example",
@@ -218,6 +227,7 @@
         {
           "id": "architectural-design-01",
           "title": "2026 Architectural Design Theme & Problem Statement",
+          "sourceTitle": "https://tsaweb.org/docs/default-source/competitions/themes-and-problems-2025-2026/2026-architectural-design-problem.pdf?sfvrsn=4af21af4_1",
           "url": "https://tsaweb.org/docs/default-source/competitions/themes-and-problems-2025-2026/2026-architectural-design-problem.pdf?sfvrsn=4af21af4_1",
           "type": "pdf",
           "kind": "resource",
@@ -229,7 +239,8 @@
         },
         {
           "id": "architectural-design-02",
-          "title": "Nationals 2024 Portfolio Submission First Place",
+          "title": "Architectural Design 1358-1",
+          "sourceTitle": "Nationals 2024 Portfolio Submission First Place",
           "url": "https://drive.google.com/file/d/1EumDzZ-roqLuQSlNOUpNHSfWDup1PeaV/view",
           "type": "document",
           "kind": "example",
@@ -238,7 +249,8 @@
         },
         {
           "id": "architectural-design-03",
-          "title": "Unknown State 2021",
+          "title": "TSA States - Architectural Design",
+          "sourceTitle": "Unknown State 2021",
           "url": "https://www.youtube.com/watch?v=6loIP0KCbb0",
           "type": "video",
           "kind": "example",
@@ -247,7 +259,8 @@
         },
         {
           "id": "architectural-design-04",
-          "title": "Unknown 2023",
+          "title": "TSA Architectural Design Project",
+          "sourceTitle": "Unknown 2023",
           "url": "https://www.youtube.com/watch?v=h2MFpmz2cKw",
           "type": "video",
           "kind": "example",
@@ -256,7 +269,8 @@
         },
         {
           "id": "architectural-design-05",
-          "title": "Nationals 2025 First Place",
+          "title": "TSA25 Lafayette",
+          "sourceTitle": "Nationals 2025 First Place",
           "url": "https://resources.finalsite.net/images/v1751904745/fcpsnet/t8aoklxscjvm9cmbxzag/TSA25_Lafayette.pdf",
           "type": "pdf",
           "kind": "example",
@@ -272,6 +286,7 @@
           "tags": [
             "news"
           ],
+          "note": "Link appears broken (404 when checked); kept from source list",
           "event": "Architectural Design",
           "tsaCategory": "ARCHITECTURE & CONSTRUCTION"
         },
@@ -311,7 +326,8 @@
         },
         {
           "id": "architectural-design-10",
-          "title": "Nationals 2011 Third Place (above)",
+          "title": "Technical Student Association at Lakewood Ranch High School Spurs Interest in STEM :: Florida Advanced Technological Education Center (FLATE)",
+          "sourceTitle": "Nationals 2011 Third Place (above)",
           "url": "https://fl-ate.org/2011/12/07/technical-student-association-at-lakewood-ranch-high-school-spurs-interest-in-stem/",
           "type": "article",
           "kind": "resource",
@@ -335,7 +351,8 @@
         },
         {
           "id": "architectural-design-12",
-          "title": "Informational Video",
+          "title": "TSA Event Video - Architectural Design",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=Amj-FPRf1wA",
           "type": "video",
           "kind": "resource",
@@ -347,7 +364,8 @@
         },
         {
           "id": "architectural-design-13",
-          "title": "NCTSA Informational Video",
+          "title": "TSA Architectural Design HS | TedTalk",
+          "sourceTitle": "NCTSA Informational Video",
           "url": "https://www.youtube.com/watch?v=FOrA7qOQsoo",
           "type": "video",
           "kind": "resource",
@@ -359,7 +377,8 @@
         },
         {
           "id": "architectural-design-14",
-          "title": "Unknown 2024",
+          "title": "TSA Architectural Design 2024 2001-1",
+          "sourceTitle": "Unknown 2024",
           "url": "https://www.youtube.com/watch?v=3PVH7scB4-0",
           "type": "video",
           "kind": "example",
@@ -368,7 +387,8 @@
         },
         {
           "id": "architectural-design-15",
-          "title": "Unknown Portfolio 2021",
+          "title": "Ryan Woodhead - TSA 2021 Architecture Design Portfolio",
+          "sourceTitle": "Unknown Portfolio 2021 (Possible Repeat) (source PCTSA)",
           "url": "https://pctsa.weebly.com/uploads/1/1/8/0/118032340/ryan_woodhead_-_tsa_2021_architecture_design_portfolio__1_.pdf",
           "type": "pdf",
           "kind": "example",
@@ -378,7 +398,8 @@
         },
         {
           "id": "architectural-design-16",
-          "title": "FLTSA 2017 Submission (low quality)",
+          "title": "2015–2016 Palmetto High TSA Club House Hope",
+          "sourceTitle": "FLTSA 2017 Submission (low quality)",
           "url": "https://grabcad.com/library/2015-2016-palmetto-high-tsa-club-house-hope-1",
           "type": "website",
           "kind": "example",
@@ -398,7 +419,8 @@
       "examples": [
         {
           "id": "audio-podcasting-01",
-          "title": "Nationals Submission 2023",
+          "title": "Audio Podcasting Nationals - Better Sleep With White Noise",
+          "sourceTitle": "Nationals Submission 2023",
           "url": "https://www.youtube.com/watch?v=rkVrO-CLC_I&feature=youtu.be",
           "type": "video",
           "kind": "example",
@@ -407,7 +429,8 @@
         },
         {
           "id": "audio-podcasting-02",
-          "title": "GATSA 2023 5th Place",
+          "title": "Georgia State Conference | 2023 | 5th Place | Avaneesh Mohapatra, Shyam Sai Shobith Bhonagiri | West Forsyth High School TSA",
+          "sourceTitle": "GATSA 2023 5th Place",
           "url": "https://drive.google.com/drive/folders/1-eJIVnOZhQ6Z5RGWAkiO58DWYOG5m0xN",
           "type": "document",
           "kind": "example",
@@ -416,7 +439,8 @@
         },
         {
           "id": "audio-podcasting-03",
-          "title": "NCTSA Informational Video",
+          "title": "TSA Audio Podcasting HS/MS| TedTalk",
+          "sourceTitle": "NCTSA Informational Video",
           "url": "https://www.youtube.com/watch?v=hkj4NRbvbcs",
           "type": "video",
           "kind": "resource",
@@ -428,7 +452,8 @@
         },
         {
           "id": "audio-podcasting-04",
-          "title": "Unknown 2024",
+          "title": "Inside Thoughts - TSA Audio Podcast Submission 2024",
+          "sourceTitle": "Unknown 2024",
           "url": "https://www.youtube.com/watch?v=1OsXV5l1Mrk",
           "type": "video",
           "kind": "example",
@@ -437,7 +462,8 @@
         },
         {
           "id": "audio-podcasting-05",
-          "title": "WATSA 2024 First Place",
+          "title": "TSA Audio Podcasting 2024 - Life Talks",
+          "sourceTitle": "WATSA 2024 First Place",
           "url": "https://www.youtube.com/watch?v=zNDdw3EsoJw&t=30s",
           "type": "video",
           "kind": "example",
@@ -447,6 +473,7 @@
         {
           "id": "audio-podcasting-06",
           "title": "2024 Nationals Submission (Made Semifinals)",
+          "sourceTitle": "2024 Nationals Submission(made semifinals) (courtesy https://www.bulbapp.com/u/audio-podcasting)",
           "url": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/67d0ead03f04005ad7e9ce29/audiopodcastingportfolio.pdf?Expires%3D2214789402%26Signature%3DhWSwRZxCah0sO9X56j8VVHj9v8pKKTkFdRAhO7BBOqvw6NZRc9AoasQu2EZmcYbgDq--aDPQNtQz7~Hq8USBx5XrU7fV2theH0Ql05IQeRlTcew3PRvIEpgwxxAuEBMBX93c4RfJ4h-dwf-xNdAb1H3j9YhIf9qJ-hUwuz68AeI_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
           "type": "document",
           "kind": "example",
@@ -456,7 +483,8 @@
         },
         {
           "id": "audio-podcasting-07",
-          "title": "Nationals 2025 Submission",
+          "title": "Tech Talk: TSA Nationals 2025 Audio Podcasting",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://www.youtube.com/watch?v=fokB47f-mWs",
           "type": "video",
           "kind": "example",
@@ -465,7 +493,8 @@
         },
         {
           "id": "audio-podcasting-08",
-          "title": "Nationals 2025 Submission",
+          "title": "TSA Internationals Audio Podcasting",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://www.youtube.com/watch?v=M1YFmq-Vk8o",
           "type": "video",
           "kind": "example",
@@ -483,7 +512,8 @@
         },
         {
           "id": "audio-podcasting-10",
-          "title": "Nationals 2023 Seventh Place",
+          "title": "Audio Podcasting - Final",
+          "sourceTitle": "Nationals 2023 Seventh Place",
           "url": "https://drive.google.com/file/d/1VO8lzDOD0SgLJjE-gSWmMilaVzvGDKgj/view",
           "type": "document",
           "kind": "example",
@@ -493,6 +523,7 @@
         {
           "id": "audio-podcasting-11",
           "title": "Portfolio for Nationals 2023 Seventh Place (Jasmine Gannaoui)",
+          "sourceTitle": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/646b51f6b2c28940df4f5a53/audiopodcasting_pdfportfolio.pdf?Expires%3D2157798565%26Signature%3DbJonf4qAj1dNKZskplLdEoAW2ZTRAeVIQU5v4W4dTZkbsIpBNqheryFqxLVDtfxXapsaw0dunPKri3iuPHPfbGmOfpf6AHRgnO8mGdGfJqrAoTTa9k93XlvkLI8YJn3QoMjMps8Kj5NVAGBIafljQiXyrQdyiToHnB0cStHKNRU_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
           "url": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/646b51f6b2c28940df4f5a53/audiopodcasting_pdfportfolio.pdf?Expires%3D2157798565%26Signature%3DbJonf4qAj1dNKZskplLdEoAW2ZTRAeVIQU5v4W4dTZkbsIpBNqheryFqxLVDtfxXapsaw0dunPKri3iuPHPfbGmOfpf6AHRgnO8mGdGfJqrAoTTa9k93XlvkLI8YJn3QoMjMps8Kj5NVAGBIafljQiXyrQdyiToHnB0cStHKNRU_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
           "type": "document",
           "kind": "example",
@@ -513,7 +544,8 @@
       "examples": [
         {
           "id": "biotechnology-design-01",
-          "title": "CATSA 2025 First Place",
+          "title": "Biotechnology Design (First Place Finalists)",
+          "sourceTitle": "CATSA 2025 First Place",
           "url": "https://centennialtsa.wordpress.com/2016/03/19/biotechnology-design-first-place-finalists/",
           "type": "article",
           "kind": "example",
@@ -523,7 +555,8 @@
         },
         {
           "id": "biotechnology-design-02",
-          "title": "Nationals 2024 First Place",
+          "title": "Biotech 1st Portfolio",
+          "sourceTitle": "Nationals 2024 First Place",
           "url": "https://drive.google.com/file/d/14R_8NwgUz12_KVH6P69pTgBgVLrozLbr/view",
           "type": "document",
           "kind": "example",
@@ -532,7 +565,8 @@
         },
         {
           "id": "biotechnology-design-03",
-          "title": "Nationals 2021",
+          "title": "Final Biotech Portfolio",
+          "sourceTitle": "Nationals 2021",
           "url": "https://drive.google.com/file/d/1upB9YXVbgQ1Po3_8djTm6t2Xml6xJXVO/view",
           "type": "document",
           "kind": "example",
@@ -541,7 +575,8 @@
         },
         {
           "id": "biotechnology-design-04",
-          "title": "Website for Above ^",
+          "title": "Biotech Design project website (Nationals 2021)",
+          "sourceTitle": "Website for Above ^",
           "url": "https://1117711.wixsite.com/biotechdesign-1557-1",
           "type": "website",
           "kind": "example",
@@ -550,7 +585,8 @@
         },
         {
           "id": "biotechnology-design-05",
-          "title": "WATSA 2024 First Place",
+          "title": "Biotech 1st Presentation",
+          "sourceTitle": "WATSA 2024 First Place",
           "url": "https://docs.google.com/presentation/d/1u1BvCvxcizLv3FNJ_ljtWG4wrfyKZNDy/edit?rtpof=true&sd=true",
           "type": "document",
           "kind": "example",
@@ -559,7 +595,8 @@
         },
         {
           "id": "biotechnology-design-06",
-          "title": "NJTSA 2019 Presentation",
+          "title": "TSA Biotechnology Design Multimedia Presentation 2019",
+          "sourceTitle": "NJTSA 2019 Presentation",
           "url": "https://www.youtube.com/watch?v=7TfxpMta_7Q",
           "type": "video",
           "kind": "example",
@@ -568,7 +605,8 @@
         },
         {
           "id": "biotechnology-design-07",
-          "title": "2021 PATSA Presentation",
+          "title": "HS Biotechnology Design - Rik",
+          "sourceTitle": "2021 PATSA Presentation",
           "url": "https://www.youtube.com/watch?v=lzKkr4NYjJg",
           "type": "video",
           "kind": "example",
@@ -577,7 +615,8 @@
         },
         {
           "id": "biotechnology-design-08",
-          "title": "Informational Video",
+          "title": "TSA Event Video - Biotechnology Design",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=Atc-B9-CKZ0",
           "type": "video",
           "kind": "resource",
@@ -589,7 +628,8 @@
         },
         {
           "id": "biotechnology-design-09",
-          "title": "NCTSA 2025 Submission",
+          "title": "TSA BioMedical Design Portfolio",
+          "sourceTitle": "NCTSA 2025 Submission",
           "url": "https://www.canva.com/design/DAGg0MM3mrE/_58slriXWzwVoGWDj7Nv4w/view?utm_content=DAGg0MM3mrE&utm_campaign=designshare&utm_medium=link&utm_source=viewer",
           "type": "document",
           "kind": "example",
@@ -609,7 +649,8 @@
       "examples": [
         {
           "id": "board-game-design-01",
-          "title": "WATSA 2025 First Place",
+          "title": "Board Game Design Portfolio 2025_ Team 21627-1",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1pnonneJU31svWf-CY6PutYwF8dyc5psR/view",
           "type": "document",
           "kind": "example",
@@ -618,7 +659,8 @@
         },
         {
           "id": "board-game-design-02",
-          "title": "Photos of above",
+          "title": "2025 State 1st Place Board Game Design Photos",
+          "sourceTitle": "Photos of above",
           "url": "https://docs.google.com/document/d/1iXLQrbey62jGn33kt0rfPG9i7xVE4TqJHEhdjDB3SuY/edit?tab=t.0",
           "type": "document",
           "kind": "example",
@@ -627,7 +669,8 @@
         },
         {
           "id": "board-game-design-03",
-          "title": "WATSA 2024 First Place",
+          "title": "TSA Board Game Design Portfolio 2024_ Team 21557-3 (2)",
+          "sourceTitle": "WATSA 2024 First Place",
           "url": "https://drive.google.com/file/d/1ISs8ITb5pnyo2dPhLmiIDRTHVo-f-U-l/view",
           "type": "document",
           "kind": "example",
@@ -636,7 +679,8 @@
         },
         {
           "id": "board-game-design-04",
-          "title": "Unknown 2023 Submission Demo",
+          "title": "TSA Board Game Design",
+          "sourceTitle": "Unknown 2023 Submission Demo",
           "url": "https://www.youtube.com/watch?v=BbVTpfLpwg0",
           "type": "video",
           "kind": "example",
@@ -654,7 +698,8 @@
         },
         {
           "id": "board-game-design-06",
-          "title": "Unknown 2018 Submission",
+          "title": "Board Game Design TSA 2018 19",
+          "sourceTitle": "Unknown 2018 Submission",
           "url": "https://www.stlfinder.com/model/board-game-design-tsa-2018-19-X1lvgiC6/6723314",
           "type": "website",
           "kind": "example",
@@ -663,7 +708,8 @@
         },
         {
           "id": "board-game-design-07",
-          "title": "VATSA 2021 First Place",
+          "title": "Virginia State Conference | 2021 | 4th Place | Alexandria City High School TSA",
+          "sourceTitle": "VATSA 2021 First Place",
           "url": "https://drive.google.com/drive/folders/1NDNlLr700-N4xKnqcwuCH_MROX4-Y3hb",
           "type": "document",
           "kind": "example",
@@ -672,7 +718,8 @@
         },
         {
           "id": "board-game-design-08",
-          "title": "2020 Submission Demo (high quality)",
+          "title": "Acies TSA Board Game Design Presentation",
+          "sourceTitle": "2020 Submission Demo (high quality)",
           "url": "https://www.youtube.com/watch?v=HkLg554oe20",
           "type": "video",
           "kind": "example",
@@ -681,7 +728,8 @@
         },
         {
           "id": "board-game-design-09",
-          "title": "Nationals 2025 First Place Demo",
+          "title": "Tooele students buzz to national victory with award-winning board game",
+          "sourceTitle": "Nationals 2025 First Place Demo",
           "url": "https://www.fox13now.com/news/local-news/northern-utah/tooele-students-buzz-to-national-victory-with-award-winning-board-game",
           "type": "article",
           "kind": "resource",
@@ -693,7 +741,8 @@
         },
         {
           "id": "board-game-design-10",
-          "title": "KYTSA 2024 Submission Demo+Interview",
+          "title": "TSA Talks: Game Board Design #thatlakerlife | Russell County High School",
+          "sourceTitle": "KYTSA 2024 Submission Demo+Interview",
           "url": "https://www.facebook.com/russellcountyhigh/videos/tsa-talks-game-board-designthatlakerlife/296733203290529/",
           "type": "video",
           "kind": "example",
@@ -702,7 +751,8 @@
         },
         {
           "id": "board-game-design-11",
-          "title": "KYTSA 2021 Portfolio",
+          "title": "TSA Board Game 2021 Documentation Portfolio",
+          "sourceTitle": "KYTSA 2021 Portfolio",
           "url": "https://www.coursehero.com/file/115209813/TSA-Board-Game-2021-Documentation-Portfoliopdf/",
           "type": "document",
           "kind": "example",
@@ -711,7 +761,8 @@
         },
         {
           "id": "board-game-design-12",
-          "title": "TXTSA Regionals 2023",
+          "title": "TSA Board Game Design Project || TSA Regionals || ManojWeb",
+          "sourceTitle": "TXTSA Regionals 2023",
           "url": "https://www.youtube.com/watch?v=ky9jG3CvrrQ",
           "type": "video",
           "kind": "example",
@@ -720,7 +771,8 @@
         },
         {
           "id": "board-game-design-13",
-          "title": "Nationals 2022 Sixth Place (above)",
+          "title": "Blaine High School TSA scores at nationals in Dallas - The Northern Light",
+          "sourceTitle": "Nationals 2022 Sixth Place (above)",
           "url": "https://www.thenorthernlight.com/stories/blaine-high-school-tsa-scores-at-nationals-in-dallas,20502",
           "type": "article",
           "kind": "resource",
@@ -732,7 +784,8 @@
         },
         {
           "id": "board-game-design-14",
-          "title": "Unknown 2019 Submission CAD model and description",
+          "title": "Board Game Design TSA 2018 19",
+          "sourceTitle": "Unknown 2019 Submission CAD model and description",
           "url": "https://grabcad.com/library/board-game-design-tsa-2018-19-1",
           "type": "website",
           "kind": "example",
@@ -752,7 +805,8 @@
       "examples": [
         {
           "id": "cad-architecture-01",
-          "title": "WATSA 2025 First Place",
+          "title": "2025 State 1st Place CAD Architecture",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1iFwo5gRTNtalje4SMV5nprReFL63gaiX/view",
           "type": "document",
           "kind": "example",
@@ -761,7 +815,8 @@
         },
         {
           "id": "cad-architecture-02",
-          "title": "Informational Video",
+          "title": "TSA Event Video - Computer Aided Design (CAD) Architecture",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=pEanS5wkJjo",
           "type": "video",
           "kind": "resource",
@@ -773,7 +828,8 @@
         },
         {
           "id": "cad-architecture-03",
-          "title": "Nationals 2018 First Place",
+          "title": "CAD Arch Nationals 2018 First Place",
+          "sourceTitle": "Nationals 2018 First Place",
           "url": "https://drive.google.com/drive/folders/1bFmUMPx7bWk-fANtHAhPId5lPSpNgOgm?usp=sharing",
           "type": "document",
           "kind": "example",
@@ -782,7 +838,8 @@
         },
         {
           "id": "cad-architecture-04",
-          "title": "Unknown State 2025 First Place",
+          "title": "TSA Competition- (CAD) Architecture",
+          "sourceTitle": "Unknown State 2025 First Place",
           "url": "https://www.bulbapp.com/u/tsa-competition-cad-architecture",
           "type": "document",
           "kind": "example",
@@ -800,7 +857,8 @@
         },
         {
           "id": "cad-architecture-06",
-          "title": "FLTSA 2017 Ninth Place",
+          "title": "2016–2017 TSA Club Nationals Tiny House Model",
+          "sourceTitle": "FLTSA 2017 Ninth Place",
           "url": "https://grabcad.com/library/2016-2017-tsa-club-nationals-tiny-house-model-1",
           "type": "website",
           "kind": "example",
@@ -809,7 +867,8 @@
         },
         {
           "id": "cad-architecture-07",
-          "title": "Unknown State 2018 8th Place",
+          "title": "2017–2018 TSA Club States Modified Tiny House Model",
+          "sourceTitle": "Unknown State 2018 8th Place",
           "url": "https://www.stlfinder.com/model/2017-2018-tsa-club-states-modified-tiny-house-model-RcIsUd5D/653046",
           "type": "website",
           "kind": "example",
@@ -829,7 +888,8 @@
       "examples": [
         {
           "id": "cad-engineering-01",
-          "title": "Informational Video",
+          "title": "TSA Event Video - Computer Aided Design (CAD) Engineering",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=ar0kbf5yNPI",
           "type": "video",
           "kind": "resource",
@@ -841,7 +901,8 @@
         },
         {
           "id": "cad-engineering-02",
-          "title": "WATSA 2025 States First Place",
+          "title": "HS CAD Engineering 2025 1st Place",
+          "sourceTitle": "WATSA 2025 States First Place",
           "url": "https://drive.google.com/drive/folders/1TVDBq-W079J6ZRgnoi_osSBM8CgFC6r5",
           "type": "document",
           "kind": "example",
@@ -859,7 +920,8 @@
         },
         {
           "id": "cad-engineering-04",
-          "title": "Nationals 2015 First Place",
+          "title": "Fixture for Centering Connecting Rod",
+          "sourceTitle": "Nationals 2015 First Place",
           "url": "https://grabcad.com/library/fixture-for-centering-connecting-rod-1",
           "type": "website",
           "kind": "example",
@@ -868,7 +930,8 @@
         },
         {
           "id": "cad-engineering-05",
-          "title": "GATSA 2016 Submission",
+          "title": "Children's Flashlight Concept",
+          "sourceTitle": "GATSA 2016 Submission",
           "url": "https://grabcad.com/library/children-s-flashlight-concept-1",
           "type": "website",
           "kind": "example",
@@ -878,7 +941,8 @@
         },
         {
           "id": "cad-engineering-06",
-          "title": "FLTSA 2016 Submission",
+          "title": "TSA Florida 2016 CAD Project",
+          "sourceTitle": "FLTSA 2016 Submission",
           "url": "https://www.stlfinder.com/model/tsa-florida-2016-cad-project-ILNvvBSf/510913",
           "type": "website",
           "kind": "example",
@@ -888,7 +952,8 @@
         },
         {
           "id": "cad-engineering-07",
-          "title": "2023 Prompt",
+          "title": "2023 CAD Engineering Prompt (all states)",
+          "sourceTitle": "2023 Prompt (All States get the same prompt)",
           "url": "https://static1.squarespace.com/static/5a62dafd2278e7c1f66f8e8e/t/6578f2396e39dc58b3739fef/1702425146295/HS+CAD+3D+Engineering+Challenge+print+35+copies+on+WHITE.pdf",
           "type": "pdf",
           "kind": "resource",
@@ -901,7 +966,8 @@
         },
         {
           "id": "cad-engineering-08",
-          "title": "2025 Regional Prompt",
+          "title": "2025 CAD Engineering Regional Prompt",
+          "sourceTitle": "2025 Regional Prompt (All Regions get the same prompt)",
           "url": "https://static1.squarespace.com/static/5a62dafd2278e7c1f66f8e8e/t/677575697627f9066628c7c0/1735751017863/HS+CAD+Engineering.pdf",
           "type": "pdf",
           "kind": "resource",
@@ -915,6 +981,7 @@
         {
           "id": "cad-engineering-09",
           "title": "2021 Submission",
+          "sourceTitle": "2021 Submission (This project is inaccurate)",
           "url": "https://www.youtube.com/watch?v=kboBz0_CnL4",
           "type": "video",
           "kind": "example",
@@ -945,7 +1012,8 @@
       "examples": [
         {
           "id": "childrens-stories-01",
-          "title": "WATSA 2024 First Place",
+          "title": "T-21978-3 Children's Stories",
+          "sourceTitle": "WATSA 2024 First Place",
           "url": "https://drive.google.com/file/d/1HrpQdW-G1FzHqBatwUhtJMsnQtE_3ZCy/view",
           "type": "document",
           "kind": "example",
@@ -954,7 +1022,8 @@
         },
         {
           "id": "childrens-stories-02",
-          "title": "Portfolio for Below",
+          "title": "5396 Childrens Story Portfolio",
+          "sourceTitle": "Portfolio for Below",
           "url": "https://drive.google.com/file/d/1DX3FQRuu1NU9h1hQmvjSpQkQMcrGqc2G/view",
           "type": "document",
           "kind": "example",
@@ -963,7 +1032,8 @@
         },
         {
           "id": "childrens-stories-03",
-          "title": "WATSA 2025 First Place",
+          "title": "2025 State 1st Place Book",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1PLPeL1Trtt86yFT7doC1TAewZgxjZWFQ/view",
           "type": "document",
           "kind": "example",
@@ -972,7 +1042,8 @@
         },
         {
           "id": "childrens-stories-04",
-          "title": "Nationals 2023 Submission",
+          "title": "National Conference | 2023 | Johanna Bittner, Keanu Bui, Marlene Diener, Lara Marie Schulze, Lilly Wuthenow | Germany/Wilhelm Ostwald TSA",
+          "sourceTitle": "Nationals 2023 Submission",
           "url": "https://drive.google.com/drive/folders/1r0RXkDejxDkN0Elh4XcJ4kmV4ikfc6ux",
           "type": "document",
           "kind": "example",
@@ -981,7 +1052,8 @@
         },
         {
           "id": "childrens-stories-05",
-          "title": "WATSA 2021 First Place Book",
+          "title": "2097068 - Sun for Silver City",
+          "sourceTitle": "WATSA 2021 First Place Book",
           "url": "https://drive.google.com/file/d/16m2CnJ1a84-WdQrXNdU1YTy8O8GqcCPA/view",
           "type": "document",
           "kind": "example",
@@ -999,7 +1071,8 @@
         },
         {
           "id": "childrens-stories-07",
-          "title": "NC TSA Informational Video",
+          "title": "TSA Children Stories HS/MS | TedTalk",
+          "sourceTitle": "NC TSA Informational Video",
           "url": "https://www.youtube.com/watch?v=4WPqQetIK8E",
           "type": "video",
           "kind": "resource",
@@ -1011,7 +1084,8 @@
         },
         {
           "id": "childrens-stories-08",
-          "title": "Unknown 2022 Live Reading",
+          "title": "Children's Story Submission TSA 2022- Chapter ID:2004",
+          "sourceTitle": "Unknown 2022 Live Reading",
           "url": "https://www.youtube.com/watch?v=Qk85ukkN1lY",
           "type": "video",
           "kind": "example",
@@ -1029,7 +1103,8 @@
         },
         {
           "id": "childrens-stories-10",
-          "title": "Unknown 2025 Regionals Live Reading",
+          "title": "Children’s Stories - Regional TSA Conference -13541027",
+          "sourceTitle": "Unknown 2025 Regionals Live Reading",
           "url": "https://www.youtube.com/watch?v=zNzqYS_WXf4",
           "type": "video",
           "kind": "example",
@@ -1038,7 +1113,8 @@
         },
         {
           "id": "childrens-stories-11",
-          "title": "DETSA 2021 Live Reading",
+          "title": "Children's Stories by Becca Wang",
+          "sourceTitle": "DETSA 2021 Live Reading",
           "url": "https://www.youtube.com/watch?v=sNsRq3jNJYw",
           "type": "video",
           "kind": "example",
@@ -1047,7 +1123,8 @@
         },
         {
           "id": "childrens-stories-12",
-          "title": "Unknown Live Reading 2022",
+          "title": "Around On The Playground - Children's Stories TSA",
+          "sourceTitle": "Unknown Live Reading 2022",
           "url": "https://www.youtube.com/watch?v=uviM7o5Itig",
           "type": "video",
           "kind": "example",
@@ -1056,7 +1133,8 @@
         },
         {
           "id": "childrens-stories-13",
-          "title": "Unknown 2023 Live Reading",
+          "title": "TSA Children's Stories 2001-2",
+          "sourceTitle": "Unknown 2023 Live Reading",
           "url": "https://www.youtube.com/watch?v=LZ7rSPxtzFQ",
           "type": "video",
           "kind": "example",
@@ -1065,7 +1143,8 @@
         },
         {
           "id": "childrens-stories-14",
-          "title": "Informational Video",
+          "title": "TSA Children Stories HS/MS | TedTalk",
+          "sourceTitle": "Informational Video",
           "url": "https://youtu.be/4WPqQetIK8E?si=lrEUE1r17Gux_TsR",
           "type": "video",
           "kind": "resource",
@@ -1110,7 +1189,8 @@
         },
         {
           "id": "data-science-and-analytics-02",
-          "title": "Nationals 2023 Second Place",
+          "title": "National Conference | 2023 | 2nd Place | Erick Jons, Lane Lamping | Kansas/Basehor-Linwood High School TSA",
+          "sourceTitle": "Nationals 2023 Second Place",
           "url": "https://drive.google.com/drive/folders/19W3nA3mKGJeHR4XYySSXMUyXKe-luIOV",
           "type": "document",
           "kind": "example",
@@ -1119,7 +1199,8 @@
         },
         {
           "id": "data-science-and-analytics-03",
-          "title": "Nationals 2023 6th Place",
+          "title": "National Conference | 2023 | 6th Place | Hana Lee | Colorado/Rock Canyon High School TSA",
+          "sourceTitle": "Nationals 2023 6th Place",
           "url": "https://drive.google.com/drive/folders/1bHuCUX8FLis_FjaQlRNxvitswjWhr6MN",
           "type": "document",
           "kind": "example",
@@ -1128,7 +1209,8 @@
         },
         {
           "id": "data-science-and-analytics-04",
-          "title": "PATSA 2023 Semifinalist",
+          "title": "Pennsylvania State Conference | 2023 | Semifinals | Anvita Kallam | Downingtown STEM Academy TSA",
+          "sourceTitle": "PATSA 2023 Semifinalist",
           "url": "https://drive.google.com/drive/folders/1l5jEKgix7LtmadtGEirDt9yZUjadtG2q",
           "type": "document",
           "kind": "example",
@@ -1137,7 +1219,8 @@
         },
         {
           "id": "data-science-and-analytics-05",
-          "title": "NCTSA 2025 Submission",
+          "title": "TSA Data Science and Analytics Portfolio",
+          "sourceTitle": "NCTSA 2025 Submission",
           "url": "https://docs.google.com/document/d/1XOayAFix-2y6_354rmWwX1tNXvis5Q62x5R2T2tAOmA/edit?usp=sharing",
           "type": "document",
           "kind": "example",
@@ -1146,7 +1229,8 @@
         },
         {
           "id": "data-science-and-analytics-06",
-          "title": "TXTSA Regionals 2023 Scientific Poster do",
+          "title": "TSA Data Science and Analytics 23-24",
+          "sourceTitle": "TXTSA Regionals 2023 Scientific Poster do",
           "url": "https://www.youtube.com/watch?v=NQho55yLBCI",
           "type": "video",
           "kind": "example",
@@ -1155,7 +1239,8 @@
         },
         {
           "id": "data-science-and-analytics-07",
-          "title": "Unknown 2021 Scientific Poster",
+          "title": "TSA Data Science and Analytics Digital Display",
+          "sourceTitle": "Unknown 2021 Scientific Poster",
           "url": "https://prezi.com/p/wd8cebnpn3hb/tsa-data-science-and-analytics-digital-display/",
           "type": "document",
           "kind": "example",
@@ -1164,7 +1249,8 @@
         },
         {
           "id": "data-science-and-analytics-08",
-          "title": "TXTSA 2021 Regionals Scientific Poster",
+          "title": "Regionals TSA Data Science and Analytics",
+          "sourceTitle": "TXTSA 2021 Regionals Scientific Poster",
           "url": "https://www.youtube.com/watch?v=s9eXNgWZxUQ",
           "type": "video",
           "kind": "example",
@@ -1173,7 +1259,8 @@
         },
         {
           "id": "data-science-and-analytics-09",
-          "title": "Informational Video",
+          "title": "TSA Event Video - Data Science & Analytics",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=awwDYRq5scM",
           "type": "video",
           "kind": "resource",
@@ -1186,6 +1273,7 @@
         {
           "id": "data-science-and-analytics-10",
           "title": "Portfolio (Fifth Place at Nationals 2023)",
+          "sourceTitle": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/646b5366b2c28940df4fe3e4 /portfoliodataanalyticspdf.pdf?Expires%3D2157798565%26Signature%3Dn~pmZKvaoGUtI~3yveN13q1eqCv04AOny XPyWDT5PwMjnNvnjyO1S5xQArfqGlVVkbZl8bEQdiPg0Udqztk9nlCAr6i3gB8uZHseAb6DHNv9jhowd-iq9buiZY4Vya vojy1KfnbmwBQv5IXAauv2BHXiEkvtuQq9rpXTUX4yy1c_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA (Fifth Place at Nationals 2023)",
           "url": "https://docs.google.com/viewerng/viewer?url=https://d1kvkzjpuym02z.cloudfront.net/646b5366b2c28940df4fe3e4/portfoliodataanalyticspdf.pdf?Expires%3D2157798565%26Signature%3Dn~pmZKvaoGUtI~3yveN13q1eqCv04AOnyXPyWDT5PwMjnNvnjyO1S5xQArfqGlVVkbZl8bEQdiPg0Udqztk9nlCAr6i3gB8uZHseAb6DHNv9jhowd-iq9buiZY4Vyavojy1KfnbmwBQv5IXAauv2BHXiEkvtuQq9rpXTUX4yy1c_%26Key-Pair-Id%3DAPKAJXYWFXCDTRLR3EFA",
           "type": "document",
           "kind": "example",
@@ -1195,7 +1283,8 @@
         },
         {
           "id": "data-science-and-analytics-11",
-          "title": "Unknown 2022 Conference Challenge",
+          "title": "RPubs - TSA Data Science Analytics",
+          "sourceTitle": "Unknown 2022 Conference Challenge",
           "url": "https://rpubs.com/PES/TSA2022",
           "type": "website",
           "kind": "example",
@@ -1255,7 +1344,8 @@
         },
         {
           "id": "debating-technological-issues-05",
-          "title": "TXTSA Regionals 2023 Full Debate",
+          "title": "Debating Technological Issues Team # 2004-1 Team Captain # 2004006",
+          "sourceTitle": "TXTSA Regionals 2023 Full Debate",
           "url": "https://www.youtube.com/watch?v=Fmj8pQrAuJA",
           "type": "video",
           "kind": "example",
@@ -1264,7 +1354,8 @@
         },
         {
           "id": "debating-technological-issues-06",
-          "title": "Unknown States Second Place",
+          "title": "TSA: Debating Tech Issues",
+          "sourceTitle": "Unknown States Second Place",
           "url": "https://www.youtube.com/watch?v=S4iEl82Zzbw",
           "type": "video",
           "kind": "example",
@@ -1282,7 +1373,8 @@
         },
         {
           "id": "debating-technological-issues-08",
-          "title": "Unknown 2018",
+          "title": "Debating Technological Issues",
+          "sourceTitle": "Unknown 2018",
           "url": "https://www.youtube.com/watch?v=4rhW9zgMe7g",
           "type": "video",
           "kind": "example",
@@ -1291,7 +1383,8 @@
         },
         {
           "id": "debating-technological-issues-09",
-          "title": "Unknown 2021 Full Debate",
+          "title": "TSA Debate on Technological Issues",
+          "sourceTitle": "Unknown 2021 Full Debate",
           "url": "https://www.youtube.com/watch?v=ROlFrO507Qk",
           "type": "video",
           "kind": "example",
@@ -1300,7 +1393,8 @@
         },
         {
           "id": "debating-technological-issues-10",
-          "title": "PATSA 2021 Full Debate",
+          "title": "HS Debating Technological Issues - Allison & Rik",
+          "sourceTitle": "PATSA 2021 Full Debate",
           "url": "https://www.youtube.com/watch?v=W3JGjbCE5Ww",
           "type": "video",
           "kind": "example",
@@ -1329,7 +1423,8 @@
         },
         {
           "id": "digital-video-production-02",
-          "title": "Video For Above",
+          "title": "WATSA 2025 First Place - Video",
+          "sourceTitle": "Video For Above",
           "url": "https://drive.google.com/file/d/1h8HgDkAgfHIHWfgIM-OsRMaxbEPLGpCE/view",
           "type": "document",
           "kind": "example",
@@ -1356,7 +1451,8 @@
         },
         {
           "id": "digital-video-production-05",
-          "title": "Nationals 2025 First Place",
+          "title": "PART OF YOU | 1st Place TSA Nationals 2025 - Digital Video Production",
+          "sourceTitle": "Nationals 2025 First Place",
           "url": "https://www.youtube.com/watch?v=5_Vq1vlA4ds",
           "type": "video",
           "kind": "example",
@@ -1365,7 +1461,8 @@
         },
         {
           "id": "digital-video-production-06",
-          "title": "Nationals 2023 First Place",
+          "title": "Sweet Love - 1st Place TSA Nationals 2023",
+          "sourceTitle": "Nationals 2023 First Place",
           "url": "https://youtu.be/r7IwekqVM-c?si=PAO_Tw6VEaHDb3kD",
           "type": "video",
           "kind": "example",
@@ -1374,7 +1471,8 @@
         },
         {
           "id": "digital-video-production-07",
-          "title": "Nationals 2024 First Place",
+          "title": "2024 TSA - 1st Place - Digital Video Production District - \"Vanish\"",
+          "sourceTitle": "Nationals 2024 First Place",
           "url": "https://youtu.be/GNR0EZrVvYk?si=X97XKlkmrB06d-HX",
           "type": "video",
           "kind": "example",
@@ -1383,7 +1481,8 @@
         },
         {
           "id": "digital-video-production-08",
-          "title": "Nationals 2024 Finalist",
+          "title": "The Art of Becoming - TSA On Demand Video Nationals Finalist 2024",
+          "sourceTitle": "Nationals 2024 Finalist",
           "url": "https://youtu.be/ncd7X1OAIPA?si=8SOVGw5X9TWRgorx",
           "type": "video",
           "kind": "example",
@@ -1392,7 +1491,8 @@
         },
         {
           "id": "digital-video-production-09",
-          "title": "COTSA 2015 First Place",
+          "title": "Digital Video Production 2015- 1st Place Colorado TSA",
+          "sourceTitle": "COTSA 2015 First Place",
           "url": "https://youtu.be/jqh1YeSzpdA?si=KY6jUmcK0Rok2P_7",
           "type": "video",
           "kind": "example",
@@ -1405,12 +1505,14 @@
           "url": "https://youtu.be/jqh1YeSzpdA?si=KY6jUmcK0Rok2P_7",
           "type": "video",
           "kind": "example",
+          "note": "Source PDF labels this Nationals 2022 First Place, but the link is the COTSA 2015 First Place video (same URL as the entry above).",
           "event": "Digital Video Production",
           "tsaCategory": "COMMUNICATIONS"
         },
         {
           "id": "digital-video-production-11",
-          "title": "Nationals 2015 First Place",
+          "title": "1st Place National TSA Digital Video Production 2015",
+          "sourceTitle": "Nationals 2015 First Place",
           "url": "https://youtu.be/Euf4urEHABg?si=x8AA82C9-ndLVESP",
           "type": "video",
           "kind": "example",
@@ -1419,7 +1521,8 @@
         },
         {
           "id": "digital-video-production-12",
-          "title": "Nationals 2019 First Place",
+          "title": "2019 TSA National 1st place: Behind The Thumb Starring Thumby Thumberton - Digital Video Production",
+          "sourceTitle": "Nationals 2019 First Place",
           "url": "https://youtu.be/FC5TGiYXZKw?si=yCEEjLe9lcrA5Iwm",
           "type": "video",
           "kind": "example",
@@ -1428,7 +1531,8 @@
         },
         {
           "id": "digital-video-production-13",
-          "title": "Also Claiming to be Nationals 2019 First Place",
+          "title": "“Model The Way” | TSA National Winning Film",
+          "sourceTitle": "Also Claiming to be Nationals 2019 First Place",
           "url": "https://youtu.be/JeL8mQau2jU?si=L1-sSwI7gg-3XeJX",
           "type": "video",
           "kind": "example",
@@ -1437,7 +1541,8 @@
         },
         {
           "id": "digital-video-production-14",
-          "title": "FLTSA 2014 First Place",
+          "title": "Flight: 1st Place Digital Video Production at Florida TSA State Conference",
+          "sourceTitle": "FLTSA 2014 First Place",
           "url": "https://youtu.be/c3ywaTzDFSE?si=99oHNhU7FCPetCee",
           "type": "video",
           "kind": "example",
@@ -1446,7 +1551,8 @@
         },
         {
           "id": "digital-video-production-15",
-          "title": "GATSA 2025 Second Place",
+          "title": "DCHS - GaTSA Digital Video Production 2025 (2nd Place)",
+          "sourceTitle": "GATSA 2025 Second Place",
           "url": "https://www.youtube.com/watch?v=l7Oc36n7frU&list=PLcGmPPKshCWgNJ69-4GK9V5ujJZayiGcQ&index=2",
           "type": "video",
           "kind": "example",
@@ -1455,7 +1561,8 @@
         },
         {
           "id": "digital-video-production-16",
-          "title": "GATSA 2023 Fourth Place",
+          "title": "DCHS GaTSA Digital Video Production 2023 - 4th Place",
+          "sourceTitle": "GATSA 2023 Fourth Place",
           "url": "https://www.youtube.com/watch?v=LJlrC4hdDvc&list=PLcGmPPKshCWgNJ69-4GK9V5ujJZayiGcQ&index=8",
           "type": "video",
           "kind": "example",
@@ -1475,7 +1582,8 @@
       "examples": [
         {
           "id": "dragster-01",
-          "title": "FLTSA 2023 Third Place",
+          "title": "Florida State Conference | 2023 | 3rd Place | Benjamin Barr | Palmetto High School TSA",
+          "sourceTitle": "FLTSA 2023 Third Place",
           "url": "https://drive.google.com/drive/folders/1AfdEzpH4EuRoyvApAzfdgyGSS2pva2f6",
           "type": "document",
           "kind": "example",
@@ -1484,7 +1592,8 @@
         },
         {
           "id": "dragster-02",
-          "title": "PATSA 2021 Regionals Race LiveStream",
+          "title": "2021 Region 2 PATSA MS Dragster Race Day",
+          "sourceTitle": "PATSA 2021 Regionals Race LiveStream",
           "url": "https://www.youtube.com/watch?v=IfahLU6EBtM",
           "type": "video",
           "kind": "example",
@@ -1493,7 +1602,8 @@
         },
         {
           "id": "dragster-03",
-          "title": "2016 Build Guide",
+          "title": "TSA mini dragsters 2016",
+          "sourceTitle": "2016 Build Guide",
           "url": "https://www.youtube.com/watch?v=744ZZxOc1GQ",
           "type": "video",
           "kind": "resource",
@@ -1505,7 +1615,8 @@
         },
         {
           "id": "dragster-04",
-          "title": "2019 Build Guide",
+          "title": "TSA Dragster: Part 1 - Setting Up Your Drawing. By Lucas Southerton",
+          "sourceTitle": "2019 Build Guide",
           "url": "https://www.youtube.com/watch?v=oi9wjsHTtiw",
           "type": "video",
           "kind": "resource",
@@ -1517,7 +1628,8 @@
         },
         {
           "id": "dragster-05",
-          "title": "2019 WVTSA Showcase",
+          "title": "2021 WV TSA Dragster Showcase",
+          "sourceTitle": "2019 WVTSA Showcase",
           "url": "https://www.youtube.com/watch?v=Fha-XfSv8nE",
           "type": "video",
           "kind": "example",
@@ -1526,7 +1638,8 @@
         },
         {
           "id": "dragster-06",
-          "title": "WATSA 2019 Tests",
+          "title": "WTSA Dragster testing",
+          "sourceTitle": "WATSA 2019 Tests",
           "url": "https://www.youtube.com/watch?v=lehve0j8-Sc",
           "type": "video",
           "kind": "example",
@@ -1535,7 +1648,8 @@
         },
         {
           "id": "dragster-07",
-          "title": "Unknown Single Design Showcase",
+          "title": "TSA dragster",
+          "sourceTitle": "Unknown Single Design Showcase",
           "url": "https://www.youtube.com/shorts/rv5HFznBUrQ",
           "type": "video",
           "kind": "example",
@@ -1544,7 +1658,8 @@
         },
         {
           "id": "dragster-08",
-          "title": "Unknown 2014 Build Guide",
+          "title": "Technology Student Association CO2 Dragster Design 5",
+          "sourceTitle": "Unknown 2014 Build Guide",
           "url": "https://www.youtube.com/watch?v=qDPD_NrgMPI&list=PL2rKdO5j6GLSxgkuCLJNV6y_SLhFwHegN",
           "type": "video",
           "kind": "resource",
@@ -1556,7 +1671,8 @@
         },
         {
           "id": "dragster-09",
-          "title": "2012 Demo",
+          "title": "TSA CO2 dragsters",
+          "sourceTitle": "2012 Demo",
           "url": "https://www.youtube.com/watch?v=IyB5dJTPsRk&list=PL2rKdO5j6GLSxgkuCLJNV6y_SLhFwHegN&index=3",
           "type": "video",
           "kind": "example",
@@ -1565,7 +1681,8 @@
         },
         {
           "id": "dragster-10",
-          "title": "2025 3D Model Guide All Parts Youtube Playlist (Actually Good)",
+          "title": "2025 TSA - High School CO2 Dragster Design",
+          "sourceTitle": "2025 3D Model Guide All Parts Youtube Playlist (Actually Good)",
           "url": "https://youtube.com/playlist?list=PLZ0ZVRvbAzZID56IbVUuRW71K5Te5sFVz&si=nDemkV0vjJAhD-TW",
           "type": "video",
           "kind": "resource",
@@ -1577,7 +1694,8 @@
         },
         {
           "id": "dragster-11",
-          "title": "2022 3D Model Guide YouTube Playlist",
+          "title": "2022 3D Model Build Guide",
+          "sourceTitle": "2022 3D Model Guide YouTube Playlist",
           "url": "https://youtube.com/playlist?list=PLjkco2eJ50e2OeJj8Swlcdk62-U5arLb6&si=JI2H8QkaVqScA7Ee",
           "type": "video",
           "kind": "resource",
@@ -1589,7 +1707,8 @@
         },
         {
           "id": "dragster-12",
-          "title": "FLTSA 2015 Computer 3D Model of Dragster",
+          "title": "FSU CO2 DRAGSTER PROJECT",
+          "sourceTitle": "FLTSA 2015 Computer 3D Model of Dragster",
           "url": "https://www.youtube.com/watch?v=11L6aHzYShI",
           "type": "video",
           "kind": "example",
@@ -1598,7 +1717,8 @@
         },
         {
           "id": "dragster-13",
-          "title": "2023 3D Model Guide Youtube Playlist",
+          "title": "2023 3D Model Build Guide",
+          "sourceTitle": "2023 3D Model Guide Youtube Playlist",
           "url": "https://youtube.com/playlist?list=PLjkco2eJ50e0NAl3fdvyv_5AkY5B0Mdfd&si=CgV0XUO42h-D-e9r",
           "type": "video",
           "kind": "resource",
@@ -1610,7 +1730,8 @@
         },
         {
           "id": "dragster-14",
-          "title": "2019 Drawings and Air Sim By Pranamya P",
+          "title": "2019 Drawings and Air Sim (Pranamya P.)",
+          "sourceTitle": "2019 Drawings and Air Sim By Pranamya P",
           "url": "https://www.bulbapp.com/u/design-day-1-dragster-day-11",
           "type": "document",
           "kind": "example",
@@ -1619,7 +1740,8 @@
         },
         {
           "id": "dragster-15",
-          "title": "FLTSA 2012 CAD Model",
+          "title": "2012 Dragster Design Challenge 1st Place Florida TSA",
+          "sourceTitle": "FLTSA 2012 CAD Model",
           "url": "https://www.stlfinder.com/model/2012-dragster-design-challenge-1st-place-florida-tsa-so9djug3/566938",
           "type": "website",
           "kind": "example",
@@ -1628,7 +1750,8 @@
         },
         {
           "id": "dragster-16",
-          "title": "FLTSA 2013 Tenth Place CAD Model",
+          "title": "C02 Dragster Design Challenge Florida TSA 2013",
+          "sourceTitle": "FLTSA 2013 Tenth Place CAD Model",
           "url": "https://www.stlfinder.com/model/c02-dragster-design-challenge-florida-tsa-2013-NdluCu0d/113024",
           "type": "website",
           "kind": "example",
@@ -1660,7 +1783,8 @@
         },
         {
           "id": "drone-challenge-uav-02",
-          "title": "2018 Idaho Article with Drone Course",
+          "title": "The Idaho TSA Drone Competition | PCS Edventures!",
+          "sourceTitle": "2018 Idaho Article with Drone Course",
           "url": "https://edventures.com/blogs/edu-drones-101/the-idaho-tsa-drone-competition",
           "type": "article",
           "kind": "resource",
@@ -1672,7 +1796,8 @@
         },
         {
           "id": "drone-challenge-uav-03",
-          "title": "2019 Idaho Informational Article",
+          "title": "2019 Idaho TSA Drone Challenge",
+          "sourceTitle": "2019 Idaho Informational Article",
           "url": "https://edventures.com/blogs/edu-drones-101/2019-idaho-tsa-drone-challenge",
           "type": "article",
           "kind": "resource",
@@ -1684,7 +1809,8 @@
         },
         {
           "id": "drone-challenge-uav-04",
-          "title": "2020 Idaho Informational Article",
+          "title": "2020 Idaho TSA Drone Challenge",
+          "sourceTitle": "2020 Idaho Informational Article",
           "url": "https://edventures.com/blogs/edu-drones-101/2020-idaho-tsa-drone-challenge?srsltid=AfmBOopd659AoL_NBvtNLcmmBQofRMf9e2lPxtS1nV-Di85kBrHAP1wy",
           "type": "article",
           "kind": "resource",
@@ -1696,7 +1822,8 @@
         },
         {
           "id": "drone-challenge-uav-05",
-          "title": "WATSA Unknown Submission",
+          "title": "Washington TSA Drone Challenge UAV (Team #22840-2)",
+          "sourceTitle": "WATSA Unknown Submission",
           "url": "https://www.youtube.com/shorts/z4JCZ89Rue0",
           "type": "video",
           "kind": "example",
@@ -1705,7 +1832,8 @@
         },
         {
           "id": "drone-challenge-uav-06",
-          "title": "Unknown 2023 Drone Run",
+          "title": "2023 TSA DRONE QUAD COPTER COMPETITION IMG 1190",
+          "sourceTitle": "Unknown 2023 Drone Run",
           "url": "https://youtu.be/g3eL1OTsYKw?si=4_TtzLiFySQOo-eN",
           "type": "video",
           "kind": "example",
@@ -1714,7 +1842,8 @@
         },
         {
           "id": "drone-challenge-uav-07",
-          "title": "2024 TSA Drone Engineer Talking",
+          "title": "Denis Jones TSA Drone Engineer",
+          "sourceTitle": "2024 TSA Drone Engineer Talking",
           "url": "https://www.youtube.com/watch?v=tcS6GP7eiHQ",
           "type": "video",
           "kind": "resource",
@@ -1737,7 +1866,8 @@
       "examples": [
         {
           "id": "engineering-design-01",
-          "title": "WATSA 2024 First Place",
+          "title": "HS Engineering Design 2024 State 1st Place Portfolio",
+          "sourceTitle": "WATSA 2024 First Place",
           "url": "https://drive.google.com/file/d/1KYgjNwJXc6MbREjBqQm0VcvV54UX0Aj0/view",
           "type": "document",
           "kind": "example",
@@ -1746,7 +1876,8 @@
         },
         {
           "id": "engineering-design-02",
-          "title": "Nationals 2025 Finalist Display (Courtesy: WATSA)",
+          "title": "HS Engineering Design 2025 National Finalist: Display",
+          "sourceTitle": "Nationals 2025 Finalist Display (Courtesy: WATSA)",
           "url": "https://drive.google.com/file/d/1QGfGI92vyrKsJprg_eKBCmMfUsZLxiys/view",
           "type": "document",
           "kind": "example",
@@ -1755,7 +1886,8 @@
         },
         {
           "id": "engineering-design-03",
-          "title": "Portfolio for Above",
+          "title": "HS Engineering Design 2025 National Finalist: Portfolio",
+          "sourceTitle": "Portfolio for Above",
           "url": "https://drive.google.com/file/d/18kLmHFBRJHXGfFNxIEWNdTnRDqsZwS_-/view",
           "type": "document",
           "kind": "example",
@@ -1782,7 +1914,8 @@
         },
         {
           "id": "engineering-design-06",
-          "title": "TXTSA 2015 Submission",
+          "title": "My TSA Experience",
+          "sourceTitle": "TXTSA 2015 Submission",
           "url": "https://bmarshcasproject.wordpress.com/",
           "type": "website",
           "kind": "example",
@@ -1791,7 +1924,8 @@
         },
         {
           "id": "engineering-design-07",
-          "title": "Informational Video",
+          "title": "TSA Engineering Design HS | TedTalk",
+          "sourceTitle": "Informational Video",
           "url": "https://youtu.be/Xa7MBeUIbCc?si=ObqKMb_HKMjtlRRc",
           "type": "video",
           "kind": "resource",
@@ -1824,7 +1958,8 @@
       "examples": [
         {
           "id": "fashion-design-and-technology-01",
-          "title": "WATSA 2023 Third Place",
+          "title": "Washington State Conference | 2023 | 3rd Place | Kai Witwer | Shorecrest High School TSA",
+          "sourceTitle": "WATSA 2023 Third Place",
           "url": "https://drive.google.com/drive/folders/1Dy1msq9cGQZjrmfhzKkrc0auCyVKMgTQ",
           "type": "document",
           "kind": "example",
@@ -1833,7 +1968,8 @@
         },
         {
           "id": "fashion-design-and-technology-02",
-          "title": "WATSA 2025 First Place",
+          "title": "HS Fashion Design 2025 1st Place",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1jw8nRqNzgjX1ob1HXSa_oWYnsWcDc4Eo/view",
           "type": "document",
           "kind": "example",
@@ -1842,7 +1978,8 @@
         },
         {
           "id": "fashion-design-and-technology-03",
-          "title": "Images for above",
+          "title": "2025 HS Fashion Design State 1st Place Garment & Patterns",
+          "sourceTitle": "Images for above",
           "url": "https://drive.google.com/file/d/1nS3o0HAfAtUytF5j5Tgupyfo4aEDENDk/view",
           "type": "document",
           "kind": "example",
@@ -1851,7 +1988,8 @@
         },
         {
           "id": "fashion-design-and-technology-04",
-          "title": "PATSA 2017 Fashion Walk",
+          "title": "2017 PA-TSA State Conference Fashion Design Finals",
+          "sourceTitle": "PATSA 2017 Fashion Walk",
           "url": "https://www.youtube.com/watch?v=pFlnqNfFl8g",
           "type": "video",
           "kind": "example",
@@ -1860,7 +1998,8 @@
         },
         {
           "id": "fashion-design-and-technology-05",
-          "title": "Nationals 2022 First Place Article",
+          "title": "Braden River High claims national TSA title | Your Observer",
+          "sourceTitle": "Nationals 2022 First Place Article",
           "url": "https://www.yourobserver.com/news/2022/jul/11/braden-river-high-claims-national-tsa-title/",
           "type": "article",
           "kind": "resource",
@@ -1872,7 +2011,8 @@
         },
         {
           "id": "fashion-design-and-technology-06",
-          "title": "PATSA 2024 First Place (above)",
+          "title": "MCHS Fashion Design team bound for nationals",
+          "sourceTitle": "PATSA 2024 First Place (above)",
           "url": "https://www.lewistownsentinel.com/news/local-news/2024/06/mchs-fashion-design-team-bound-for-nationals/",
           "type": "article",
           "kind": "resource",
@@ -1896,7 +2036,8 @@
         },
         {
           "id": "fashion-design-and-technology-08",
-          "title": "COTSA 2023 First Place Article",
+          "title": "Sterling High School students’ fashion takes first place at Colorado TSA Conference",
+          "sourceTitle": "COTSA 2023 First Place Article",
           "url": "https://www.journal-advocate.com/2023/03/08/sterling-high-school-students-fashion-takes-first-place-at-colorado-tsa-conference/",
           "type": "article",
           "kind": "resource",
@@ -1908,7 +2049,8 @@
         },
         {
           "id": "fashion-design-and-technology-09",
-          "title": "WATSA 2021 Second Place",
+          "title": "Fashion Design 2nd Place Portfolio",
+          "sourceTitle": "WATSA 2021 Second Place",
           "url": "https://drive.google.com/file/d/1xWVOURwoRfxTQxf8J0bXNoJRcYhZeIsa/view",
           "type": "document",
           "kind": "example",
@@ -1932,12 +2074,14 @@
           "url": "https://www.facebook.com/share/v/16bu7jBFni/?mibextid=wwXIfr",
           "type": "video",
           "kind": "example",
+          "note": "Facebook video",
           "event": "Flight Endurance",
           "tsaCategory": "MANUFACTURING & TRANSPORTATION"
         },
         {
           "id": "flight-endurance-02",
           "title": "YouTube Channel: @joshuawfinn",
+          "sourceTitle": "https://www.youtube.com/@joshuawfinn",
           "url": "https://www.youtube.com/@joshuawfinn",
           "type": "website",
           "kind": "resource",
@@ -1949,7 +2093,8 @@
         },
         {
           "id": "flight-endurance-03",
-          "title": "Tech flyer guide 2025",
+          "title": "Tech Flyer 2024-2025 for TSA Flight Endurance!",
+          "sourceTitle": "Tech flyer guide 2025",
           "url": "https://www.youtube.com/watch?v=q1gbGEAF4OM",
           "type": "video",
           "kind": "resource",
@@ -1961,7 +2106,8 @@
         },
         {
           "id": "flight-endurance-04",
-          "title": "How to fly TSA Flight airplanes guide 2025",
+          "title": "How to fly Technology Student Association Flight Airplanes, featuring Tech Flyer 2024",
+          "sourceTitle": "How to fly TSA Flight airplanes guide 2025",
           "url": "https://www.youtube.com/watch?v=LPJ6fjzV8TE",
           "type": "video",
           "kind": "resource",
@@ -1973,7 +2119,8 @@
         },
         {
           "id": "flight-endurance-05",
-          "title": "2024-25 Full 1.5 Hr guided build",
+          "title": "Tech Flyer 2024-2025 build instructions",
+          "sourceTitle": "2024-25 Full 1.5 Hr guided build",
           "url": "https://www.youtube.com/watch?v=oIdwzuU05f0",
           "type": "video",
           "kind": "resource",
@@ -1985,7 +2132,8 @@
         },
         {
           "id": "flight-endurance-06",
-          "title": "2022 Full 1.5 hr Guided Build",
+          "title": "Tech Flyer 2022 for TSA Flight Endurance - Build instructions",
+          "sourceTitle": "2022 Full 1.5 hr Guided Build",
           "url": "https://www.youtube.com/watch?v=F-yNFVTAcN4",
           "type": "video",
           "kind": "resource",
@@ -1997,7 +2145,8 @@
         },
         {
           "id": "flight-endurance-07",
-          "title": "WATSA 2021 First Place",
+          "title": "Flight 1st Place Portfolio",
+          "sourceTitle": "WATSA 2021 First Place",
           "url": "https://drive.google.com/file/d/1Xq6aNOR9JDJHQrX7JVOM1qiAwUSd5P2Z/view",
           "type": "document",
           "kind": "example",
@@ -2006,7 +2155,8 @@
         },
         {
           "id": "flight-endurance-08",
-          "title": "How to Trim TSA Flight Endurance Planes",
+          "title": "How to trim TSA Flight Endurance gliders",
+          "sourceTitle": "How to Trim TSA Flight Endurance Planes",
           "url": "https://www.youtube.com/watch?v=ze29n-Iwcww",
           "type": "video",
           "kind": "resource",
@@ -2018,7 +2168,8 @@
         },
         {
           "id": "flight-endurance-09",
-          "title": "2025-26 Kit Buy Link",
+          "title": "Tech Flyer - (complies with 2026-2028 TSA Flight Endurance rules)",
+          "sourceTitle": "2025-26 Kit Buy Link",
           "url": "https://jhaerospace.com/product/tech-flyer/",
           "type": "website",
           "kind": "resource",
@@ -2030,7 +2181,8 @@
         },
         {
           "id": "flight-endurance-10",
-          "title": "(Scroll down) Alternate 2025-26 Buy Link",
+          "title": "Flying Kits - Freedom Flight Models (alternate buy link)",
+          "sourceTitle": "(Scroll down) Alternate 2025-26 Buy Link",
           "url": "https://www.freedomflightmodels.com/kits.php",
           "type": "website",
           "kind": "resource",
@@ -2051,7 +2203,8 @@
         },
         {
           "id": "flight-endurance-12",
-          "title": "3D Model for 56 Second Flight Time Plane",
+          "title": "TSA Flight Endurance Glider",
+          "sourceTitle": "3D Model for 56 Second Flight Time Plane",
           "url": "https://grabcad.com/library/tsa-flight-endurance-glider-1",
           "type": "website",
           "kind": "example",
@@ -2060,7 +2213,8 @@
         },
         {
           "id": "flight-endurance-13",
-          "title": "Second Alternate Kit Buy Link",
+          "title": "Tess 25 (For TSA Competition) – Lasercutplanes",
+          "sourceTitle": "Second Alternate Kit Buy Link",
           "url": "https://www.lasercutplanes.com/product/tess-25-for-tsa-competition/",
           "type": "website",
           "kind": "resource",
@@ -2072,7 +2226,8 @@
         },
         {
           "id": "flight-endurance-14",
-          "title": "Nationals 2018 Submission in Flight",
+          "title": "TSA Flight Endurance Nationals 2018 SJB - 2nd Flight",
+          "sourceTitle": "Nationals 2018 Submission in Flight",
           "url": "https://www.youtube.com/watch?v=wnFTfEycWFU&list=PLZ55HMITIuUyh9OqtII0WqG2nKeAeiH3K&index=41",
           "type": "video",
           "kind": "example",
@@ -2082,6 +2237,7 @@
         {
           "id": "flight-endurance-15",
           "title": "Full Plane Example - Onshape Sketch",
+          "sourceTitle": "https://cad.onshape.com/documents/c7659e0733a5a82e1900b192/w/b280aea021bd0ac28d0502bc/e/fd9f82751dc3246b0c5670ff",
           "url": "https://cad.onshape.com/documents/c7659e0733a5a82e1900b192/w/b280aea021bd0ac28d0502bc/e/fd9f82751dc3246b0c5670ff",
           "type": "website",
           "kind": "example",
@@ -2102,7 +2258,8 @@
       "examples": [
         {
           "id": "forensic-science-01",
-          "title": "Unknown First Place Crime Scene Analysis (Pinecrest)",
+          "title": "Forensics HS 1st Place Analysis",
+          "sourceTitle": "Unknown First Place Crime Scene Analysis (Pinecrest)",
           "url": "https://drive.google.com/file/d/140Y_H-aUPh326TsQcm3XAoowZKqoAh0X/view",
           "type": "document",
           "kind": "example",
@@ -2111,7 +2268,8 @@
         },
         {
           "id": "forensic-science-02",
-          "title": "The Write-Up for the analysis above (Pine Crest)",
+          "title": "Forensics HS 2nd Place Analysis",
+          "sourceTitle": "The Write-Up for the analysis above (Pine Crest)",
           "url": "https://drive.google.com/file/d/1BrfXsuldErZWzAYef1MHrArjmQq3hEsp/view",
           "type": "document",
           "kind": "example",
@@ -2120,7 +2278,8 @@
         },
         {
           "id": "forensic-science-03",
-          "title": "1.Quizlet Flash Cards Test Prep",
+          "title": "Forensic Science Quizlet Flashcards (Set 1)",
+          "sourceTitle": "1.Quizlet Flash Cards Test Prep",
           "url": "https://quizlet.com/269752821/all-forensics-tsa-flash-cards/",
           "type": "website",
           "kind": "resource",
@@ -2132,7 +2291,8 @@
         },
         {
           "id": "forensic-science-04",
-          "title": "2.Quizlet Flash Cards Test Prep",
+          "title": "Forensic Science Quizlet Flashcards (Set 2)",
+          "sourceTitle": "2.Quizlet Flash Cards Test Prep",
           "url": "https://quizlet.com/475064211/forensic-technology-tsa-quiz-flash-cards/",
           "type": "website",
           "kind": "resource",
@@ -2144,7 +2304,8 @@
         },
         {
           "id": "forensic-science-05",
-          "title": "Cram Flash Cards Test Prep",
+          "title": "Forensic Science Flashcards (Cram)",
+          "sourceTitle": "Cram Flash Cards Test Prep",
           "url": "https://www.cram.com/flashcards/forensic-science-tsa-10797645",
           "type": "website",
           "kind": "resource",
@@ -2156,7 +2317,8 @@
         },
         {
           "id": "forensic-science-06",
-          "title": "WATSA 2021 Second Place",
+          "title": "Forensics HS 2nd Place Analysis",
+          "sourceTitle": "WATSA 2021 Second Place",
           "url": "https://drive.google.com/file/d/1BrfXsuldErZWzAYef1MHrArjmQq3hEsp/view",
           "type": "document",
           "kind": "example",
@@ -2165,7 +2327,8 @@
         },
         {
           "id": "forensic-science-07",
-          "title": "WATSA 2021 First Place Write-Up",
+          "title": "Forensics HS 1st Place Analysis",
+          "sourceTitle": "WATSA 2021 First Place Write-Up",
           "url": "https://drive.google.com/file/d/140Y_H-aUPh326TsQcm3XAoowZKqoAh0X/view",
           "type": "document",
           "kind": "example",
@@ -2186,7 +2349,8 @@
         },
         {
           "id": "forensic-science-09",
-          "title": "TSA Forensic Science Study Guide",
+          "title": "TSA Forensic Science 2025 Verified Study Guide Graded a",
+          "sourceTitle": "TSA Forensic Science Study Guide",
           "url": "https://www.docsity.com/en/docs/tsa-forensic-science-2025-verified-study-guide-graded-a/13346329/",
           "type": "website",
           "kind": "resource",
@@ -2198,7 +2362,8 @@
         },
         {
           "id": "forensic-science-10",
-          "title": "More Up-to-Date Study Guide",
+          "title": "TSA Forensic Technology Test 2023–2024",
+          "sourceTitle": "More Up-to-Date Study Guide",
           "url": "https://www.studypool.com/documents/32997895/tsa-forensic-technology-test-2023-2024",
           "type": "website",
           "kind": "resource",
@@ -2221,7 +2386,8 @@
       "examples": [
         {
           "id": "future-technology-teacher-01",
-          "title": "Scroll All the way down for presentation and slides examples.",
+          "title": "Future Technology Teacher examples (Bulb collection)",
+          "sourceTitle": "Scroll All the way down for presentation and slides examples.",
           "url": "https://www.bulbapp.com/u/technology-student-association-tsa~24",
           "type": "document",
           "kind": "resource",
@@ -2242,7 +2408,8 @@
         },
         {
           "id": "future-technology-teacher-03",
-          "title": "WATSA 2025 First Place",
+          "title": "WATSA 2025 First Place Portfolio",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1ulGmcLtzaTVuhRITQGzSwSirw7-WTauR/view",
           "type": "document",
           "kind": "example",
@@ -2251,7 +2418,8 @@
         },
         {
           "id": "future-technology-teacher-04",
-          "title": "NJTSA 2014 Submission",
+          "title": "TSA Future Technology Teacher",
+          "sourceTitle": "NJTSA 2014 Submission",
           "url": "https://prezi.com/scyqqod8kv45/tsa-future-technology-teacher/",
           "type": "document",
           "kind": "example",
@@ -2260,7 +2428,8 @@
         },
         {
           "id": "future-technology-teacher-05",
-          "title": "TXTSA 2024 Regionals Submission",
+          "title": "FUTURE TECHNOLOGY TEACHER (TSA COMPETITION 2024)",
+          "sourceTitle": "TXTSA 2024 Regionals Submission",
           "url": "https://www.youtube.com/watch?v=GXDvyHfq3Uw&t=5s",
           "type": "video",
           "kind": "example",
@@ -2269,7 +2438,8 @@
         },
         {
           "id": "future-technology-teacher-06",
-          "title": "DETSA 2024 Submission",
+          "title": "Future Technology Teacher (TSA Presentation 2024)",
+          "sourceTitle": "DETSA 2024 Submission",
           "url": "https://youtu.be/aXhI3N4r_mA?si=3Puh0o2jddxyKLDw",
           "type": "video",
           "kind": "example",
@@ -2278,7 +2448,8 @@
         },
         {
           "id": "future-technology-teacher-07",
-          "title": "Unknown Semifinal 2022",
+          "title": "(TSA Semifinal Submission) Future Technology Teacher - Microsoft OneNote",
+          "sourceTitle": "Unknown Semifinal 2022",
           "url": "https://www.youtube.com/watch?v=l913UPZukdk",
           "type": "video",
           "kind": "example",
@@ -2298,7 +2469,8 @@
       "examples": [
         {
           "id": "geospatial-technology-01",
-          "title": "Nationals 2023 Eighth Place",
+          "title": "National Conference | 2023 | 8th Place | Odelia Kneiser, Joseph Blair | Tennessee/Oak Ridge High School TSA",
+          "sourceTitle": "Nationals 2023 Eighth Place",
           "url": "https://drive.google.com/drive/folders/1QTbVKJF5Lw28nC4m-R7ByldyC0WfpiAZ",
           "type": "document",
           "kind": "example",
@@ -2307,7 +2479,8 @@
         },
         {
           "id": "geospatial-technology-02",
-          "title": "WATSA 2025 First Place",
+          "title": "Geospatial Technology 2025 Portfolio",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1qPNmVuqYXGq4Soet4aLFzPf_g5_913WU/view",
           "type": "document",
           "kind": "example",
@@ -2316,7 +2489,8 @@
         },
         {
           "id": "geospatial-technology-03",
-          "title": "2025 NCTSA Submission Portfolio",
+          "title": "Geospatial Research Dr. Yuter",
+          "sourceTitle": "2025 NCTSA Submission Portfolio",
           "url": "https://docs.google.com/document/d/1nbHvIdYZRKzl0vNAg_6W1c2bRjJuT5lw11V28j8ncuw/edit?usp=sharing",
           "type": "document",
           "kind": "example",
@@ -2336,7 +2510,8 @@
       "examples": [
         {
           "id": "manufacturing-prototype-01",
-          "title": "Informational Video",
+          "title": "TSA HS Manufacturing Prototype | TedTalk",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=HbZyPLYzsk0",
           "type": "video",
           "kind": "resource",
@@ -2348,7 +2523,8 @@
         },
         {
           "id": "manufacturing-prototype-02",
-          "title": "Nationals 2025 Third Place Portfolio",
+          "title": "Manufacturing Prototype Nats 25",
+          "sourceTitle": "Nationals 2025 Third Place Portfolio",
           "url": "https://docs.google.com/document/d/169205F86EYj0l8qH3lM7mHaGUjEd2yanW48_-RCPK-0/edit?usp=sharing",
           "type": "document",
           "kind": "example",
@@ -2358,6 +2534,7 @@
         {
           "id": "manufacturing-prototype-03",
           "title": "Onshape CAD Model",
+          "sourceTitle": "https://cad.onshape.com/documents/c6980a2f01c2040af02bd7c0/w/b063592827fd2b13fbf2af66/e/e3698f4eb76ba5e454bf0259",
           "url": "https://cad.onshape.com/documents/c6980a2f01c2040af02bd7c0/w/b063592827fd2b13fbf2af66/e/e3698f4eb76ba5e454bf0259",
           "type": "website",
           "kind": "example",
@@ -2367,7 +2544,8 @@
         },
         {
           "id": "manufacturing-prototype-04",
-          "title": "Unknown Submission (FLTSA 2025?)",
+          "title": "Technology Student Association: Manufacturing Prototype",
+          "sourceTitle": "Unknown Submission (FLTSA 2025?)",
           "url": "https://www.bulbapp.com/u/technology-student-association-manufacturing-prototype",
           "type": "document",
           "kind": "example",
@@ -2376,7 +2554,8 @@
         },
         {
           "id": "manufacturing-prototype-05",
-          "title": "Unknown 2023 Submission",
+          "title": "TSA 2007-2 Manufacturing Prototype",
+          "sourceTitle": "Unknown 2023 Submission",
           "url": "https://www.youtube.com/watch?v=r6dayhfLrjs",
           "type": "video",
           "kind": "example",
@@ -2385,7 +2564,8 @@
         },
         {
           "id": "manufacturing-prototype-06",
-          "title": "Cringey Ahh TXTSA Submission",
+          "title": "Manufacturing Prototype SD 480p",
+          "sourceTitle": "Cringey Ahh TXTSA Submission",
           "url": "https://www.youtube.com/watch?v=W3a73Wh6VFg",
           "type": "video",
           "kind": "example",
@@ -2405,7 +2585,8 @@
       "examples": [
         {
           "id": "music-production-01",
-          "title": "GATSA 2023 Third Place",
+          "title": "Georgia State Conference | 2023 | 3rd Place | Avaneesh Mohpatra | West Forsyth High School TSA",
+          "sourceTitle": "GATSA 2023 Third Place",
           "url": "https://drive.google.com/drive/folders/1vy09Lzs7X_2wCpqYH84hpXBYUGZyV3qi",
           "type": "document",
           "kind": "example",
@@ -2414,7 +2595,8 @@
         },
         {
           "id": "music-production-02",
-          "title": "WATSA 2025 First Place",
+          "title": "WATSA 2025 First Place Portfolio",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1QSzCgR9z6RJMmVuABZXQW3SeVRA1MLPm/view",
           "type": "document",
           "kind": "example",
@@ -2423,16 +2605,19 @@
         },
         {
           "id": "music-production-03",
-          "title": "Music for Above",
+          "title": "TSA Blacksmith Song 2025 - Team #22537-2",
+          "sourceTitle": "Music for Above",
           "url": "https://foilsick.com/TSA%20BLACKSMITH%20SONG%202025%20TEAM%20%2322537-2.mp3",
           "type": "audio",
           "kind": "example",
+          "note": "Host domain is parked/expired (audio link appears dead)",
           "event": "Music Production",
           "tsaCategory": "COMMUNICATIONS"
         },
         {
           "id": "music-production-04",
-          "title": "Nationals 2024 Third Place",
+          "title": "(3rd place at 2024 Nationals) TSA Music Production 2024",
+          "sourceTitle": "Nationals 2024 Third Place",
           "url": "https://docs.google.com/document/d/12n2kRecFPprfOoMeoVZ354GgIcHj_Y7Jr2ldsiqFNbA/edit?tab=t.0",
           "type": "document",
           "kind": "example",
@@ -2441,7 +2626,8 @@
         },
         {
           "id": "music-production-05",
-          "title": "Music For Above",
+          "title": "TSA Music Production - 3rd place at 2024 TSA Nationals - #2566-1 Evolving Into Excellence",
+          "sourceTitle": "Music For Above",
           "url": "https://www.youtube.com/watch?v=nThax-M9Ito",
           "type": "video",
           "kind": "example",
@@ -2450,7 +2636,8 @@
         },
         {
           "id": "music-production-06",
-          "title": "2022 Submission",
+          "title": "TSA Music Production 2022 - \"Nova Lux\"",
+          "sourceTitle": "2022 Submission",
           "url": "https://www.youtube.com/watch?v=8pcIkdIm0AE",
           "type": "video",
           "kind": "example",
@@ -2459,7 +2646,8 @@
         },
         {
           "id": "music-production-07",
-          "title": "2023 Submission",
+          "title": "\"STARLIGHT\" - 2023 TSA Music Production",
+          "sourceTitle": "2023 Submission",
           "url": "https://www.youtube.com/watch?v=ZJCQcxxkOpE",
           "type": "video",
           "kind": "example",
@@ -2468,7 +2656,8 @@
         },
         {
           "id": "music-production-08",
-          "title": "Nationals 2025 Submission",
+          "title": "TSA Music Production 2025 Nationals Submission - \"Ballad of Steel\"",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://youtu.be/1uVfGSw3hjw?si=wFjwQTISlJf1IEiM",
           "type": "video",
           "kind": "example",
@@ -2477,7 +2666,8 @@
         },
         {
           "id": "music-production-09",
-          "title": "Nationals 2015 First Place",
+          "title": "TSA Music Production- 1st Place Nationals 2015",
+          "sourceTitle": "Nationals 2015 First Place",
           "url": "https://www.youtube.com/watch?v=PPMDsEJXwBs",
           "type": "video",
           "kind": "example",
@@ -2486,7 +2676,8 @@
         },
         {
           "id": "music-production-10",
-          "title": "TXTSA 2022 First Place",
+          "title": "TSA Music Production 2022 TX State 1st Place",
+          "sourceTitle": "TXTSA 2022 First Place",
           "url": "https://www.youtube.com/watch?v=DdhmVbu1uKg",
           "type": "video",
           "kind": "example",
@@ -2499,12 +2690,14 @@
           "url": "https://www.youtube.com/watch?v=DdhmVbu1uKg",
           "type": "video",
           "kind": "example",
+          "note": "Source PDF labels this Nationals 2021 First Place, but the link is the TXTSA 2022 First Place video (same URL as the entry above).",
           "event": "Music Production",
           "tsaCategory": "COMMUNICATIONS"
         },
         {
           "id": "music-production-12",
-          "title": "WATSA 2019 Second Place",
+          "title": "\"Silver Lining\" Washington TSA 2nd place Music Production Entry",
+          "sourceTitle": "WATSA 2019 Second Place",
           "url": "https://youtu.be/u020HzgBJv4?si=H1IEULBGhqeBnX-D",
           "type": "video",
           "kind": "example",
@@ -2513,7 +2706,8 @@
         },
         {
           "id": "music-production-13",
-          "title": "TTSA 2024 First Place",
+          "title": "Evolution of Excellence: Tennessee TSA First Place Music Production - Evolution of Excellence",
+          "sourceTitle": "TTSA 2024 First Place",
           "url": "https://youtu.be/B0hzduNBjTM?si=10qRrY4EGtc6mDU_",
           "type": "video",
           "kind": "example",
@@ -2522,7 +2716,8 @@
         },
         {
           "id": "music-production-14",
-          "title": "Nationals 2019 First Place",
+          "title": "TSA 2019 Nationals 1st Place!!!! TSA's Fantastic!!",
+          "sourceTitle": "Nationals 2019 First Place",
           "url": "https://www.youtube.com/watch?v=ty9JrpSK0g8&list=PLZ55HMITIuUyh9OqtII0WqG2nKeAeiH3K&index=58",
           "type": "video",
           "kind": "example",
@@ -2542,7 +2737,8 @@
       "examples": [
         {
           "id": "on-demand-video-01",
-          "title": "Nationals 2025 Submission",
+          "title": "\"Locked Out\" - National TSA On Demand Video 2025",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://www.youtube.com/watch?v=rdOjT6PWoD0",
           "type": "video",
           "kind": "example",
@@ -2551,7 +2747,8 @@
         },
         {
           "id": "on-demand-video-02",
-          "title": "Nationals 2023 Second Place",
+          "title": "2023 National TSA On Demand Video (2nd Place!)",
+          "sourceTitle": "Nationals 2023 Second Place",
           "url": "https://youtu.be/lK2Ws1JXoR0?si=EdvaViOqoEe1lwoR",
           "type": "video",
           "kind": "example",
@@ -2560,7 +2757,8 @@
         },
         {
           "id": "on-demand-video-03",
-          "title": "Nationals 2025 Third Place",
+          "title": "The Empty Chair | 3rd Place!!! 2025 National On Demand Video Submission",
+          "sourceTitle": "Nationals 2025 Third Place",
           "url": "https://youtu.be/n2M_syaxLyo?si=mXTTo2Al9R0ZJkf0",
           "type": "video",
           "kind": "example",
@@ -2569,7 +2767,8 @@
         },
         {
           "id": "on-demand-video-04",
-          "title": "Nationals 2025 First Place",
+          "title": "This Life is Legendary - 1st Place - TSA On Demand Nationals 2025",
+          "sourceTitle": "Nationals 2025 First Place",
           "url": "https://youtu.be/4NX20Qbzdg8?si=nxC85e0wUjtfzaMU",
           "type": "video",
           "kind": "example",
@@ -2578,7 +2777,8 @@
         },
         {
           "id": "on-demand-video-05",
-          "title": "Nationals 2025 Top Ten",
+          "title": "TSA Nationals On Demand 2025 - Top 10",
+          "sourceTitle": "Nationals 2025 Top Ten",
           "url": "https://www.youtube.com/watch?v=zgp3CjA8h9c",
           "type": "video",
           "kind": "example",
@@ -2587,7 +2787,8 @@
         },
         {
           "id": "on-demand-video-06",
-          "title": "Nationals 2025 Top Ten",
+          "title": "TSA Nationals 2025 On-Demand Video - \"The Flight of Thought\" (TOP 10 @ NATIONALS)",
+          "sourceTitle": "Nationals 2025 Top Ten",
           "url": "https://youtu.be/93d0Kk_pNqk?si=S0-Ftwvg9G1yqV_h",
           "type": "video",
           "kind": "example",
@@ -2596,7 +2797,8 @@
         },
         {
           "id": "on-demand-video-07",
-          "title": "Nationals 2023 First Place",
+          "title": "Sweet Love - 1st Place TSA Nationals 2023",
+          "sourceTitle": "Nationals 2023 First Place",
           "url": "https://youtu.be/r7IwekqVM-c?si=T5yCl6_NsuaWLno7",
           "type": "video",
           "kind": "example",
@@ -2605,7 +2807,8 @@
         },
         {
           "id": "on-demand-video-08",
-          "title": "KTSA 2025 First Place",
+          "title": "TSA On Demand Video - First Place Kansas Competition 2025",
+          "sourceTitle": "KTSA 2025 First Place",
           "url": "https://youtu.be/TUNEXk_QygQ?si=pUObguvTJGMRRSo3",
           "type": "video",
           "kind": "example",
@@ -2614,7 +2817,8 @@
         },
         {
           "id": "on-demand-video-09",
-          "title": "Nationals 2022 First Place",
+          "title": "TSA Nationals On Demand Video 2022 Winner - Olathe Northwest High School",
+          "sourceTitle": "Nationals 2022 First Place",
           "url": "https://youtu.be/Y13nWoNe9uc?si=CWxbxwg4MH1UAHrI",
           "type": "video",
           "kind": "example",
@@ -2623,7 +2827,8 @@
         },
         {
           "id": "on-demand-video-10",
-          "title": "GATSA 2025 Sixth Place",
+          "title": "DCHS - GaTSA On Demand Video 2025 (6th Place)",
+          "sourceTitle": "GATSA 2025 Sixth Place",
           "url": "https://www.youtube.com/watch?v=taGq5m6JKYc&list=PLcGmPPKshCWgNJ69-4GK9V5ujJZayiGcQ",
           "type": "video",
           "kind": "example",
@@ -2632,7 +2837,8 @@
         },
         {
           "id": "on-demand-video-11",
-          "title": "GATSA 2023 Third Place",
+          "title": "DCHS GaTSA On Demand Video 2023 - 3rd Place",
+          "sourceTitle": "GATSA 2023 Third Place",
           "url": "https://www.youtube.com/watch?v=KUA0NEjOT70&list=PLcGmPPKshCWgNJ69-4GK9V5ujJZayiGcQ&index=7",
           "type": "video",
           "kind": "example",
@@ -2641,7 +2847,8 @@
         },
         {
           "id": "on-demand-video-12",
-          "title": "Nationals 2022 Submission",
+          "title": "All Are Included at the 2023 National TSA Conference | 3727 On Demand Video",
+          "sourceTitle": "Nationals 2022 Submission",
           "url": "https://www.youtube.com/watch?v=TAJeYUSYJQA",
           "type": "video",
           "kind": "example",
@@ -2650,7 +2857,8 @@
         },
         {
           "id": "on-demand-video-13",
-          "title": "Nationals 2018 Second Place (4.3k views)",
+          "title": "National TSA 2018 On Demand Video - 2nd Place",
+          "sourceTitle": "Nationals 2018 Second Place (4.3k views)",
           "url": "https://www.youtube.com/watch?v=aboBnYRAN-s&list=PLZ55HMITIuUyh9OqtII0WqG2nKeAeiH3K&index=5",
           "type": "video",
           "kind": "example",
@@ -2659,7 +2867,8 @@
         },
         {
           "id": "on-demand-video-14",
-          "title": "TSACE 2023 Folder",
+          "title": "On Demand Video [HS] 2023",
+          "sourceTitle": "TSACE 2023 Folder",
           "url": "https://drive.google.com/drive/folders/1uubAomTpgowMooL4U4SAjrbj3Aw6ymHX",
           "type": "document",
           "kind": "example",
@@ -2679,7 +2888,8 @@
       "examples": [
         {
           "id": "photographic-technology-01",
-          "title": "Nationals 2023 First Place",
+          "title": "National Conference | 2023 | 2nd Place | Ben Soyka | Kansas/Leavenworth High School TSA",
+          "sourceTitle": "Nationals 2023 First Place",
           "url": "https://drive.google.com/drive/folders/142FBXlWqshuVs7yFJjTzsFq9U7oMB8Il",
           "type": "document",
           "kind": "example",
@@ -2689,6 +2899,7 @@
         {
           "id": "photographic-technology-02",
           "title": "Nationals 2023 First Place (Drive File)",
+          "sourceTitle": "https://drive.google.com/file/d/10QI8Ro2mw1MJUg6ffFbgs8qti7gSuyMJ/view",
           "url": "https://drive.google.com/file/d/10QI8Ro2mw1MJUg6ffFbgs8qti7gSuyMJ/view",
           "type": "document",
           "kind": "example",
@@ -2697,7 +2908,8 @@
         },
         {
           "id": "photographic-technology-03",
-          "title": "Unknown 2018",
+          "title": "TSA Photographic Technology",
+          "sourceTitle": "Unknown 2018",
           "url": "https://prezi.com/p/9tzglzuuuipg/tsa-photographic-technology/",
           "type": "document",
           "kind": "example",
@@ -2706,7 +2918,8 @@
         },
         {
           "id": "photographic-technology-04",
-          "title": "Nationals 2023 First Place (tsace)",
+          "title": "Kansas State Conference | 2023 | 2nd Place | Ben Soyka | Leavenworth High School TSA",
+          "sourceTitle": "Nationals 2023 First Place (tsace)",
           "url": "https://drive.google.com/drive/folders/1UgJSUPj4T-fnl0qVfzZB7jagdxsuK82m",
           "type": "document",
           "kind": "example",
@@ -2715,7 +2928,8 @@
         },
         {
           "id": "photographic-technology-05",
-          "title": "Submissions from 2013-2015",
+          "title": "TSA Photographic Technology",
+          "sourceTitle": "Submissions from 2013-2015",
           "url": "https://michellehannahphoto.weebly.com/tsa-photographic-technology.html",
           "type": "website",
           "kind": "example",
@@ -2733,7 +2947,8 @@
         },
         {
           "id": "photographic-technology-07",
-          "title": "Nationals Unknown First Place All Pictures",
+          "title": "TSA Competition | portfolio",
+          "sourceTitle": "Nationals Unknown First Place All Pictures",
           "url": "https://bscott01.wixsite.com/portfolio/tsa-competition",
           "type": "website",
           "kind": "example",
@@ -2742,7 +2957,8 @@
         },
         {
           "id": "photographic-technology-08",
-          "title": "TXTSA 2023 Semifinals Interview",
+          "title": "2002021 Photographic Tech",
+          "sourceTitle": "TXTSA 2023 Semifinals Interview",
           "url": "https://www.youtube.com/watch?v=TvegPEPI_KU",
           "type": "video",
           "kind": "example",
@@ -2751,7 +2967,8 @@
         },
         {
           "id": "photographic-technology-09",
-          "title": "Unknown 2018",
+          "title": "TSA Photographic Technology",
+          "sourceTitle": "Unknown 2018",
           "url": "https://prezi.com/5odwjimp2qcc/tsa-photographic-technology/",
           "type": "document",
           "kind": "example",
@@ -2771,7 +2988,8 @@
       "examples": [
         {
           "id": "prepared-presentation-01",
-          "title": "Nationals 2024 Submission",
+          "title": "TSA Prepared presentation: Evolution of Excellence",
+          "sourceTitle": "Nationals 2024 Submission",
           "url": "https://prezi.com/p/d2lypus3q6uf/tsa-prepared-presentation-evolution-of-excellence/",
           "type": "document",
           "kind": "example",
@@ -2780,7 +2998,8 @@
         },
         {
           "id": "prepared-presentation-02",
-          "title": "TXTSA 2012 Submission",
+          "title": "TSA Prepared Presentation",
+          "sourceTitle": "TXTSA 2012 Submission",
           "url": "https://prezi.com/_rbumhm_xg6_/tsa-prepared-presentation/",
           "type": "document",
           "kind": "example",
@@ -2789,7 +3008,8 @@
         },
         {
           "id": "prepared-presentation-03",
-          "title": "Unknown 2025 Submission",
+          "title": "Prepared Presentation TSA 2025- 985585",
+          "sourceTitle": "Unknown 2025 Submission",
           "url": "https://www.youtube.com/watch?v=t8zVOsMLR28&t=16s",
           "type": "video",
           "kind": "example",
@@ -2798,7 +3018,8 @@
         },
         {
           "id": "prepared-presentation-04",
-          "title": "2021 Nationals Submission",
+          "title": "National TSA Conference Prepared Presentation- Student 633057",
+          "sourceTitle": "2021 Nationals Submission",
           "url": "https://www.youtube.com/watch?v=s8LEjACIs1w",
           "type": "video",
           "kind": "example",
@@ -2807,7 +3028,8 @@
         },
         {
           "id": "prepared-presentation-05",
-          "title": "Informational Video",
+          "title": "HS Prepared Presentation - Allison",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=JbM0_ipzGGM",
           "type": "video",
           "kind": "resource",
@@ -2819,7 +3041,8 @@
         },
         {
           "id": "prepared-presentation-06",
-          "title": "Unknown 2023",
+          "title": "TSA Prepared Presentation",
+          "sourceTitle": "Unknown 2023",
           "url": "https://www.youtube.com/watch?v=itRqNw9uePQ",
           "type": "video",
           "kind": "example",
@@ -2828,7 +3051,8 @@
         },
         {
           "id": "prepared-presentation-07",
-          "title": "Unknown 2023",
+          "title": "Prepared presentation TSA 2023 (Anaya Ellis)",
+          "sourceTitle": "Unknown 2023",
           "url": "https://www.youtube.com/watch?v=pCOgAbaev7Q",
           "type": "video",
           "kind": "example",
@@ -2837,7 +3061,8 @@
         },
         {
           "id": "prepared-presentation-08",
-          "title": "Speech Workshop for Prepared Presentation",
+          "title": "Prepared Speech + Prepared Presentation Workshop | Fall Rally 2020",
+          "sourceTitle": "Speech Workshop for Prepared Presentation",
           "url": "https://www.youtube.com/watch?v=0bbbtd3RpJs",
           "type": "video",
           "kind": "resource",
@@ -2849,7 +3074,8 @@
         },
         {
           "id": "prepared-presentation-09",
-          "title": "Unknown 2023 (Pinecrest)",
+          "title": "tsa prepared presentation 2023",
+          "sourceTitle": "Unknown 2023 (Pinecrest)",
           "url": "https://pctsa.weebly.com/uploads/1/1/8/0/118032340/tsa_-_prepared_presentation_2023.pdf",
           "type": "pdf",
           "kind": "example",
@@ -2869,7 +3095,8 @@
       "examples": [
         {
           "id": "promotional-design-01",
-          "title": "Nationals 2023 Semifinalist (WATSA)",
+          "title": "Washington State Conference | 2023 | 3rd Place | Kai Witwer | Shorecrest High School TSA",
+          "sourceTitle": "Nationals 2023 Semifinalist (WATSA)",
           "url": "https://drive.google.com/drive/folders/1DD24rIKoQkGRnIYw8q4k30Q8U8b60Ojn",
           "type": "document",
           "kind": "example",
@@ -2878,7 +3105,8 @@
         },
         {
           "id": "promotional-design-02",
-          "title": "WATSA 2025 First Place",
+          "title": "Promotional Design Portfolio",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1AHo3IHqD-b8RF5TuURhKhm49II6D3jzD/view",
           "type": "document",
           "kind": "example",
@@ -2887,7 +3115,8 @@
         },
         {
           "id": "promotional-design-03",
-          "title": "Nationals 2019 Fourth Place",
+          "title": "TSA Promotional Design 2019",
+          "sourceTitle": "Nationals 2019 Fourth Place",
           "url": "https://www.behance.net/gallery/82789975/TSA-Promotional-Design-2019?locale=en_US",
           "type": "website",
           "kind": "example",
@@ -2905,7 +3134,8 @@
         },
         {
           "id": "promotional-design-05",
-          "title": "Unknown 2014 Submission",
+          "title": "2014 TSA Promotional Graphic",
+          "sourceTitle": "Unknown 2014 Submission",
           "url": "https://www.coroflot.com/kcon/2014-TSA-Promotional-Graphic",
           "type": "website",
           "kind": "example",
@@ -2935,7 +3165,8 @@
       "examples": [
         {
           "id": "senior-solar-sprint-01",
-          "title": "Nationals Top 16 Run",
+          "title": "Congratulations to our Senior Solar Sprint Team of Ace, Ava, Ben and Drake for making Top 16 in the Nation! With over 80 other teams, this is a huge…",
+          "sourceTitle": "Nationals Top 16 Run",
           "url": "https://www.facebook.com/100083225625560/videos/solar-sprint/460535710025053/",
           "type": "video",
           "kind": "example",
@@ -2956,7 +3187,8 @@
         },
         {
           "id": "senior-solar-sprint-03",
-          "title": "KSTSA 2024 First Place",
+          "title": "Kansas State Conference | 2024 | 1st Place | Alan Morey, Blake Kite, Zane Keefover, Andrew Schmidling | Basehor-Linwood High School TSA",
+          "sourceTitle": "KSTSA 2024 First Place",
           "url": "https://drive.google.com/drive/folders/1fUbjpYPYfLkk8De4XcJbjqCCMQixaOOT",
           "type": "document",
           "kind": "example",
@@ -2976,7 +3208,8 @@
       "examples": [
         {
           "id": "software-development-01",
-          "title": "WATSA 2021 First Place",
+          "title": "HS Software Dev 1st Place",
+          "sourceTitle": "WATSA 2021 First Place",
           "url": "https://drive.google.com/file/d/1pUytOVAVeelYmFPbAk7MuM4-Q5j4Khn-/view",
           "type": "document",
           "kind": "example",
@@ -2985,16 +3218,19 @@
         },
         {
           "id": "software-development-02",
-          "title": "WATSA 2021 First Place",
+          "title": "HS Software Dev 2nd Place",
+          "sourceTitle": "WATSA 2021 First Place",
           "url": "https://drive.google.com/file/d/1EYlExDAsHmnG5nYhbGoQOZ9c8VT3hy8o/view",
           "type": "document",
           "kind": "example",
+          "note": "Source PDF labels this WATSA 2021 First Place, but the uploaded file is titled \"HS Software Dev 2nd Place\".",
           "event": "Software Development",
           "tsaCategory": "COMPUTER SCIENCE"
         },
         {
           "id": "software-development-03",
-          "title": "2016 FLTSA Submission",
+          "title": "GitHub - mrfrankism/TSASoftwareDevelopment: TSA Software Development Team Repo",
+          "sourceTitle": "2016 FLTSA Submission",
           "url": "https://github.com/mrfrankism/TSASoftwareDevelopment",
           "type": "website",
           "kind": "example",
@@ -3003,7 +3239,8 @@
         },
         {
           "id": "software-development-04",
-          "title": "Unknown 2022 Submission",
+          "title": "CrowdIt App Demonstration – TSA Software Dev",
+          "sourceTitle": "Unknown 2022 Submission",
           "url": "https://www.youtube.com/watch?v=MOuEdeFXk_w",
           "type": "video",
           "kind": "example",
@@ -3012,7 +3249,8 @@
         },
         {
           "id": "software-development-05",
-          "title": "Nationals 2021 First Place",
+          "title": "TSA Nationals 2021 Software Development Melanoma App Detector - T1878-1",
+          "sourceTitle": "Nationals 2021 First Place",
           "url": "https://www.youtube.com/watch?v=srHOsZTCI5Y",
           "type": "video",
           "kind": "example",
@@ -3030,7 +3268,8 @@
         },
         {
           "id": "software-development-07",
-          "title": "Unknown 2021 Submission",
+          "title": "TSA Software Development ID# 2073005 HD 1080p",
+          "sourceTitle": "Unknown 2021 Submission",
           "url": "https://www.youtube.com/watch?v=6XOEfl3fXU4",
           "type": "video",
           "kind": "example",
@@ -3048,7 +3287,8 @@
         },
         {
           "id": "software-development-09",
-          "title": "Nationals 2021 Submission",
+          "title": "TSA National Conference Software Development Learning Menu",
+          "sourceTitle": "Nationals 2021 Submission",
           "url": "https://youtu.be/2jiGsc7BIao?si=kHyQT__b0mca_XGr",
           "type": "video",
           "kind": "example",
@@ -3057,7 +3297,8 @@
         },
         {
           "id": "software-development-10",
-          "title": "PATSA 2025 Submission",
+          "title": "TSA Software Development Demo",
+          "sourceTitle": "PATSA 2025 Submission",
           "url": "https://www.youtube.com/watch?v=c8prpTXwcqg",
           "type": "video",
           "kind": "example",
@@ -3098,7 +3339,8 @@
         },
         {
           "id": "stem-mass-media-02",
-          "title": "WATSA 2025 First Place",
+          "title": "TSA STEM Mass Media - STMHS~22840-2",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://www.youtube.com/watch?v=JDzWwm1ZfFQ",
           "type": "video",
           "kind": "example",
@@ -3107,7 +3349,8 @@
         },
         {
           "id": "stem-mass-media-03",
-          "title": "Nationals 2025 First Place",
+          "title": "HS STEM Mass Media 2025 National Finalist",
+          "sourceTitle": "Nationals 2025 First Place",
           "url": "https://drive.google.com/file/d/1JdW0S-_Qyqj_Na8bJeTNobUvNyi03I2Y/view",
           "type": "document",
           "kind": "example",
@@ -3116,7 +3359,8 @@
         },
         {
           "id": "stem-mass-media-04",
-          "title": "Nationals 2025 Second Place",
+          "title": "Nationals TSA HS - STEM Mass Media",
+          "sourceTitle": "Nationals 2025 Second Place",
           "url": "https://youtu.be/Ca6Adx4nmgI?si=SIS-wJwOAvf5mcdc",
           "type": "video",
           "kind": "example",
@@ -3125,7 +3369,8 @@
         },
         {
           "id": "stem-mass-media-05",
-          "title": "Nationals 2025 Submission",
+          "title": "TSA STEM Mass Media - BCI News Broadcast - Aahad Ali, Theodore Chen, Sutej Mandadi",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://youtu.be/6cHsF4rDzN4?si=Zy5FE-qz8KXTeG4q",
           "type": "video",
           "kind": "example",
@@ -3134,7 +3379,8 @@
         },
         {
           "id": "stem-mass-media-06",
-          "title": "GATSA 2025 Second Place",
+          "title": "DCHS - GaTSA STEM Mass Media 2025 (5th Place)",
+          "sourceTitle": "GATSA 2025 Second Place",
           "url": "https://www.youtube.com/watch?v=lXXWnaYLHC8&list=PLcGmPPKshCWgNJ69-4GK9V5ujJZayiGcQ&index=3",
           "type": "video",
           "kind": "example",
@@ -3143,7 +3389,8 @@
         },
         {
           "id": "stem-mass-media-07",
-          "title": "KYTSA 2025 Submission",
+          "title": "TSA 2025 STEM Mass Media",
+          "sourceTitle": "KYTSA 2025 Submission",
           "url": "https://youtu.be/-D5EXIp4t_w?si=5a3S5SyvtNWhVh1_",
           "type": "video",
           "kind": "example",
@@ -3152,7 +3399,8 @@
         },
         {
           "id": "stem-mass-media-08",
-          "title": "SCTSA 2025 Submission",
+          "title": "Brain Computer Interfaces | SC TSA STEM Mass Media 2025",
+          "sourceTitle": "SCTSA 2025 Submission",
           "url": "https://www.youtube.com/watch?v=rmt_dNQsvOE",
           "type": "video",
           "kind": "example",
@@ -3161,7 +3409,8 @@
         },
         {
           "id": "stem-mass-media-09",
-          "title": "Unknown 2025 States Submission",
+          "title": "2025 TSA STEM Mass Media",
+          "sourceTitle": "Unknown 2025 States Submission",
           "url": "https://www.youtube.com/watch?v=ps1E-QgaTcA",
           "type": "video",
           "kind": "example",
@@ -3181,7 +3430,8 @@
       "examples": [
         {
           "id": "structural-design-and-engineering-01",
-          "title": "Unknown 2020 Bridge Testing",
+          "title": "Unknown 2020 Bridge Testing (video 1)",
+          "sourceTitle": "Unknown 2020 Bridge Testing (but he edges it into 4 videos)",
           "url": "https://www.youtube.com/watch?v=N4WY_jDBvow",
           "type": "video",
           "kind": "example",
@@ -3191,7 +3441,8 @@
         },
         {
           "id": "structural-design-and-engineering-02",
-          "title": "The Actual Test for above",
+          "title": "The Actual Test for above (video 1)",
+          "sourceTitle": "The Actual Test for above",
           "url": "https://youtu.be/N4WY_jDBvow",
           "type": "video",
           "kind": "example",
@@ -3218,7 +3469,8 @@
         },
         {
           "id": "structural-design-and-engineering-05",
-          "title": "Nationals 2024 Finalist Portfolio",
+          "title": "2024 HS Structural National Finalist Portfolio",
+          "sourceTitle": "Nationals 2024 Finalist Portfolio",
           "url": "https://drive.google.com/file/d/11QnXeHmU-Mjojl4RbN9-q2CjRCcbhpFM/view",
           "type": "document",
           "kind": "example",
@@ -3227,7 +3479,8 @@
         },
         {
           "id": "structural-design-and-engineering-06",
-          "title": "Drawings for Above",
+          "title": "2024 HS Structural National Finalist Drawing",
+          "sourceTitle": "Drawings for Above",
           "url": "https://drive.google.com/file/d/1UyoFEOSlHJ9sv5G0wXqdokBNcO2qrbVu/view",
           "type": "document",
           "kind": "example",
@@ -3236,7 +3489,8 @@
         },
         {
           "id": "structural-design-and-engineering-07",
-          "title": "INTSA 2021 Test of all Submissions (Very Good Resource)",
+          "title": "Structural Design and Engineering - 2021 Recording",
+          "sourceTitle": "INTSA 2021 Test of all Submissions (Very Good Resource)",
           "url": "https://www.youtube.com/watch?v=sHY19jJMNwY",
           "type": "video",
           "kind": "example",
@@ -3256,7 +3510,8 @@
       "examples": [
         {
           "id": "system-control-technology-01",
-          "title": "Informational Video",
+          "title": "TSA Event Video - System Control Technology",
+          "sourceTitle": "Informational Video",
           "url": "https://www.youtube.com/watch?v=gh7f3P1lgD8",
           "type": "video",
           "kind": "resource",
@@ -3278,6 +3533,7 @@
         {
           "id": "system-control-technology-03",
           "title": "2025-26 System Control Problem Statement (Regionals/States)",
+          "sourceTitle": "Regionals or States (idk) problem statement for this year",
           "url": "https://static1.squarespace.com/static/5a62dafd2278e7c1f66f8e8e/t/677839c460a6fe698f2cdff3/1735932357237/HS+System+Control+Tech.pdf",
           "type": "pdf",
           "kind": "resource",
@@ -3290,7 +3546,8 @@
         },
         {
           "id": "system-control-technology-04",
-          "title": "NCTSA 2015 Submission",
+          "title": "Systems Control Technology - Haunted House",
+          "sourceTitle": "NCTSA 2015 Submission",
           "url": "https://www.youtube.com/watch?v=pC_PSqnj6ZI",
           "type": "video",
           "kind": "example",
@@ -3299,7 +3556,8 @@
         },
         {
           "id": "system-control-technology-05",
-          "title": "Nationals 2010 First Place",
+          "title": "First Place in Systems Control Technology at TSA Nationals 2010",
+          "sourceTitle": "Nationals 2010 First Place",
           "url": "https://www.youtube.com/watch?v=WI-JMgbNH_c",
           "type": "video",
           "kind": "example",
@@ -3308,7 +3566,8 @@
         },
         {
           "id": "system-control-technology-06",
-          "title": "MOTSA 2017 First Place",
+          "title": "TSA System Control Technology, MO State Champion Buil 2017",
+          "sourceTitle": "MOTSA 2017 First Place",
           "url": "https://www.youtube.com/watch?v=gPtLuwWOjU0",
           "type": "video",
           "kind": "example",
@@ -3317,7 +3576,8 @@
         },
         {
           "id": "system-control-technology-07",
-          "title": "Nationals 2008 First Place",
+          "title": "2008 Systems Control Technology National Champions",
+          "sourceTitle": "Nationals 2008 First Place",
           "url": "https://youtu.be/UB09fT5sC5w?si=FXc0A2nQASjruF0M",
           "type": "video",
           "kind": "example",
@@ -3348,6 +3608,7 @@
         {
           "id": "technology-problem-solving-01",
           "title": "Unknown Second Place (Pine Crest)",
+          "sourceTitle": "Unknown Second Place (pine crest)",
           "url": "https://drive.google.com/file/d/1LeG0pJW50yMx9Q4LLK1WIMD6Yi_tlMd0/view",
           "type": "document",
           "kind": "example",
@@ -3356,7 +3617,8 @@
         },
         {
           "id": "technology-problem-solving-02",
-          "title": "GATSA 2023 Submission",
+          "title": "TSA Problem Solving Event 2023",
+          "sourceTitle": "GATSA 2023 Submission",
           "url": "https://www.youtube.com/watch?v=Jz-ydooxDzE",
           "type": "video",
           "kind": "example",
@@ -3365,7 +3627,8 @@
         },
         {
           "id": "technology-problem-solving-03",
-          "title": "TXTSA 2023 Submission",
+          "title": "TSA 2023 Build Competition Team 2231-HS-X",
+          "sourceTitle": "TXTSA 2023 Submission",
           "url": "https://youtu.be/Vyn02BGpsN8?si=YmpgbkF-Y-OU5kOz",
           "type": "video",
           "kind": "example",
@@ -3374,7 +3637,8 @@
         },
         {
           "id": "technology-problem-solving-04",
-          "title": "WATSA 2021 Second Place",
+          "title": "HS Tech Problem Solving 2nd Place",
+          "sourceTitle": "WATSA 2021 Second Place",
           "url": "https://drive.google.com/file/d/1LeG0pJW50yMx9Q4LLK1WIMD6Yi_tlMd0/view",
           "type": "document",
           "kind": "example",
@@ -3383,7 +3647,8 @@
         },
         {
           "id": "technology-problem-solving-05",
-          "title": "KSTSA Unknown First Place Article with Bridge Specs",
+          "title": "SENIOR JOHN YAHNER WINS STATES IN TSA BRIDGE BUILDING",
+          "sourceTitle": "KSTSA Unknown First Place Article with Bridge Specs",
           "url": "https://www.bishopcarroll.com/apps/news/article/1626671",
           "type": "article",
           "kind": "resource",
@@ -3395,7 +3660,8 @@
         },
         {
           "id": "technology-problem-solving-06",
-          "title": "INTSA 2021 All Submissions Low Film Quality",
+          "title": "Tech Problem Solving - 2021 Indiana TSA State Conference",
+          "sourceTitle": "INTSA 2021 All Submissions Low Film Quality",
           "url": "https://www.youtube.com/watch?v=FfJT3_p10hs",
           "type": "video",
           "kind": "example",
@@ -3425,6 +3691,7 @@
         {
           "id": "transportation-modeling-02",
           "title": "TSA Transportation Modeling (Third Place at Nationals 2023) - Kyle Purser",
+          "sourceTitle": "TSA Transportation Modeling (Third Place at Nationals (2023)) - Kyle Purser ace",
           "url": "https://www.youtube.com/watch?v=6do0yriXhcE",
           "type": "video",
           "kind": "example",
@@ -3434,7 +3701,8 @@
         },
         {
           "id": "transportation-modeling-03",
-          "title": "Rough Model of Above",
+          "title": "TSA Transportation Modeling Submission - Kyle Purser - ADVANCED TECHNOLOGY CENTER",
+          "sourceTitle": "Rough Model of Above",
           "url": "https://www.youtube.com/watch?v=5V8nu5GHv-U",
           "type": "video",
           "kind": "example",
@@ -3443,7 +3711,8 @@
         },
         {
           "id": "transportation-modeling-04",
-          "title": "Portfolio of Above",
+          "title": "Nationals Report - Kyle Purser Portfolio",
+          "sourceTitle": "Portfolio of Above",
           "url": "https://drive.google.com/file/d/1GhoA04VZx9wCxOugq9pKp7GadQ8XaW2j/view",
           "type": "document",
           "kind": "example",
@@ -3452,7 +3721,8 @@
         },
         {
           "id": "transportation-modeling-05",
-          "title": "Nationals 2021 Submission (High Quality)",
+          "title": "AGILITY TSA Transportation Modeling Presentation",
+          "sourceTitle": "Nationals 2021 Submission (High Quality)",
           "url": "https://www.youtube.com/watch?v=V11_m6eGDAo",
           "type": "video",
           "kind": "example",
@@ -3473,7 +3743,8 @@
         },
         {
           "id": "transportation-modeling-07",
-          "title": "Nationals 2021 First Place CAD Model",
+          "title": "1952 Cadillac Eldorado TSA Transportation Modeling Challenge",
+          "sourceTitle": "Nationals 2021 First Place CAD Model",
           "url": "https://grabcad.com/library/1952-cadillac-eldorado-tsa-transportation-modeling-challenge-1",
           "type": "website",
           "kind": "example",
@@ -3482,7 +3753,8 @@
         },
         {
           "id": "transportation-modeling-08",
-          "title": "Nationals 2022 submission(Source for above)",
+          "title": "Braden River High claims national TSA title | Your Observer",
+          "sourceTitle": "Nationals 2022 submission(Source for above)",
           "url": "https://www.yourobserver.com/news/2022/jul/11/braden-river-high-claims-national-tsa-title/",
           "type": "article",
           "kind": "resource",
@@ -3494,7 +3766,8 @@
         },
         {
           "id": "transportation-modeling-09",
-          "title": "Nationals 2024 First Place",
+          "title": "1st Place TSA Transportation Modeling Nationals 2024",
+          "sourceTitle": "Nationals 2024 First Place",
           "url": "https://youtube.com/shorts/KZMkcpK_xf4?si=56fcJrp5sHBw0CBx",
           "type": "video",
           "kind": "example",
@@ -3503,7 +3776,8 @@
         },
         {
           "id": "transportation-modeling-10",
-          "title": "Portfolio For Above",
+          "title": "1st Place TSA Transportation Modeling Documentation Portfolio",
+          "sourceTitle": "Portfolio For Above",
           "url": "https://www.youtube.com/watch?v=itn-0ZfTUGc",
           "type": "video",
           "kind": "example",
@@ -3523,7 +3797,8 @@
       "examples": [
         {
           "id": "video-game-design-01",
-          "title": "2025 Nationals Finalist",
+          "title": "HS Video Game Design 2025 National Finalist Portfolio",
+          "sourceTitle": "2025 Nationals Finalist",
           "url": "https://drive.google.com/file/d/1AAPWvFNUVOPaNFj4_iEdpA2WEqJdMROD/view",
           "type": "document",
           "kind": "example",
@@ -3532,7 +3807,8 @@
         },
         {
           "id": "video-game-design-02",
-          "title": "WATSA 2025 First Place",
+          "title": "VGD Documentation Portfolio State",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/18ivrPLSvjfgagUp16hWKfKmOWISL-7iQ/view",
           "type": "document",
           "kind": "example",
@@ -3541,7 +3817,8 @@
         },
         {
           "id": "video-game-design-03",
-          "title": "ALTSA 2022 First Place",
+          "title": "TSA 2022 - First Place Video Game Design Alabama - Pyramid",
+          "sourceTitle": "ALTSA 2022 First Place",
           "url": "https://www.youtube.com/watch?v=g82dnYlwLxs",
           "type": "video",
           "kind": "example",
@@ -3550,7 +3827,8 @@
         },
         {
           "id": "video-game-design-04",
-          "title": "Nationals 2025 First Place",
+          "title": "Two Factor by nobenx",
+          "sourceTitle": "Nationals 2025 First Place",
           "url": "https://nobenx.itch.io/two-factor",
           "type": "website",
           "kind": "example",
@@ -3559,7 +3837,8 @@
         },
         {
           "id": "video-game-design-05",
-          "title": "Nationals 2025 Submission",
+          "title": "BJHS TSA National Leadership Conference 2025 Game Development Competition",
+          "sourceTitle": "Nationals 2025 Submission",
           "url": "https://www.youtube.com/watch?v=_8bagnplnV8",
           "type": "video",
           "kind": "example",
@@ -3568,7 +3847,8 @@
         },
         {
           "id": "video-game-design-06",
-          "title": "WATSA 2021 First Place",
+          "title": "HS Video Game 1st Place",
+          "sourceTitle": "WATSA 2021 First Place",
           "url": "https://drive.google.com/file/d/1a4he0MplZd2osIWp2oGIWgSgsIsGVog8/view",
           "type": "document",
           "kind": "example",
@@ -3577,7 +3857,8 @@
         },
         {
           "id": "video-game-design-07",
-          "title": "WATSA 2021 Second Place",
+          "title": "HS Video Game 2nd Place",
+          "sourceTitle": "WATSA 2021 Second Place",
           "url": "https://drive.google.com/file/d/1yKVptwCGq1bRC-YCpqzy2cCYWAVFIoji/view",
           "type": "document",
           "kind": "example",
@@ -3586,7 +3867,8 @@
         },
         {
           "id": "video-game-design-08",
-          "title": "Unknown 2024 Submission",
+          "title": "Lock N' Key - TSA 2023 by TSA Video Game Design II 2674-1",
+          "sourceTitle": "Unknown 2024 Submission",
           "url": "https://tsavideogamecompetition.itch.io/lock-n-key",
           "type": "website",
           "kind": "example",
@@ -3595,7 +3877,8 @@
         },
         {
           "id": "video-game-design-09",
-          "title": "WATSA 2023 First Place",
+          "title": "2023 Avarice (TSA) by DigiPen Academy WANIC",
+          "sourceTitle": "WATSA 2023 First Place",
           "url": "https://digipen-academy-wanic.itch.io/light-beam-tsa-23",
           "type": "website",
           "kind": "example",
@@ -3604,7 +3887,8 @@
         },
         {
           "id": "video-game-design-10",
-          "title": "WATSA 2023 Third Place",
+          "title": "2023 Grand Stage Garage (TSA) by DigiPen Academy WANIC",
+          "sourceTitle": "WATSA 2023 Third Place",
           "url": "https://digipen-academy-wanic.itch.io/party-jam-tsa-23",
           "type": "website",
           "kind": "example",
@@ -3624,7 +3908,8 @@
       "examples": [
         {
           "id": "virtual-reality-simulation-vr-01",
-          "title": "WATSA 2025 First Place",
+          "title": "WATSA 2025 First Place VR Portfolio",
+          "sourceTitle": "WATSA 2025 First Place",
           "url": "https://drive.google.com/file/d/1Eek2RMeiDOOkKfVklaRHOdEedQ09ZO9-/view",
           "type": "document",
           "kind": "example",
@@ -3633,7 +3918,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-02",
-          "title": "Nationals 2023 First Place",
+          "title": "TSA Nationals 2023 | Virtual Reality Visualization 1st Place Winner",
+          "sourceTitle": "Nationals 2023 First Place",
           "url": "https://www.youtube.com/watch?v=owsYK06uaKs",
           "type": "video",
           "kind": "example",
@@ -3651,7 +3937,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-04",
-          "title": "NCTSA 2025 Submission",
+          "title": "VR Portfolio",
+          "sourceTitle": "NCTSA 2025 Submission",
           "url": "https://www.canva.com/design/DAGjiSeQG1A/A9OREsrr_g6rKQP2uUnd-A/view?utm_content=DAGjiSeQG1A&utm_campaign=designshare&utm_medium=link&utm_source=viewer",
           "type": "document",
           "kind": "example",
@@ -3661,6 +3948,7 @@
         {
           "id": "virtual-reality-simulation-vr-05",
           "title": "Nationals 2019 First Place (Reddit Thread)",
+          "sourceTitle": "Nationals 2019 First Place Reddit Thread (needs inspection)",
           "url": "https://www.reddit.com/r/oculus/comments/cfrfck/wormwood_chernobyllike_vr_game_won_first_place/",
           "type": "social",
           "kind": "example",
@@ -3670,7 +3958,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-06",
-          "title": "VATSA 2023 First Place",
+          "title": "1st Place 2023 Virginia State TSA Virtual Reality Visualization Competition",
+          "sourceTitle": "VATSA 2023 First Place",
           "url": "https://youtu.be/RlYeXx_ABmE?si=FbUJuvK-64dWBvmW",
           "type": "video",
           "kind": "example",
@@ -3679,7 +3968,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-07",
-          "title": "Unknown 2024 Submission",
+          "title": "Virtual Reality - TSA | The Choice",
+          "sourceTitle": "Unknown 2024 Submission",
           "url": "https://www.youtube.com/watch?v=Qba_aKJUimc",
           "type": "video",
           "kind": "example",
@@ -3688,7 +3978,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-08",
-          "title": "Unknown 2025 Submission (low quality)",
+          "title": "TSA VR Visualization BTHS In School",
+          "sourceTitle": "Unknown 2025 Submission (low quality)",
           "url": "https://www.youtube.com/watch?v=Mmc_yB2qxTI",
           "type": "video",
           "kind": "example",
@@ -3697,7 +3988,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-09",
-          "title": "Unknown 2023 Submission",
+          "title": "TSA VR Visualization 2023",
+          "sourceTitle": "Unknown 2023 Submission",
           "url": "https://www.youtube.com/watch?v=GqG-NF0UvFU",
           "type": "video",
           "kind": "example",
@@ -3706,7 +3998,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-10",
-          "title": "Unknown 2025 (low quality)",
+          "title": "TSA VR Visualization 2025",
+          "sourceTitle": "Unknown 2025 (low quality)",
           "url": "https://www.youtube.com/watch?v=JAOgagMkowo",
           "type": "video",
           "kind": "example",
@@ -3715,7 +4008,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-11",
-          "title": "NJTSA 2025 Submission",
+          "title": "Team 2890-1 Virtual Reality Visualization TSA Submission Full Video",
+          "sourceTitle": "NJTSA 2025 Submission",
           "url": "https://www.youtube.com/watch?v=KEhrmSLNQr4",
           "type": "video",
           "kind": "example",
@@ -3724,7 +4018,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-12",
-          "title": "Unknown 2025 Submission",
+          "title": "TSA VR Visualization 2025",
+          "sourceTitle": "Unknown 2025 Submission",
           "url": "https://www.youtube.com/watch?v=JAOgagMkowo",
           "type": "video",
           "kind": "example",
@@ -3733,7 +4028,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-13",
-          "title": "Unknown 2025 Submission Low Quality",
+          "title": "TSA VR State Video 2024-2025",
+          "sourceTitle": "Unknown 2025 Submission Low Quality",
           "url": "https://www.youtube.com/watch?v=QfFCEnxEzzQ",
           "type": "video",
           "kind": "example",
@@ -3742,7 +4038,8 @@
         },
         {
           "id": "virtual-reality-simulation-vr-14",
-          "title": "Unknown Submission (low Quality)",
+          "title": "Team 22189-1 TSA Virtual Reality Visualization Submission",
+          "sourceTitle": "Unknown Submission (low Quality)",
           "url": "https://youtu.be/XO-BwQKWffw?si=e9kMyuilQqUSZBRR",
           "type": "video",
           "kind": "example",
@@ -3762,7 +4059,8 @@
       "examples": [
         {
           "id": "webmaster-01",
-          "title": "FLTSA 2023 Fifth Place",
+          "title": "Exosyzygy Explorations",
+          "sourceTitle": "FLTSA 2023 Fifth Place",
           "url": "http://www.exosyzygy.com",
           "type": "website",
           "kind": "example",
@@ -3771,7 +4069,8 @@
         },
         {
           "id": "webmaster-02",
-          "title": "lunarleisure.com",
+          "title": "Lunar Leisure",
+          "sourceTitle": "https://lunarleisure.com/",
           "url": "https://lunarleisure.com/",
           "type": "website",
           "kind": "example",
@@ -3780,7 +4079,8 @@
         },
         {
           "id": "webmaster-03",
-          "title": "maitso.vercel.app",
+          "title": "Maitso - Plant Powered",
+          "sourceTitle": "https://maitso.vercel.app/",
           "url": "https://maitso.vercel.app/",
           "type": "website",
           "kind": "example",
@@ -3789,25 +4089,30 @@
         },
         {
           "id": "webmaster-04",
-          "title": "rocketspace.vercel.app (Pine Crest)",
+          "title": "RocketSpace",
+          "sourceTitle": "https://rocketspace.vercel.app/ (Pine Crest)",
           "url": "https://rocketspace.vercel.app/",
           "type": "website",
           "kind": "example",
+          "note": "Pine Crest TSA",
           "event": "Webmaster",
           "tsaCategory": "COMPUTER SCIENCE"
         },
         {
           "id": "webmaster-05",
-          "title": "spacetraining.netlify.app (Pine Crest)",
+          "title": "Space Tourism",
+          "sourceTitle": "https://spacetraining.netlify.app/ (Pine Crest)",
           "url": "https://spacetraining.netlify.app/",
           "type": "website",
           "kind": "example",
+          "note": "Pine Crest TSA",
           "event": "Webmaster",
           "tsaCategory": "COMPUTER SCIENCE"
         },
         {
           "id": "webmaster-06",
-          "title": "Nationals 2019 First Place (GitHub)",
+          "title": "GitHub - akshitdewan/TSA-Webmaster: A website created for TSA Webmaster 2018",
+          "sourceTitle": "GitHub Page for Nationals 2019 First Place, idk how to navigate ts",
           "url": "https://github.com/akshitdewan/TSA-Webmaster",
           "type": "website",
           "kind": "example",
@@ -3817,7 +4122,8 @@
         },
         {
           "id": "webmaster-07",
-          "title": "FLTSA 2024 Fourth Place",
+          "title": "DreamCareers",
+          "sourceTitle": "FLTSA 2024 Fourth Place",
           "url": "https://dreamcareers.netlify.app/",
           "type": "website",
           "kind": "example",
@@ -3826,7 +4132,8 @@
         },
         {
           "id": "webmaster-08",
-          "title": "PATSA Regionals First Place",
+          "title": "Telenometry Health",
+          "sourceTitle": "PATSA Regionals First Place",
           "url": "https://telenometryhealth.bradykondek.com/",
           "type": "website",
           "kind": "example",
