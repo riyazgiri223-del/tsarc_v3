@@ -591,7 +591,7 @@ Participants develop a solution to a problem (typically one from an industrial s
 
 ## Technology Bowl (0)
 
-*LEADERSHIP*
+*TECHNOLOGY & RESEARCH*
 
 Participants demonstrate their knowledge of TSA and concepts addressed in technology content standards by completing an objective test. Semifinalist teams participate in a question/response, head-to-head, team competition.
 

@@ -26,6 +26,11 @@ repo_events = OrderedDict((e['name'], e) for e in repo['events'])
 
 DROP = {(17, 322)}   # raw duplicate of (16,215) in CAD Engineering
 
+# Category corrections (legacy site metadata had these wrong)
+CATEGORY_OVERRIDES = {
+    'Technology Bowl': 'TECHNOLOGY & RESEARCH',
+}
+
 OV = {
  (1, 564):  {'title': 'TSA Animatronics Presentation', 'kind': 'resource', 'tags': ['overview']},
  (2, 437):  {'title': '2026 Architectural Design Theme & Problem Statement', 'type': 'pdf', 'kind': 'resource'},
@@ -288,7 +293,8 @@ def link_title_for(url):
 final_events = OrderedDict()
 for name, ev in repo_events.items():
     info = EVENT_INFO.get(name, {})
-    final_events[name] = {'slug': ev['slug'], 'name': name, 'tsaCategory': ev['tsaCategory'],
+    cat = CATEGORY_OVERRIDES.get(name, ev['tsaCategory'])
+    final_events[name] = {'slug': ev['slug'], 'name': name, 'tsaCategory': cat,
                           'icon': ev.get('icon', ''),
                           'description': info.get('description', ''),
                           'theme': info.get('theme', ''),
@@ -341,7 +347,7 @@ for name in repo_events:
         if note:
             ex['note'] = note
         ex['event'] = name
-        ex['tsaCategory'] = repo_events[name]['tsaCategory']
+        ex['tsaCategory'] = final_events[name]['tsaCategory']
         final_events[name]['examples'].append(ex)
 
 events_list = list(final_events.values())
