@@ -10,14 +10,32 @@ A technology student association event project database: a website where any TSA
 - **Website (basic UI): done.** Light, search-free, alphabetical database UI on top of `data/examples.json`.
 - **Old website: archived.** The previous site (40 static HTML event pages) is preserved under git tag `legacy`.
 
-## Running locally
+## Run it on your computer (local dev)
+
+The site is plain HTML/CSS/JS with no build step. You need [Git](https://git-scm.com/downloads) and [Python 3](https://www.python.org/downloads/).
+
+**Windows (easiest):** double-click `start.bat`. It starts the local server and opens http://localhost:5173 in your browser. Close the black window (or press `Ctrl+C`) to stop it.
+
+**Any OS (terminal):**
 
 ```bash
-python -m http.server 5173
-# open http://localhost:5173
+git clone https://github.com/riyazgiri223-del/tsarc_v3.git
+cd tsarc_v3
+python serve.py
 ```
 
-Any static file server works. Opening `index.html` directly from disk will not work because the page fetches `data/examples.json`.
+`serve.py` picks a free port starting at 5173 (5174, 5175, ... if 5173 is busy), prints the URL, and opens it. Use `python serve.py --no-open` to skip opening the browser, or `python serve.py 8000` for a specific port. `python -m http.server 5173` also works.
+
+Every save you make to `index.html`, `styles.css`, `app.js`, or `data/examples.json` shows up on the next browser refresh. Do not open `index.html` directly from disk — the page fetches `data/examples.json`, so it needs the local server.
+
+## Working on it with someone else (GitHub)
+
+Two people can work on the same repo:
+
+1. **Repo owner:** go to **Settings → Collaborators → Add people** on GitHub (`https://github.com/riyazgiri223-del/tsarc_v3/settings/access`) and add the friend's GitHub username with **Write** access. (Or the owner can ask the agent to add the username with `gh api`.)
+2. **Friend:** accept the invite (email or https://github.com/riyazgiri223-del/tsarc_v3/invitations), then clone and run locally with the steps above.
+3. **Both:** before starting work run `git pull`; after finishing run `git add -A`, `git commit -m "what changed"`, `git push`. For bigger changes make a branch first: `git switch -c my-change`, then push it and open a pull request. The friend's `localhost` is their own copy — pushing to GitHub does not change the owner's `localhost` until the owner runs `git pull`.
+4. No-collaborator alternative: the friend can **Fork** the repo on GitHub, work on their fork, and open a Pull Request.
 
 ## The basic UI
 
@@ -33,6 +51,7 @@ Any static file server works. Opening `index.html` directly from disk will not w
 | Path | What it is |
 | --- | --- |
 | `index.html`, `styles.css`, `app.js` | The website (vanilla HTML/CSS/JS, no build step). |
+| `serve.py`, `start.bat` | Local dev server (`python serve.py`) and double-click launcher for Windows. |
 | `data/examples.json` | Master dataset: 40 events (with `description` and `theme`), 348 entries (284 student `example`s, 64 `resource`s / other resources), grouped by event. |
 | `EXAMPLES.md` | Readable Markdown version of the same data, grouped by event. |
 | `data/reconciliation.json` | PDF vs legacy reconciliation, per-event counts, duplicates, data-quality notes. |
